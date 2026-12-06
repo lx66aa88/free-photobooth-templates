@@ -54,10 +54,13 @@ export function DownloadPanel({ layout, slug, options }: { layout: Layout; slug:
       <h2 id="download-title" className="t-h3">
         {t('downloadTitle')}
       </h2>
-      <div className="mt-3 space-y-2">
-        {radio('booth', t('purposeBooth'), t('purposeBoothDesc'))}
-        {radio('proof', t('purposeProof'), t('purposeProofDesc'))}
-      </div>
+      {/* 没有照片位的版式（如欢迎屏）两种用途导出结果一样，不显示选项 */}
+      {layout.photoSlots.length > 0 && (
+        <div className="mt-3 space-y-2">
+          {radio('booth', t('purposeBooth'), t('purposeBoothDesc'))}
+          {radio('proof', t('purposeProof'), t('purposeProofDesc'))}
+        </div>
+      )}
       {layout.canvas.bleed > 0 && (
         <label className="mt-3 flex cursor-pointer items-start gap-2.5 text-sm">
           <input type="checkbox" checked={bleed} onChange={(e) => setBleed(e.target.checked)} className="mt-0.5 accent-[var(--brand)]" />
@@ -74,7 +77,7 @@ export function DownloadPanel({ layout, slug, options }: { layout: Layout; slug:
         disabled={state === 'working'}
         className="btn btn-primary btn-lg btn-block mt-4"
       >
-        {state === 'working' ? t('downloading') : t('downloadPng')}
+        {state === 'working' ? t('downloading') : t('downloadPng', { dpi: spec.dpi })}
       </button>
       <p className="mt-2 text-center text-xs text-muted">
         {out.width} × {out.height} px · {spec.dpi} dpi{inches && ` · ${inches}`}

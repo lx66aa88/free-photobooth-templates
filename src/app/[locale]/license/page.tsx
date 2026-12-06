@@ -2,14 +2,14 @@
 import { getTranslations } from 'next-intl/server';
 import { locale as rootLocale } from 'next/root-params';
 import { licenses } from '@/lib/dictionaries';
-import { alternates } from '@/lib/seo';
+import { alternates, openGraph } from '@/lib/seo';
 import { GITHUB_URL } from '@/lib/site';
 import type { Locale } from '@/lib/types/template';
 
 export async function generateMetadata() {
   const t = await getTranslations('license');
   const locale = (await rootLocale()) as Locale;
-  return { title: t('title'), description: t('intro'), alternates: alternates(locale, '/license') };
+  return { title: t('title'), description: t('intro'), alternates: alternates(locale, '/license'), openGraph: openGraph(locale, '/license') };
 }
 
 export default async function LicensePage() {

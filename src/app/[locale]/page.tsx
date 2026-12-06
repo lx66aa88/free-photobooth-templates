@@ -13,7 +13,7 @@ import { taxonomy } from '@/lib/dictionaries';
 import { parseSearch, sortTemplates, templatesHref } from '@/lib/query';
 import { repo } from '@/lib/repo';
 import { SIZES } from '@/lib/sizes';
-import { alternates } from '@/lib/seo';
+import { alternates, openGraph } from '@/lib/seo';
 import { GITHUB_URL, ISSUES_NEW_URL } from '@/lib/site';
 import { GithubIcon } from '@/components/layout/GithubLink';
 import type { Metadata } from 'next';
@@ -32,8 +32,15 @@ function SizeGlyph({ size }: { size: SizeId }) {
   );
 }
 
-/** 一排模板：标题 + “查看全部” + 6 张卡片 */
-function Row({ title, href, more, items }: { title: string; href: string; more: string; items: TemplateSummary[] }) {
+/** 大屏一排显示的卡片数（与下面的 lg:grid-cols-6 一致） */
+const FIRST_LINE = 6;
+
+/**
+ * 一排模板：标题 + “查看全部” + 6 张卡片。
+ * priority：只给页面最上面这一排打开，它第一行的卡片图片立即加载（eager，React 也会为它们加 preload），
+ * 其余各排保持懒加载，避免首页一次预加载太多图片。
+ */
+function Row({ title, href, more, items, priority = false }: { title: string; href: string; more: string; items: TemplateSummary[]; priority?: boolean }) {
   if (!items.length) return null;
   return (
     <section className="mx-auto max-w-7xl px-4 pt-12">
@@ -46,7 +53,7 @@ function Row({ title, href, more, items }: { title: string; href: string; more: 
       <ul className="mt-5 grid grid-cols-2 gap-x-3 gap-y-6 sm:grid-cols-3 md:gap-x-6 md:gap-y-8 lg:grid-cols-6">
         {items.map((x, i) => (
           <li key={x.id}>
-            <TemplateCard template={x} priority={i < 6} />
+            <TemplateCard template={x} priority={priority && i < FIRST_LINE} />
           </li>
         ))}
       </ul>
@@ -55,9 +62,10 @@ function Row({ title, href, more, items }: { title: string; href: string; more: 
 }
 
 export async function generateMetadata(): Promise<Metadata> {
-  const t = await getTranslations('site');
+  const t = await getTranslations('home');
   const locale = (await rootLocale()) as Locale;
-  return { title: { absolute: `${t('name')} · ${t('tagline')}` }, alternates: alternates(locale, '/') };
+  // 首页标题用专门的短文案：主关键词放最前面，长度控制在搜索结果能完整显示的范围内（不追加站名）
+  return { title: { absolute: t('metaTitle') }, alternates: alternates(locale, '/'), openGraph: openGraph(locale, '/') };
 }
 
 export default async function HomePage() {
@@ -116,7 +124,7 @@ export default async function HomePage() {
       {/* 分类图标条 */}
       <CategoryStrip locale={locale} allLabel={t('all')} className="mt-8" />
 
-      <Row title={t('rowWedding')} href={templatesHref({ category: ['wedding'] })} more={t('viewAllCount', { count: weddings.length })} items={rows[0]} />
+      <Row title={t('rowWedding')} href={templatesHref({ category: ['wedding'] })} more={t('viewAllCount', { count: weddings.length })} items={rows[0]} priority />
       <Row title={t('rowParty')} href="/templates" more={t('viewAll')} items={rows[1]} />
       <Row title={t('newest')} href={templatesHref({ sort: 'newest' })} more={t('viewAll')} items={rows[2]} />
 

@@ -3,13 +3,13 @@ import { getTranslations } from 'next-intl/server';
 import { locale as rootLocale } from 'next/root-params';
 import { FavoritesGrid } from '@/components/favorites/FavoritesGrid';
 import { repo } from '@/lib/repo';
-import { alternates } from '@/lib/seo';
+import { alternates, openGraph } from '@/lib/seo';
 import type { Locale } from '@/lib/types/template';
 
 export async function generateMetadata() {
   const t = await getTranslations('favorites');
   const locale = (await rootLocale()) as Locale;
-  return { title: t('title'), alternates: alternates(locale, '/favorites'), robots: { index: false } };
+  return { title: t('title'), alternates: alternates(locale, '/favorites'), openGraph: openGraph(locale, '/favorites'), robots: { index: false } };
 }
 
 export default async function FavoritesPage() {

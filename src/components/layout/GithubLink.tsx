@@ -9,9 +9,9 @@ export function GithubIcon({ className = 'size-5' }: { className?: string }) {
   );
 }
 
-export function GithubLink({ label }: { label: string }) {
+export function GithubLink({ label, className = '' }: { label: string; className?: string }) {
   return (
-    <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" aria-label={label} title={label} className="btn btn-ghost btn-sm gap-1.5 px-2.5">
+    <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" aria-label={label} title={label} className={`btn btn-ghost btn-sm gap-1.5 px-2.5 ${className}`}>
       <GithubIcon />
       <span className="hidden xl:inline">Star</span>
     </a>

@@ -11,13 +11,13 @@ import { TemplatesFromUrl, TemplatesView } from '@/components/filters/TemplatesB
 import { CategoryStrip } from '@/components/layout/CategoryStrip';
 import { EMPTY_QUERY } from '@/lib/query';
 import { repo } from '@/lib/repo';
-import { alternates } from '@/lib/seo';
+import { alternates, openGraph } from '@/lib/seo';
 import type { Locale } from '@/lib/types/template';
 
 export async function generateMetadata() {
   const t = await getTranslations('list');
   const locale = (await rootLocale()) as Locale;
-  return { title: t('title'), description: t('subtitle'), alternates: alternates(locale, '/templates') };
+  return { title: t('title'), description: t('subtitle'), alternates: alternates(locale, '/templates'), openGraph: openGraph(locale, '/templates') };
 }
 
 export default async function TemplatesPage() {

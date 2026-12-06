@@ -15,15 +15,16 @@ import { MobileNav } from './MobileNav';
 
 export function BrandMark({ name }: { name: string }) {
   return (
-    <span className="flex items-center gap-2">
+    <span className="flex min-w-0 items-center gap-2">
       {/* Logo：三格照片条的简化图形 */}
-      <svg aria-hidden viewBox="0 0 24 24" className="size-7">
+      <svg aria-hidden viewBox="0 0 24 24" className="size-7 shrink-0">
         <rect x="6" y="1.5" width="12" height="21" rx="2.5" fill="var(--clay)" />
         <rect x="8.2" y="3.8" width="7.6" height="4.6" rx="1" fill="var(--background)" />
         <rect x="8.2" y="9.7" width="7.6" height="4.6" rx="1" fill="var(--background)" />
         <rect x="8.2" y="15.6" width="7.6" height="2.4" rx="1" fill="var(--background)" opacity="0.7" />
       </svg>
-      <span className="font-serif text-[19px] font-semibold tracking-[0.04em]">{name}</span>
+      {/* 手机上字号略小，375 宽也能完整显示站名 */}
+      <span className="truncate font-serif text-[17px] font-semibold tracking-[0.02em] sm:text-[19px] sm:tracking-[0.04em]">{name}</span>
     </span>
   );
 }
@@ -75,7 +76,8 @@ export async function SiteHeader() {
     <header className="sticky top-0 z-40 border-b border-border bg-background/92 backdrop-blur-md">
       <div className="mx-auto flex h-[var(--header-h)] max-w-7xl items-center gap-2 px-4">
         <MobileNav menu={menu} />
-        <Link href="/" className="mr-2 shrink-0">
+        {/* 站名在很窄的屏幕上允许截断，避免顶栏撑出横向滚动 */}
+        <Link href="/" className="mr-2 min-w-0">
           <BrandMark name={t('brand')} />
         </Link>
 
@@ -121,12 +123,13 @@ export async function SiteHeader() {
         <div className="ml-auto hidden w-full min-w-0 max-w-xs md:block">
           <SearchBox />
         </div>
-        <div className="ml-auto flex items-center gap-1 md:ml-2">
+        <div className="ml-auto flex shrink-0 items-center gap-1 md:ml-2">
           <Suspense fallback={<span className="h-10 w-16" />}>
             <LocaleSwitcher compact />
           </Suspense>
           <FavoritesLink />
-          <GithubLink label={t('github')} />
+          {/* 手机上 GitHub 入口在抽屉菜单里，顶栏只在 sm 以上显示 */}
+          <GithubLink label={t('github')} className="hidden sm:inline-flex" />
         </div>
       </div>
     </header>

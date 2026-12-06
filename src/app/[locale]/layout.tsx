@@ -7,7 +7,7 @@ import { locale as rootLocale } from 'next/root-params';
 import { SiteFooter } from '@/components/layout/SiteFooter';
 import { SiteHeader } from '@/components/layout/SiteHeader';
 import { routing } from '@/i18n/routing';
-import { HREFLANG, OG_LOCALE, SITE_URL } from '@/lib/seo';
+import { HREFLANG, openGraph, SITE_URL } from '@/lib/seo';
 import type { Locale } from '@/lib/types/template';
 /*
  * 字体全部自托管，随网站一起发布，访客浏览器不会去请求 Google（中国大陆也能正常显示）：
@@ -47,13 +47,9 @@ export async function generateMetadata(): Promise<Metadata> {
     metadataBase: new URL(SITE_URL),
     title: { default: t('name'), template: `%s · ${t('name')}` },
     description: t('tagline'),
-    // 分享卡片：链接发到微信、KakaoTalk、X 时显示的图（public/og/<语言>.png）；模板详情页会换成模板自己的预览图
-    openGraph: {
-      siteName: t('name'),
-      locale: OG_LOCALE[locale],
-      type: 'website',
-      images: [{ url: `/og/${locale}.png`, width: 1200, height: 630, alt: t('name') }],
-    },
+    // 分享卡片：链接发到微信、KakaoTalk、X 时显示的图（public/og/<语言>.png）；模板详情页会换成模板自己的预览图。
+    // 这里不知道具体页面地址，不写 og:url；各页面会用 openGraph(locale, 路径) 生成带 og:url 的完整一份
+    openGraph: openGraph(locale),
     twitter: { card: 'summary_large_image' },
   };
 }

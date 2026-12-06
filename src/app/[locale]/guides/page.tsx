@@ -4,7 +4,7 @@
  */
 import { getTranslations } from 'next-intl/server';
 import { locale as rootLocale } from 'next/root-params';
-import { alternates } from '@/lib/seo';
+import { alternates, openGraph } from '@/lib/seo';
 import type { Locale } from '@/lib/types/template';
 
 interface Guide {
@@ -17,7 +17,7 @@ interface Guide {
 export async function generateMetadata() {
   const t = await getTranslations('guides');
   const locale = (await rootLocale()) as Locale;
-  return { title: t('title'), description: t('intro'), alternates: alternates(locale, '/guides') };
+  return { title: t('title'), description: t('intro'), alternates: alternates(locale, '/guides'), openGraph: openGraph(locale, '/guides') };
 }
 
 export default async function GuidesPage() {

@@ -6,7 +6,7 @@ import { getTranslations } from 'next-intl/server';
 import { locale as rootLocale } from 'next/root-params';
 import { Link } from '@/i18n/navigation';
 import { repo } from '@/lib/repo';
-import { alternates } from '@/lib/seo';
+import { alternates, openGraph } from '@/lib/seo';
 import { GITHUB_URL, ISSUES_NEW_URL } from '@/lib/site';
 import type { Locale } from '@/lib/types/template';
 
@@ -23,7 +23,7 @@ interface FaqGroup {
 export async function generateMetadata() {
   const t = await getTranslations('faq');
   const locale = (await rootLocale()) as Locale;
-  return { title: t('title'), description: t('intro'), alternates: alternates(locale, '/faq') };
+  return { title: t('title'), description: t('intro'), alternates: alternates(locale, '/faq'), openGraph: openGraph(locale, '/faq') };
 }
 
 export default async function FaqPage() {

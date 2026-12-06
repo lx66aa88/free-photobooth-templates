@@ -62,7 +62,7 @@ export function TemplateCard({
         <img
           ref={img}
           src={template.cover.sample[locale]}
-          alt=""
+          alt={t('imageAlt', { name })}
           width={427}
           height={640}
           loading={priority ? 'eager' : 'lazy'}

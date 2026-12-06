@@ -9,7 +9,7 @@ import en from '../../messages/en.json';
 import ko from '../../messages/ko.json';
 import zh from '../../messages/zh.json';
 import { BASE_PATH } from './base-path';
-import { HREFLANG, SITE_URL } from './seo';
+import { HREFLANG, languageUrls, pageUrl, SITE_URL, X_DEFAULT_LOCALE } from './seo';
 import type { Locale } from './types/template';
 
 const MESSAGES = { zh, ko, en } satisfies Record<Locale, unknown>;
@@ -63,15 +63,18 @@ function homeLinks() {
 export function indexHtml() {
   const title = `${en.site.name} · ${zh.site.name} · ${ko.site.name}`;
   const desc = en.site.tagline;
+  // hreflang（含 x-default → /en/）与各页面里 alternates() 输出的一致；canonical、og:url 都指向 x-default 那一版
+  const canonical = pageUrl(X_DEFAULT_LOCALE, '/');
   const head = `<title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-<link rel="canonical" href="${SITE_URL}/en/">
-${LOCALES.map((l) => `<link rel="alternate" hreflang="${HREFLANG[l]}" href="${SITE_URL}/${l}/">`).join('\n')}
-<link rel="alternate" hreflang="x-default" href="${SITE_URL}/">
+<link rel="canonical" href="${canonical}">
+${Object.entries(languageUrls('/'))
+  .map(([lang, href]) => `<link rel="alternate" hreflang="${lang}" href="${href}">`)
+  .join('\n')}
 <meta property="og:type" content="website">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
-<meta property="og:url" content="${SITE_URL}/">
+<meta property="og:url" content="${canonical}">
 <meta property="og:image" content="${SITE_URL}/og/en.png">
 <meta name="twitter:card" content="summary_large_image">
 <script>

@@ -42,7 +42,8 @@
     "favorite": "Save",
     "unfavorite": "Remove from saved",
     "quickPreview": "Quick look",
-    "useTemplate": "Use template"
+    "useTemplate": "Use template",
+    "imageAlt": "{name} photo booth template"
   },
   "preview": {
     "close": "Close",
@@ -117,7 +118,7 @@
     "purposeProofDesc": "Includes the photos shown in the preview, for client approval.",
     "includeBleed": "Include bleed (3 mm each side)",
     "includeBleedDesc": "Tick this for a print shop. Booth software usually expects the finished size.",
-    "downloadPng": "Download PNG (300 dpi, full size)",
+    "downloadPng": "Download PNG ({dpi} dpi, full size)",
     "downloading": "Generating…",
     "downloaded": "Download started.",
     "downloadError": "Something went wrong. Please try again.",
@@ -137,7 +138,10 @@
     "none": "None",
     "licenseTitle": "License",
     "licenseMore": "Read the full license",
-    "metaDescription": "{name}: a free {category} photo booth template in {sizes}, print-ready at 300 dpi. Swap names and batch-generate in your browser, then print — no sign-up needed.",
+    "metaTitle": "{name} · Free {category} Photo Booth Template",
+    "metaTitleShort": "{name} · Free Photo Booth Template",
+    "metaDescription": "{name}: free {category} photo booth template ({sizes}), 300 dpi print-ready. Swap names and batch-generate online. No sign-up.",
+    "metaDescriptionScreen": "{name}: free {category} photo booth template ({sizes}, 1920×1080). Swap names and batch-generate online. No sign-up.",
     "fullscreen": "Full screen",
     "closeFullscreen": "Exit full screen",
     "zoomIn": "Zoom in",
@@ -160,6 +164,7 @@
     "shareText": "{name} · free photo booth template: swap the names and download it print-ready"
   },
   "home": {
+    "metaTitle": "Free Photo Booth Templates · Swap Names & Print at 300 dpi",
     "heroTitle": "Free photo booth templates, ready to print once the names are in",
     "heroSubtitle": "Templates for booth rentals, weddings, events and studios — all free, open source, no sign-up. Swap names in the browser, batch-generate sets and export 300 dpi print files. Your photos never leave your browser.",
     "try": "Try:",

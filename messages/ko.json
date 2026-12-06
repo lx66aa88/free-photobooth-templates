@@ -42,7 +42,8 @@
     "favorite": "찜하기",
     "unfavorite": "찜 해제",
     "quickPreview": "미리보기",
-    "useTemplate": "템플릿 사용"
+    "useTemplate": "템플릿 사용",
+    "imageAlt": "{name} 포토부스 템플릿"
   },
   "preview": {
     "close": "닫기",
@@ -117,7 +118,7 @@
     "purposeProofDesc": "현재 미리보기의 사진이 포함되어 고객 확인용으로 쓸 수 있습니다.",
     "includeBleed": "재단 여백 포함(한 변 3mm)",
     "includeBleedDesc": "인쇄소에 맡길 때 선택하세요. 포토부스 프로그램은 보통 완성 크기를 사용합니다.",
-    "downloadPng": "PNG 다운로드 (300dpi 원본 크기)",
+    "downloadPng": "PNG 다운로드 ({dpi}dpi 원본 크기)",
     "downloading": "만드는 중…",
     "downloaded": "다운로드를 시작했습니다.",
     "downloadError": "생성에 실패했습니다. 다시 시도해 주세요.",
@@ -137,7 +138,10 @@
     "none": "없음",
     "licenseTitle": "라이선스",
     "licenseMore": "라이선스 전체 보기",
-    "metaDescription": "{name}: 무료 {category} 포토부스 템플릿. {sizes} 레이아웃, 300dpi 인쇄 사양. 웹에서 이름 변경과 일괄 생성 후 바로 인쇄할 수 있으며 회원가입이 필요 없습니다.",
+    "metaTitle": "{name} · 무료 {category} 포토부스 템플릿",
+    "metaTitleShort": "{name} · 무료 포토부스 템플릿",
+    "metaDescription": "{name}: 무료 {category} 포토부스 템플릿({sizes}), 300dpi 인쇄용. 웹에서 이름 변경·일괄 생성, 회원가입 불필요.",
+    "metaDescriptionScreen": "{name}: 무료 {category} 포토부스 템플릿({sizes}), 1920×1080 화면용. 웹에서 이름 변경·일괄 생성, 회원가입 불필요.",
     "fullscreen": "전체 화면",
     "closeFullscreen": "전체 화면 닫기",
     "zoomIn": "확대",
@@ -160,6 +164,7 @@
     "shareText": "{name} · 무료 포토부스 템플릿, 이름만 바꿔서 바로 다운로드"
   },
   "home": {
+    "metaTitle": "무료 포토부스 템플릿 · 이름 변경부터 일괄 생성, 인쇄까지",
     "heroTitle": "이름만 바꾸면 바로 인쇄되는 무료 포토부스 템플릿",
     "heroSubtitle": "포토부스 렌탈, 웨딩·이벤트 업체, 스튜디오를 위한 템플릿을 모두 무료·오픈소스로, 회원가입 없이 제공합니다. 웹에서 이름을 바꾸고 여러 장을 한 번에 만들어 300dpi 인쇄 파일로 내보내세요. 사진은 브라우저 안에서만 처리되며 업로드되지 않습니다.",
     "try": "추천 검색:",

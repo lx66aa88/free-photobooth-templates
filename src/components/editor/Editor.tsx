@@ -237,6 +237,15 @@ export function Editor({ template }: { template: Template }) {
     edRef.current = ed;
   });
 
+  // 切换尺寸后把 size 写回地址栏（替换当前记录，不新增历史），刷新或分享链接时保持当前尺寸
+  const curSize = ed.doc.size;
+  useEffect(() => {
+    const url = new URL(window.location.href);
+    if (url.searchParams.get('size') === curSize) return;
+    url.searchParams.set('size', curSize);
+    window.history.replaceState(window.history.state, '', url);
+  }, [curSize]);
+
   // 快捷键
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {

@@ -42,7 +42,8 @@
     "favorite": "收藏",
     "unfavorite": "取消收藏",
     "quickPreview": "快速预览",
-    "useTemplate": "使用模板"
+    "useTemplate": "使用模板",
+    "imageAlt": "{name} 照相亭模板"
   },
   "preview": {
     "close": "关闭",
@@ -117,7 +118,7 @@
     "purposeProofDesc": "带当前预览里的照片，用来给客户确认效果。",
     "includeBleed": "包含出血（每边 3mm）",
     "includeBleedDesc": "交给印刷厂时勾选；照相亭软件一般用成品尺寸。",
-    "downloadPng": "下载 PNG（300dpi 原尺寸）",
+    "downloadPng": "下载 PNG（{dpi}dpi 原尺寸）",
     "downloading": "正在生成…",
     "downloaded": "已开始下载。",
     "downloadError": "生成失败，请重试。",
@@ -137,7 +138,10 @@
     "none": "无",
     "licenseTitle": "授权",
     "licenseMore": "查看完整授权说明",
-    "metaDescription": "{name}：免费{category}照相亭模板，提供 {sizes} 版式，300dpi 打印规格。网页里一键换名、批量生成，导出即可打印，无需注册。",
+    "metaTitle": "{name} · 免费{category}照相亭模板",
+    "metaTitleShort": "{name} · 免费照相亭模板",
+    "metaDescription": "{name}：免费{category}照相亭模板（{sizes}），300dpi 打印规格。网页里一键换名、批量生成，导出即可打印，无需注册。",
+    "metaDescriptionScreen": "{name}：免费{category}照相亭模板（{sizes}），1920×1080 屏幕显示。网页里一键换名、批量生成，下载即可使用，无需注册。",
     "fullscreen": "全屏查看",
     "closeFullscreen": "退出全屏",
     "zoomIn": "放大",
@@ -160,6 +164,7 @@
     "shareText": "{name} · 免费照相亭模板，在线换名字后直接下载打印"
   },
   "home": {
+    "metaTitle": "免费照相亭模板 · 在线换名、批量生成，导出即可打印",
     "heroTitle": "免费照相亭模板，改好名字就能打印",
     "heroSubtitle": "给照相亭租赁、婚礼活动和影楼用的模板，全部免费、开源，不用注册。在网页里换名字、批量生成，导出 300dpi 打印文件；照片只在你的浏览器里处理，不会上传。",
     "try": "试试：",
