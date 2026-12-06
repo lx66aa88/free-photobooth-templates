@@ -92,4 +92,4 @@ npm run dev        # http://localhost:3000
 
 ## 授权
 
-[MIT](LICENSE)：个人和商业用途都免费，包括给付费客户打印。署名欢迎但不强制。字体通过 npm 安装，各自遵循 SIL Open Font License。
+[MIT](LICENSE) 适用于本仓库的代码和全部模板（`data/templates/`、`public/templates/`）：个人和商业用途都免费，包括给付费客户打印。署名欢迎但不强制。字体不在仓库里，通过 npm 安装，各自遵循 SIL Open Font License（见 `data/fonts.json`）。

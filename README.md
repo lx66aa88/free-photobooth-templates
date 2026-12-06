@@ -104,4 +104,4 @@ Templates, translations and bug fixes are all welcome. See [CONTRIBUTING.md](CON
 
 ## License
 
-[MIT](LICENSE): free for personal and commercial use, including printing for paying customers. Credit is appreciated but not required. Fonts are installed from npm and keep their own SIL Open Font License.
+[MIT](LICENSE) covers the code and every template in this repository (`data/templates/`, `public/templates/`): free for personal and commercial use, including printing for paying customers. Credit is appreciated but not required. Fonts are not bundled here; they are installed from npm and keep their own SIL Open Font License (see `data/fonts.json`).

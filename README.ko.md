@@ -92,4 +92,4 @@ npm run dev        # http://localhost:3000
 
 ## 라이선스
 
-[MIT](LICENSE): 개인·상업적 용도 모두 무료이고, 유료 고객에게 인쇄해 주는 것도 괜찮아요. 출처 표시는 감사하지만 필수는 아니에요. 폰트는 npm으로 설치되며 각자의 SIL Open Font License를 따릅니다.
+[MIT](LICENSE)는 이 저장소의 코드와 모든 템플릿(`data/templates/`, `public/templates/`)에 적용돼요. 개인·상업적 용도 모두 무료이고, 유료 고객에게 인쇄해 주는 것도 괜찮아요. 출처 표시는 감사하지만 필수는 아니에요. 폰트는 저장소에 포함되지 않고 npm으로 설치되며, 각자의 SIL Open Font License를 따릅니다(`data/fonts.json` 참고).
