@@ -1,0 +1,116 @@
+{
+  "id": "9d86955c-66b7-5b6e-8076-bc9cb9a8f3a6",
+  "slug": "brown-french-couple-038-1",
+  "name": {
+    "zh": "法式棕底新人",
+    "ko": "브라운 프렌치 커플",
+    "en": "Brown French Couple"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "french"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:41.692Z",
+  "updatedAt": "2026-11-23T12:30:35.205Z",
+  "series": "p038",
+  "layouts": [
+    {
+      "id": "p038-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/brown-french-couple-038-1/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 20,
+          "y": 890,
+          "w": 1160,
+          "h": 795,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 175.9,
+          "y": 694.5,
+          "w": 848.3,
+          "h": 84.8,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 64.7,
+          "minSize": 32.4,
+          "color": "#F4E9D3",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 470.6,
+          "y": 805.7,
+          "w": 255.1,
+          "h": 27.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 20.2,
+          "minSize": 10.1,
+          "color": "#F4E9D3",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/brown-french-couple-038-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/brown-french-couple-038-1/4x6/sample-zh.webp",
+          "ko": "/templates/brown-french-couple-038-1/4x6/sample-ko.webp",
+          "en": "/templates/brown-french-couple-038-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/brown-french-couple-038-1/4x6/preview-zh.webp",
+          "ko": "/templates/brown-french-couple-038-1/4x6/preview-ko.webp",
+          "en": "/templates/brown-french-couple-038-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

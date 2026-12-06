@@ -1,0 +1,116 @@
+{
+  "id": "74c67135-865b-5b8f-99f9-f213b4d208db",
+  "slug": "we-are-married-120-1",
+  "name": {
+    "zh": "我们结婚啦",
+    "ko": "우리 결혼해요",
+    "en": "We Are Married"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:00.692Z",
+  "updatedAt": "2026-11-23T12:30:35.448Z",
+  "series": "p120",
+  "layouts": [
+    {
+      "id": "p120-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/we-are-married-120-1/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 65,
+          "y": 45,
+          "w": 1075,
+          "h": 1130,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 300,
+          "y": 1444.4,
+          "w": 401.4,
+          "h": 53.7,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 43,
+          "minSize": 21.5,
+          "color": "#000000",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 339.5,
+          "y": 1510.1,
+          "w": 223.4,
+          "h": 39.9,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 31.9,
+          "minSize": 16,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/we-are-married-120-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/we-are-married-120-1/4x6/sample-zh.webp",
+          "ko": "/templates/we-are-married-120-1/4x6/sample-ko.webp",
+          "en": "/templates/we-are-married-120-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/we-are-married-120-1/4x6/preview-zh.webp",
+          "ko": "/templates/we-are-married-120-1/4x6/preview-ko.webp",
+          "en": "/templates/we-are-married-120-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

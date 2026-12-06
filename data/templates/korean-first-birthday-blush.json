@@ -1,0 +1,346 @@
+{
+  "id": "54c46eb7-3d92-5b0a-ab15-9fac86973141",
+  "slug": "korean-first-birthday-blush",
+  "name": {
+    "zh": "樱粉韩式 · 周岁宴",
+    "ko": "블러시 핑크 · 돌잔치",
+    "en": "Soft Blush · First Birthday"
+  },
+  "category": "first-birthday",
+  "styleTags": [
+    "korean"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "sample-generator",
+  "status": "published",
+  "createdAt": "2026-10-23T21:00:00.000Z",
+  "updatedAt": "2026-10-23T21:00:00.000Z",
+  "layouts": [
+    {
+      "id": "korean-first-birthday-blush-2x6",
+      "size": "2x6",
+      "canvas": {
+        "width": 600,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/korean-first-birthday-blush/2x6/background.svg"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 60,
+          "y": 60,
+          "w": 480,
+          "h": 320,
+          "rotation": 0,
+          "frame": {
+            "color": "#FFFFFF",
+            "width": 0,
+            "radius": 22
+          }
+        },
+        {
+          "id": "photo-2",
+          "x": 60,
+          "y": 400,
+          "w": 480,
+          "h": 320,
+          "rotation": 0,
+          "frame": {
+            "color": "#FFFFFF",
+            "width": 0,
+            "radius": 22
+          }
+        },
+        {
+          "id": "photo-3",
+          "x": 60,
+          "y": 740,
+          "w": 480,
+          "h": 320,
+          "rotation": 0,
+          "frame": {
+            "color": "#FFFFFF",
+            "width": 0,
+            "radius": 22
+          }
+        },
+        {
+          "id": "photo-4",
+          "x": 60,
+          "y": 1080,
+          "w": 480,
+          "h": 320,
+          "rotation": 0,
+          "frame": {
+            "color": "#FFFFFF",
+            "width": 0,
+            "radius": 22
+          }
+        }
+      ],
+      "texts": [
+        {
+          "id": "message-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 15,
+          "role": "message",
+          "text": "{{message}}",
+          "x": 70,
+          "y": 1430,
+          "w": 460,
+          "h": 60,
+          "font": {
+            "family": "Gowun Batang",
+            "fallbacks": [
+              "Noto Serif SC"
+            ],
+            "weight": 400
+          },
+          "size": 28,
+          "color": "#D58C8C"
+        },
+        {
+          "id": "names-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 35,
+          "role": "names",
+          "text": "{{name}}",
+          "x": 70,
+          "y": 1495,
+          "w": 460,
+          "h": 95,
+          "font": {
+            "family": "Gowun Batang",
+            "fallbacks": [
+              "Noto Serif SC"
+            ],
+            "weight": 700
+          },
+          "size": 64,
+          "color": "#5A3B3B"
+        },
+        {
+          "id": "date-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 15,
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 70,
+          "y": 1620,
+          "w": 460,
+          "h": 46,
+          "font": {
+            "family": "Gowun Batang",
+            "fallbacks": [
+              "Noto Serif SC"
+            ],
+            "weight": 400
+          },
+          "size": 28,
+          "color": "#5A3B3B",
+          "letterSpacing": 150
+        },
+        {
+          "id": "studio-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 11,
+          "role": "studio",
+          "text": "{{studio}}",
+          "x": 70,
+          "y": 1680,
+          "w": 460,
+          "h": 36,
+          "font": {
+            "family": "Gowun Batang",
+            "fallbacks": [
+              "Noto Serif SC"
+            ],
+            "weight": 400
+          },
+          "size": 20,
+          "color": "#A88480"
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/korean-first-birthday-blush/2x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/korean-first-birthday-blush/2x6/sample-zh.webp",
+          "ko": "/templates/korean-first-birthday-blush/2x6/sample-ko.webp",
+          "en": "/templates/korean-first-birthday-blush/2x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/korean-first-birthday-blush/2x6/preview-zh.webp",
+          "ko": "/templates/korean-first-birthday-blush/2x6/preview-ko.webp",
+          "en": "/templates/korean-first-birthday-blush/2x6/preview-en.webp"
+        }
+      }
+    },
+    {
+      "id": "korean-first-birthday-blush-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/korean-first-birthday-blush/4x6/background.svg"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 100,
+          "y": 100,
+          "w": 1000,
+          "h": 620,
+          "rotation": 0,
+          "frame": {
+            "color": "#FFFFFF",
+            "width": 0,
+            "radius": 28
+          }
+        },
+        {
+          "id": "photo-2",
+          "x": 100,
+          "y": 760,
+          "w": 1000,
+          "h": 620,
+          "rotation": 0,
+          "frame": {
+            "color": "#FFFFFF",
+            "width": 0,
+            "radius": 28
+          }
+        }
+      ],
+      "texts": [
+        {
+          "id": "message-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 21,
+          "role": "message",
+          "text": "{{message}}",
+          "x": 100,
+          "y": 1405,
+          "w": 1000,
+          "h": 60,
+          "font": {
+            "family": "Gowun Batang",
+            "fallbacks": [
+              "Noto Serif SC"
+            ],
+            "weight": 400
+          },
+          "size": 38,
+          "color": "#D58C8C"
+        },
+        {
+          "id": "names-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 48,
+          "role": "names",
+          "text": "{{name}}",
+          "x": 200,
+          "y": 1470,
+          "w": 800,
+          "h": 110,
+          "font": {
+            "family": "Gowun Batang",
+            "fallbacks": [
+              "Noto Serif SC"
+            ],
+            "weight": 700
+          },
+          "size": 88,
+          "color": "#5A3B3B"
+        },
+        {
+          "id": "date-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 20,
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 100,
+          "y": 1620,
+          "w": 1000,
+          "h": 50,
+          "font": {
+            "family": "Gowun Batang",
+            "fallbacks": [
+              "Noto Serif SC"
+            ],
+            "weight": 400
+          },
+          "size": 36,
+          "color": "#5A3B3B",
+          "letterSpacing": 150
+        },
+        {
+          "id": "studio-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 13,
+          "role": "studio",
+          "text": "{{studio}}",
+          "x": 100,
+          "y": 1685,
+          "w": 1000,
+          "h": 40,
+          "font": {
+            "family": "Gowun Batang",
+            "fallbacks": [
+              "Noto Serif SC"
+            ],
+            "weight": 400
+          },
+          "size": 24,
+          "color": "#A88480"
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/korean-first-birthday-blush/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/korean-first-birthday-blush/4x6/sample-zh.webp",
+          "ko": "/templates/korean-first-birthday-blush/4x6/sample-ko.webp",
+          "en": "/templates/korean-first-birthday-blush/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/korean-first-birthday-blush/4x6/preview-zh.webp",
+          "ko": "/templates/korean-first-birthday-blush/4x6/preview-ko.webp",
+          "en": "/templates/korean-first-birthday-blush/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

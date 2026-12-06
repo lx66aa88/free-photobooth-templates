@@ -1,0 +1,126 @@
+{
+  "id": "25239464-082c-54c9-a389-eb39c11f03da",
+  "slug": "blue-roman-columns-2-144-2",
+  "name": {
+    "zh": "蓝色罗马柱 · 2",
+    "ko": "블루 로마 기둥 · 2",
+    "en": "Blue Roman Columns · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "vintage"
+  ],
+  "colors": [
+    "blue"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:06.692Z",
+  "updatedAt": "2026-11-23T12:30:35.511Z",
+  "downloads": 0,
+  "series": "p144",
+  "layouts": [
+    {
+      "id": "p144-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/blue-roman-columns-2-144-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 96,
+          "y": 112,
+          "w": 1008,
+          "h": 600,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 96,
+          "y": 752,
+          "w": 1008,
+          "h": 608,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 177.3,
+          "y": 1473.7,
+          "w": 836.4,
+          "h": 83.59999999999991,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 63.8,
+          "minSize": 28.7,
+          "color": "#7E90D0",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 429.7,
+          "y": 1560.3,
+          "w": 375.6,
+          "h": 71.4,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 47.6,
+          "minSize": 21.4,
+          "color": "#8898D3",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/blue-roman-columns-2-144-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/blue-roman-columns-2-144-2/4x6/sample-zh.webp",
+          "ko": "/templates/blue-roman-columns-2-144-2/4x6/sample-ko.webp",
+          "en": "/templates/blue-roman-columns-2-144-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/blue-roman-columns-2-144-2/4x6/preview-zh.webp",
+          "ko": "/templates/blue-roman-columns-2-144-2/4x6/preview-ko.webp",
+          "en": "/templates/blue-roman-columns-2-144-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

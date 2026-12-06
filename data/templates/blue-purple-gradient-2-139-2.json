@@ -1,0 +1,151 @@
+{
+  "id": "6af2de00-6dec-5f17-baa7-e0c4b97c57f3",
+  "slug": "blue-purple-gradient-2-139-2",
+  "name": {
+    "zh": "蓝紫渐变 · 2",
+    "ko": "블루 퍼플 그라데이션 · 2",
+    "en": "Blue-Purple Gradient · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:24.692Z",
+  "updatedAt": "2026-11-23T12:30:35.501Z",
+  "downloads": 0,
+  "series": "p139",
+  "layouts": [
+    {
+      "id": "p139-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/blue-purple-gradient-2-139-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 86,
+          "y": 157,
+          "w": 1029,
+          "h": 608,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 86,
+          "y": 804,
+          "w": 1029,
+          "h": 608,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome to my wedding",
+          "x": 196.8,
+          "y": 60,
+          "w": 815.4,
+          "h": 125,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 100,
+          "minSize": 50,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 360.5,
+          "y": 1421.4,
+          "w": 525,
+          "h": 266.1999999999998,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 75,
+          "minSize": 37.5,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 456.8,
+          "y": 1690.6,
+          "w": 292.5,
+          "h": 46.9,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 37.5,
+          "minSize": 18.8,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/blue-purple-gradient-2-139-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/blue-purple-gradient-2-139-2/4x6/sample-zh.webp",
+          "ko": "/templates/blue-purple-gradient-2-139-2/4x6/sample-ko.webp",
+          "en": "/templates/blue-purple-gradient-2-139-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/blue-purple-gradient-2-139-2/4x6/preview-zh.webp",
+          "ko": "/templates/blue-purple-gradient-2-139-2/4x6/preview-ko.webp",
+          "en": "/templates/blue-purple-gradient-2-139-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

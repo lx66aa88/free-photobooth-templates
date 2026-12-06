@@ -1,0 +1,132 @@
+{
+  "id": "208bb4f0-c7c0-5a70-a518-62528ad8fa8a",
+  "slug": "burgundy-rose-121-1",
+  "name": {
+    "zh": "酒红玫瑰",
+    "ko": "와인 레드 로즈",
+    "en": "Burgundy Rose"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "chinese-festive"
+  ],
+  "colors": [
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:57.692Z",
+  "updatedAt": "2026-11-23T12:30:35.450Z",
+  "series": "p121",
+  "layouts": [
+    {
+      "id": "p121-1-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/burgundy-rose-121-1/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 827.9,
+          "y": 555,
+          "w": 807.1,
+          "h": 171,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 115.3,
+          "minSize": 57.7,
+          "color": "#EFE2D1",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1055.8,
+          "y": 768.8,
+          "w": 293.4,
+          "h": 52.4,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 41.9,
+          "minSize": 21,
+          "color": "#F2E1CF",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "Welcome\n to our wedding",
+          "x": 822.1,
+          "y": 264,
+          "w": 749.3,
+          "h": 300.7,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 82.4,
+          "minSize": 41.2,
+          "color": "#EFE2D1",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/burgundy-rose-121-1/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/burgundy-rose-121-1/welcome/sample-zh.webp",
+          "ko": "/templates/burgundy-rose-121-1/welcome/sample-ko.webp",
+          "en": "/templates/burgundy-rose-121-1/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/burgundy-rose-121-1/welcome/preview-zh.webp",
+          "ko": "/templates/burgundy-rose-121-1/welcome/preview-ko.webp",
+          "en": "/templates/burgundy-rose-121-1/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

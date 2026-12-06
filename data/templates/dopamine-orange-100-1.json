@@ -1,0 +1,108 @@
+{
+  "id": "d778e18a-4f68-5943-9549-dfa9279505d5",
+  "slug": "dopamine-orange-100-1",
+  "name": {
+    "zh": "多巴胺橙色",
+    "ko": "도파민 오렌지",
+    "en": "Dopamine Orange"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "dopamine"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:24.692Z",
+  "updatedAt": "2026-11-23T12:30:35.355Z",
+  "downloads": 0,
+  "series": "p100",
+  "layouts": [
+    {
+      "id": "p100-1-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/dopamine-orange-100-1/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 718.9,
+          "y": 808.7,
+          "w": 469.2,
+          "h": 99,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 68.4,
+          "minSize": 30.8,
+          "color": "#564E4B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 846.2,
+          "y": 910.7,
+          "w": 249.6,
+          "h": 58.7,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 39.1,
+          "minSize": 17.6,
+          "color": "#68605E",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/dopamine-orange-100-1/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/dopamine-orange-100-1/welcome/sample-zh.webp",
+          "ko": "/templates/dopamine-orange-100-1/welcome/sample-ko.webp",
+          "en": "/templates/dopamine-orange-100-1/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/dopamine-orange-100-1/welcome/preview-zh.webp",
+          "ko": "/templates/dopamine-orange-100-1/welcome/preview-ko.webp",
+          "en": "/templates/dopamine-orange-100-1/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

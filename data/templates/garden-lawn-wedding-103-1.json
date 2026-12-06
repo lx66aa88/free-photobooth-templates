@@ -1,0 +1,93 @@
+{
+  "id": "69702fa5-d39d-5f97-8752-6352fcb6ab72",
+  "slug": "garden-lawn-wedding-103-1",
+  "name": {
+    "zh": "草地户外婚礼",
+    "ko": "잔디 야외 웨딩",
+    "en": "Garden Lawn Wedding"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:12.692Z",
+  "updatedAt": "2026-11-23T12:30:35.361Z",
+  "downloads": 0,
+  "series": "p103",
+  "layouts": [
+    {
+      "id": "p103-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/garden-lawn-wedding-103-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 224,
+          "y": 152,
+          "w": 1320,
+          "h": 792,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 331.8,
+          "y": 60,
+          "w": 1022.4,
+          "h": 108.4,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 81.6,
+          "minSize": 36.7,
+          "color": "#685852",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/garden-lawn-wedding-103-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/garden-lawn-wedding-103-1/6x4/sample-zh.webp",
+          "ko": "/templates/garden-lawn-wedding-103-1/6x4/sample-ko.webp",
+          "en": "/templates/garden-lawn-wedding-103-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/garden-lawn-wedding-103-1/6x4/preview-zh.webp",
+          "ko": "/templates/garden-lawn-wedding-103-1/6x4/preview-ko.webp",
+          "en": "/templates/garden-lawn-wedding-103-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "242d9654-8fb1-598c-ab38-8a04957aaa1e",
+  "slug": "retro-chinese-4-088-4",
+  "name": {
+    "zh": "复古中式 · 4",
+    "ko": "레트로 중국풍 · 4",
+    "en": "Retro Chinese · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "chinese-festive",
+    "vintage"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:04.692Z",
+  "updatedAt": "2026-11-23T12:30:35.332Z",
+  "series": "p088",
+  "layouts": [
+    {
+      "id": "p088-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/retro-chinese-4-088-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 505.4,
+          "y": 798.9,
+          "w": 984.1,
+          "h": 92.4,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 73.9,
+          "minSize": 37,
+          "color": "#520D0D",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 719.2,
+          "y": 904.6,
+          "w": 464.7,
+          "h": 48.5,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 35.8,
+          "minSize": 17.9,
+          "color": "#520D0D",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/retro-chinese-4-088-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/retro-chinese-4-088-4/welcome/sample-zh.webp",
+          "ko": "/templates/retro-chinese-4-088-4/welcome/sample-ko.webp",
+          "en": "/templates/retro-chinese-4-088-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/retro-chinese-4-088-4/welcome/preview-zh.webp",
+          "ko": "/templates/retro-chinese-4-088-4/welcome/preview-ko.webp",
+          "en": "/templates/retro-chinese-4-088-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "29fa9fac-894a-5dd2-b5a6-bdaeca6c73d3",
+  "slug": "couple-with-cat-and-dog-2-124-2",
+  "name": {
+    "zh": "新人与猫狗 · 2",
+    "ko": "커플과 고양이 강아지 · 2",
+    "en": "Couple with Cat & Dog · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:36.692Z",
+  "updatedAt": "2026-11-23T12:30:35.461Z",
+  "downloads": 0,
+  "series": "p124",
+  "layouts": [
+    {
+      "id": "p124-2-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/couple-with-cat-and-dog-2-124-2/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 48,
+          "y": 72,
+          "w": 592,
+          "h": 480,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 704,
+          "y": 72,
+          "w": 592,
+          "h": 472,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 48,
+          "y": 640,
+          "w": 592,
+          "h": 480,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 704,
+          "y": 640,
+          "w": 592,
+          "h": 472,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-x1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1607,
+          "y": 318,
+          "w": 120,
+          "h": 26,
+          "rotation": 69,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 20,
+          "minSize": 10,
+          "color": "#685255",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1452.4,
+          "y": 511.8,
+          "w": 175.2,
+          "h": 48.4,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 32.3,
+          "minSize": 14.5,
+          "color": "#755657",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1617,
+          "y": 927,
+          "w": 120,
+          "h": 26,
+          "rotation": 72,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 20,
+          "minSize": 10,
+          "color": "#6A5457",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x4",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1455.4,
+          "y": 1096.6,
+          "w": 175.2,
+          "h": 43.4,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 28.9,
+          "minSize": 13,
+          "color": "#755556",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/couple-with-cat-and-dog-2-124-2/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/couple-with-cat-and-dog-2-124-2/6x4/sample-zh.webp",
+          "ko": "/templates/couple-with-cat-and-dog-2-124-2/6x4/sample-ko.webp",
+          "en": "/templates/couple-with-cat-and-dog-2-124-2/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/couple-with-cat-and-dog-2-124-2/6x4/preview-zh.webp",
+          "ko": "/templates/couple-with-cat-and-dog-2-124-2/6x4/preview-ko.webp",
+          "en": "/templates/couple-with-cat-and-dog-2-124-2/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

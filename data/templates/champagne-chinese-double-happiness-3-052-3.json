@@ -1,0 +1,158 @@
+{
+  "id": "859ec210-e0b7-5223-951a-03193e4cac99",
+  "slug": "champagne-chinese-double-happiness-3-052-3",
+  "name": {
+    "zh": "香槟底中式囍字 · 3",
+    "ko": "샴페인 중국풍 쌍희 · 3",
+    "en": "Champagne Chinese Double Happiness · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "chinese-festive"
+  ],
+  "colors": [
+    "gold"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:06.692Z",
+  "updatedAt": "2026-11-23T12:30:35.227Z",
+  "downloads": 0,
+  "series": "p052",
+  "layouts": [
+    {
+      "id": "p052-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/champagne-chinese-double-happiness-3-052-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 40,
+          "y": 112,
+          "w": 520,
+          "h": 352,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 40,
+          "y": 504,
+          "w": 520,
+          "h": 352,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 640,
+          "y": 552,
+          "w": 520,
+          "h": 352,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 40,
+          "y": 888,
+          "w": 520,
+          "h": 352,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 640,
+          "y": 944,
+          "w": 520,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 640,
+          "y": 1328,
+          "w": 520,
+          "h": 352,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 118.5,
+          "y": 1672.3,
+          "w": 379,
+          "h": 67.7,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 54.1,
+          "minSize": 27.1,
+          "color": "#A94444",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 60,
+          "y": 1469.5,
+          "w": 474,
+          "h": 79.1,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 52.7,
+          "minSize": 23.7,
+          "color": "#F0E4D5",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/champagne-chinese-double-happiness-3-052-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/champagne-chinese-double-happiness-3-052-3/4x6/sample-zh.webp",
+          "ko": "/templates/champagne-chinese-double-happiness-3-052-3/4x6/sample-ko.webp",
+          "en": "/templates/champagne-chinese-double-happiness-3-052-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/champagne-chinese-double-happiness-3-052-3/4x6/preview-zh.webp",
+          "ko": "/templates/champagne-chinese-double-happiness-3-052-3/4x6/preview-ko.webp",
+          "en": "/templates/champagne-chinese-double-happiness-3-052-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

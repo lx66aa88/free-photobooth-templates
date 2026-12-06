@@ -1,0 +1,143 @@
+{
+  "id": "920dbeeb-1f5f-5ef2-9f38-8bd5836365a5",
+  "slug": "red-bow-champagne-tower-2-036-2",
+  "name": {
+    "zh": "红色蝴蝶结香槟塔 · 2",
+    "ko": "레드 리본 샴페인 타워 · 2",
+    "en": "Red Bow Champagne Tower · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:47.692Z",
+  "updatedAt": "2026-11-23T12:30:35.201Z",
+  "downloads": 0,
+  "series": "p036",
+  "layouts": [
+    {
+      "id": "p036-2-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-bow-champagne-tower-2-036-2/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 424,
+          "y": 136,
+          "w": 1296,
+          "h": 912,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}}\nand\n{{bride}}",
+          "x": 60,
+          "y": 129.6,
+          "w": 280,
+          "h": 450.8,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 115.6,
+          "minSize": 52,
+          "color": "#994D4A",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x2",
+          "role": "names",
+          "text": "{{groom|initial}}{{bride|initial}}",
+          "x": 1600,
+          "y": 399.7,
+          "w": 140,
+          "h": 179.5,
+          "rotation": 0,
+          "font": {
+            "family": "Playfair Display",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 700
+          },
+          "size": 119.7,
+          "minSize": 53.9,
+          "color": "#BC8C83",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 933.1,
+          "y": 1067.3,
+          "w": 310.8,
+          "h": 72.7,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 48.4,
+          "minSize": 21.8,
+          "color": "#923F3E",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-bow-champagne-tower-2-036-2/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-bow-champagne-tower-2-036-2/6x4/sample-zh.webp",
+          "ko": "/templates/red-bow-champagne-tower-2-036-2/6x4/sample-ko.webp",
+          "en": "/templates/red-bow-champagne-tower-2-036-2/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-bow-champagne-tower-2-036-2/6x4/preview-zh.webp",
+          "ko": "/templates/red-bow-champagne-tower-2-036-2/6x4/preview-ko.webp",
+          "en": "/templates/red-bow-champagne-tower-2-036-2/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

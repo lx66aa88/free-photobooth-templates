@@ -1,0 +1,184 @@
+{
+  "id": "b4b4e5ea-1bfe-5407-845d-904421a33166",
+  "slug": "scrapbook-birthday-ticket-4-072-4",
+  "name": {
+    "zh": "手账生日票 · 4",
+    "ko": "다이어리 생일 티켓 · 4",
+    "en": "Scrapbook Birthday Ticket · 4"
+  },
+  "category": "birthday",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:03.692Z",
+  "updatedAt": "2026-11-23T12:30:35.295Z",
+  "downloads": 0,
+  "series": "p072",
+  "layouts": [
+    {
+      "id": "p072-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/scrapbook-birthday-ticket-4-072-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1382.5,
+          "y": 950,
+          "w": 279,
+          "h": 34,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 25.1,
+          "minSize": 12.5,
+          "color": "#FC9D56",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 746.5,
+          "y": 583,
+          "w": 401.6,
+          "h": 32.7,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 24.2,
+          "minSize": 12.1,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "Welcome to my birthday party",
+          "x": 605,
+          "y": 272.8,
+          "w": 716.3,
+          "h": 57.4,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 46,
+          "minSize": 23,
+          "color": "#FF9644",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-4",
+          "role": "custom",
+          "text": "birthday ticket",
+          "x": 580.1,
+          "y": 101.2,
+          "w": 762.9,
+          "h": 64.3,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 47.5,
+          "minSize": 23.7,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 538.9,
+          "y": 358.9,
+          "w": 781.2,
+          "h": 177.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 118.2,
+          "minSize": 53.2,
+          "color": "#31302E",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/scrapbook-birthday-ticket-4-072-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/scrapbook-birthday-ticket-4-072-4/welcome/sample-zh.webp",
+          "ko": "/templates/scrapbook-birthday-ticket-4-072-4/welcome/sample-ko.webp",
+          "en": "/templates/scrapbook-birthday-ticket-4-072-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/scrapbook-birthday-ticket-4-072-4/welcome/preview-zh.webp",
+          "ko": "/templates/scrapbook-birthday-ticket-4-072-4/welcome/preview-ko.webp",
+          "en": "/templates/scrapbook-birthday-ticket-4-072-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

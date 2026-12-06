@@ -1,0 +1,156 @@
+{
+  "id": "629cce90-a991-5db9-88d7-4b169de88186",
+  "slug": "thank-you-card-sketch-108-1",
+  "name": {
+    "zh": "感谢卡手绘",
+    "ko": "땡큐 카드 손그림",
+    "en": "Thank-You Card Sketch"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:55.692Z",
+  "updatedAt": "2026-11-23T12:30:35.371Z",
+  "series": "p108",
+  "layouts": [
+    {
+      "id": "p108-1-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/thank-you-card-sketch-108-1/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome",
+          "x": 601,
+          "y": 96,
+          "w": 709.6,
+          "h": 105.8,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 49.1,
+          "minSize": 24.6,
+          "color": "#020202",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "to our wedding",
+          "x": 688,
+          "y": 138.8,
+          "w": 522.7,
+          "h": 87.4,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 37.5,
+          "minSize": 18.7,
+          "color": "#020202",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1342.5,
+          "y": 480.2,
+          "w": 453.7,
+          "h": 65.6,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 49.5,
+          "minSize": 24.8,
+          "color": "#040404",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-4",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 96,
+          "y": 456,
+          "w": 692.9,
+          "h": 115,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 85,
+          "minSize": 42.5,
+          "color": "#010101",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/thank-you-card-sketch-108-1/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/thank-you-card-sketch-108-1/welcome/sample-zh.webp",
+          "ko": "/templates/thank-you-card-sketch-108-1/welcome/sample-ko.webp",
+          "en": "/templates/thank-you-card-sketch-108-1/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/thank-you-card-sketch-108-1/welcome/preview-zh.webp",
+          "ko": "/templates/thank-you-card-sketch-108-1/welcome/preview-ko.webp",
+          "en": "/templates/thank-you-card-sketch-108-1/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

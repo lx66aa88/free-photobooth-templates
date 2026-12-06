@@ -1,0 +1,232 @@
+{
+  "id": "f426d4a1-8a92-5798-a928-d4378c2df276",
+  "slug": "pink-car-doodle-2-110-2",
+  "name": {
+    "zh": "粉色汽车简笔 · 2",
+    "ko": "핑크 자동차 손그림 · 2",
+    "en": "Pink Car Doodle · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon",
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:45.692Z",
+  "updatedAt": "2026-11-23T12:30:35.378Z",
+  "series": "p110",
+  "layouts": [
+    {
+      "id": "p110-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-car-doodle-2-110-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 50,
+          "y": 75,
+          "w": 520,
+          "h": 340,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 630,
+          "y": 75,
+          "w": 520,
+          "h": 340,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 50,
+          "y": 445,
+          "w": 520,
+          "h": 345,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 630,
+          "y": 445,
+          "w": 520,
+          "h": 345,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 50,
+          "y": 820,
+          "w": 520,
+          "h": 340,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 630,
+          "y": 820,
+          "w": 520,
+          "h": 340,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 60,
+          "y": 1481.5,
+          "w": 624,
+          "h": 58.2,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 46.6,
+          "minSize": 23.3,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "Welcome\n to our wedding",
+          "x": 60,
+          "y": 1270.5,
+          "w": 511.7,
+          "h": 202.7,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 74.9,
+          "minSize": 37.5,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 174.7,
+          "y": 1565.5,
+          "w": 284.4,
+          "h": 30.2,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 22.3,
+          "minSize": 11.2,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-4",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 576.1,
+          "y": 1191.2,
+          "w": 563.9,
+          "h": 52.6,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 42.1,
+          "minSize": 21,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-5",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 754.1,
+          "y": 1282,
+          "w": 256.8,
+          "h": 27.3,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 20.2,
+          "minSize": 10.1,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-car-doodle-2-110-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-car-doodle-2-110-2/4x6/sample-zh.webp",
+          "ko": "/templates/pink-car-doodle-2-110-2/4x6/sample-ko.webp",
+          "en": "/templates/pink-car-doodle-2-110-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-car-doodle-2-110-2/4x6/preview-zh.webp",
+          "ko": "/templates/pink-car-doodle-2-110-2/4x6/preview-ko.webp",
+          "en": "/templates/pink-car-doodle-2-110-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

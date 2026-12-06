@@ -1,0 +1,254 @@
+{
+  "id": "a51a76d0-0a53-5d56-b021-421771f1e950",
+  "slug": "modern-chinese-red-and-gold-127-1",
+  "name": {
+    "zh": "新中式红金",
+    "ko": "모던 중국풍 레드 골드",
+    "en": "Modern Chinese Red & Gold"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "chinese-festive"
+  ],
+  "colors": [
+    "red"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:23.692Z",
+  "updatedAt": "2026-11-23T12:30:35.467Z",
+  "downloads": 0,
+  "series": "p127",
+  "layouts": [
+    {
+      "id": "p127-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/modern-chinese-red-and-gold-127-1/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 48,
+          "y": 72,
+          "w": 520,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 632,
+          "y": 72,
+          "w": 512,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 48,
+          "y": 448,
+          "w": 520,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 632,
+          "y": 448,
+          "w": 512,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 48,
+          "y": 824,
+          "w": 520,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 632,
+          "y": 824,
+          "w": 512,
+          "h": 344,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-x1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 218.4,
+          "y": 1691.6,
+          "w": 163.2,
+          "h": 48.4,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 32.3,
+          "minSize": 14.5,
+          "color": "#DF8F43",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 823,
+          "y": 1701.8,
+          "w": 156,
+          "h": 29.3,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 19.6,
+          "minSize": 10,
+          "color": "#E09442",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x3",
+          "role": "names",
+          "text": "{{groom|initial}}",
+          "x": 187.7,
+          "y": 1612.2,
+          "w": 106.6,
+          "h": 75.6,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 50.4,
+          "minSize": 22.7,
+          "color": "#E3A844",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x4",
+          "role": "names",
+          "text": "{{bride|initial}}",
+          "x": 315.7,
+          "y": 1614.6,
+          "w": 106.6,
+          "h": 72.9,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 48.6,
+          "minSize": 21.9,
+          "color": "#E79D2F",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x5",
+          "role": "names",
+          "text": "{{groom|initial}}",
+          "x": 791.7,
+          "y": 1612.2,
+          "w": 106.6,
+          "h": 75.6,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 50.4,
+          "minSize": 22.7,
+          "color": "#E3A844",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x6",
+          "role": "names",
+          "text": "{{bride|initial}}",
+          "x": 919.7,
+          "y": 1614.6,
+          "w": 106.6,
+          "h": 72.9,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 48.6,
+          "minSize": 21.9,
+          "color": "#E79E2F",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/modern-chinese-red-and-gold-127-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/modern-chinese-red-and-gold-127-1/4x6/sample-zh.webp",
+          "ko": "/templates/modern-chinese-red-and-gold-127-1/4x6/sample-ko.webp",
+          "en": "/templates/modern-chinese-red-and-gold-127-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/modern-chinese-red-and-gold-127-1/4x6/preview-zh.webp",
+          "ko": "/templates/modern-chinese-red-and-gold-127-1/4x6/preview-ko.webp",
+          "en": "/templates/modern-chinese-red-and-gold-127-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

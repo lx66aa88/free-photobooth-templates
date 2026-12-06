@@ -1,0 +1,126 @@
+{
+  "id": "8c4f5a26-d43d-5220-9ac0-7c308ce85fc6",
+  "slug": "green-ribbon-minimal-2-143-2",
+  "name": {
+    "zh": "绿色蝴蝶结简约 · 2",
+    "ko": "그린 리본 미니멀 · 2",
+    "en": "Green Ribbon Minimal · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:10.692Z",
+  "updatedAt": "2026-11-23T12:30:35.509Z",
+  "downloads": 0,
+  "series": "p143",
+  "layouts": [
+    {
+      "id": "p143-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/green-ribbon-minimal-2-143-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 128,
+          "y": 144,
+          "w": 944,
+          "h": 560,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 128,
+          "y": 736,
+          "w": 944,
+          "h": 568,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-x1",
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 398.1,
+          "y": 1649.3,
+          "w": 178.8,
+          "h": 34.4,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 23,
+          "minSize": 10.3,
+          "color": "#9AAC80",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x2",
+          "role": "names",
+          "text": "{{groom}}\n{{bride}}",
+          "x": 172.2,
+          "y": 1445.5,
+          "w": 477.6,
+          "h": 195.1,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 72.3,
+          "minSize": 32.5,
+          "color": "#899B6C",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/green-ribbon-minimal-2-143-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/green-ribbon-minimal-2-143-2/4x6/sample-zh.webp",
+          "ko": "/templates/green-ribbon-minimal-2-143-2/4x6/sample-ko.webp",
+          "en": "/templates/green-ribbon-minimal-2-143-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/green-ribbon-minimal-2-143-2/4x6/preview-zh.webp",
+          "ko": "/templates/green-ribbon-minimal-2-143-2/4x6/preview-ko.webp",
+          "en": "/templates/green-ribbon-minimal-2-143-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

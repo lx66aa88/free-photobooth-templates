@@ -1,0 +1,116 @@
+{
+  "id": "8b6cd89c-aad4-5b9b-8ddf-8c3046e2842b",
+  "slug": "modern-chinese-red-and-gold-2-127-2",
+  "name": {
+    "zh": "新中式红金 · 2",
+    "ko": "모던 중국풍 레드 골드 · 2",
+    "en": "Modern Chinese Red & Gold · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "chinese-festive"
+  ],
+  "colors": [
+    "gold"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:22.692Z",
+  "updatedAt": "2026-11-23T12:30:35.468Z",
+  "downloads": 0,
+  "series": "p127",
+  "layouts": [
+    {
+      "id": "p127-2-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/modern-chinese-red-and-gold-2-127-2/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 128,
+          "y": 160,
+          "w": 1144,
+          "h": 784,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "names",
+          "text": "{{groom}}   {{bride}}",
+          "x": 1383.2,
+          "y": 693,
+          "w": 345.6,
+          "h": 148,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 118.4,
+          "minSize": 59.2,
+          "color": "#730303",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 1370.6,
+          "y": 862.7,
+          "w": 362.9,
+          "h": 48.6,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 38.9,
+          "minSize": 19.5,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/modern-chinese-red-and-gold-2-127-2/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/modern-chinese-red-and-gold-2-127-2/6x4/sample-zh.webp",
+          "ko": "/templates/modern-chinese-red-and-gold-2-127-2/6x4/sample-ko.webp",
+          "en": "/templates/modern-chinese-red-and-gold-2-127-2/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/modern-chinese-red-and-gold-2-127-2/6x4/preview-zh.webp",
+          "ko": "/templates/modern-chinese-red-and-gold-2-127-2/6x4/preview-ko.webp",
+          "en": "/templates/modern-chinese-red-and-gold-2-127-2/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

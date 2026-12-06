@@ -1,0 +1,208 @@
+{
+  "id": "cd03e858-02fc-5a2a-beae-c064855e056c",
+  "slug": "gray-sketch-double-happiness-3-073-3",
+  "name": {
+    "zh": "灰色手绘囍字 · 3",
+    "ko": "그레이 손그림 쌍희 · 3",
+    "en": "Gray Sketch Double Happiness · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "chinese-festive"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:00.692Z",
+  "updatedAt": "2026-11-23T12:30:35.297Z",
+  "downloads": 0,
+  "series": "p073",
+  "layouts": [
+    {
+      "id": "p073-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/gray-sketch-double-happiness-3-073-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 40,
+          "y": 112,
+          "w": 528,
+          "h": 376,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 632,
+          "y": 112,
+          "w": 528,
+          "h": 376,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 40,
+          "y": 528,
+          "w": 528,
+          "h": 368,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 632,
+          "y": 528,
+          "w": 528,
+          "h": 368,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 40,
+          "y": 936,
+          "w": 528,
+          "h": 376,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 632,
+          "y": 936,
+          "w": 528,
+          "h": 376,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 60,
+          "y": 1623.4,
+          "w": 271,
+          "h": 66.4,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 47.5,
+          "minSize": 21.4,
+          "color": "#1E1D1B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 60,
+          "y": 1692.8,
+          "w": 209,
+          "h": 47.2,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 31.5,
+          "minSize": 14.2,
+          "color": "#3E3C39",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x3",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 752,
+          "y": 1594.2,
+          "w": 288,
+          "h": 65.5,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 43.7,
+          "minSize": 19.7,
+          "color": "#222120",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 768.4,
+          "y": 1685.6,
+          "w": 247.2,
+          "h": 40.8,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 27.2,
+          "minSize": 12.2,
+          "color": "#353331",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/gray-sketch-double-happiness-3-073-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/gray-sketch-double-happiness-3-073-3/4x6/sample-zh.webp",
+          "ko": "/templates/gray-sketch-double-happiness-3-073-3/4x6/sample-ko.webp",
+          "en": "/templates/gray-sketch-double-happiness-3-073-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/gray-sketch-double-happiness-3-073-3/4x6/preview-zh.webp",
+          "ko": "/templates/gray-sketch-double-happiness-3-073-3/4x6/preview-ko.webp",
+          "en": "/templates/gray-sketch-double-happiness-3-073-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

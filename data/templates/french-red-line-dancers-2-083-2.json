@@ -1,0 +1,209 @@
+{
+  "id": "37a25f54-8a8e-5100-934e-f1165299298c",
+  "slug": "french-red-line-dancers-2-083-2",
+  "name": {
+    "zh": "法式红线舞者 · 2",
+    "ko": "프렌치 레드 라인 댄서 · 2",
+    "en": "French Red Line Dancers · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "french",
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:25.692Z",
+  "updatedAt": "2026-11-23T12:30:35.320Z",
+  "downloads": 0,
+  "series": "p083",
+  "layouts": [
+    {
+      "id": "p083-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/french-red-line-dancers-2-083-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 64,
+          "y": 120,
+          "w": 480,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 664,
+          "y": 120,
+          "w": 472,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 64,
+          "y": 520,
+          "w": 480,
+          "h": 368,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 664,
+          "y": 520,
+          "w": 472,
+          "h": 368,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 64,
+          "y": 928,
+          "w": 480,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 664,
+          "y": 928,
+          "w": 472,
+          "h": 360,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 60,
+          "y": 1331.7,
+          "w": 538.2,
+          "h": 68.6,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 54.9,
+          "minSize": 27.4,
+          "color": "#7A0912",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 151.7,
+          "y": 1412.1,
+          "w": 262.6,
+          "h": 29.9,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 22.1,
+          "minSize": 11,
+          "color": "#7A0912",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 699,
+          "y": 1310,
+          "w": 441,
+          "h": 96.20000000000005,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 68,
+          "minSize": 30.6,
+          "color": "#E8D5D7",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 778.4,
+          "y": 1409.2,
+          "w": 247.2,
+          "h": 44.6,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 29.8,
+          "minSize": 13.4,
+          "color": "#E9D6D8",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/french-red-line-dancers-2-083-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/french-red-line-dancers-2-083-2/4x6/sample-zh.webp",
+          "ko": "/templates/french-red-line-dancers-2-083-2/4x6/sample-ko.webp",
+          "en": "/templates/french-red-line-dancers-2-083-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/french-red-line-dancers-2-083-2/4x6/preview-zh.webp",
+          "ko": "/templates/french-red-line-dancers-2-083-2/4x6/preview-ko.webp",
+          "en": "/templates/french-red-line-dancers-2-083-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

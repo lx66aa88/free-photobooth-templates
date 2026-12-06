@@ -1,0 +1,174 @@
+{
+  "id": "d6ce4868-f822-5867-a701-cdac94006b88",
+  "slug": "pink-bold-welcome-2-109-2",
+  "name": {
+    "zh": "粉色大字欢迎 · 2",
+    "ko": "핑크 타이포 웰컴 · 2",
+    "en": "Pink Bold Welcome · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:50.692Z",
+  "updatedAt": "2026-11-23T12:30:35.375Z",
+  "series": "p109",
+  "layouts": [
+    {
+      "id": "p109-2-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-bold-welcome-2-109-2/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": -1,
+          "y": 599,
+          "w": 1802,
+          "h": 602,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": -1,
+          "y": -1,
+          "w": 1802,
+          "h": 602,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "{{groom}}\n＆{{bride}}",
+          "x": 700,
+          "y": 1040,
+          "w": 304.6,
+          "h": 92,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 33.3,
+          "minSize": 16.7,
+          "color": "#333333",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 812,
+          "y": 1108.8,
+          "w": 228.8,
+          "h": 31.2,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 25,
+          "minSize": 12.5,
+          "color": "#333333",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "{{groom}}\n＆{{bride}}",
+          "x": 700,
+          "y": 450,
+          "w": 304.6,
+          "h": 92,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 33.3,
+          "minSize": 16.7,
+          "color": "#333333",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 812,
+          "y": 555.4,
+          "w": 228.8,
+          "h": 31.2,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 25,
+          "minSize": 12.5,
+          "color": "#333333",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-bold-welcome-2-109-2/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-bold-welcome-2-109-2/6x4/sample-zh.webp",
+          "ko": "/templates/pink-bold-welcome-2-109-2/6x4/sample-ko.webp",
+          "en": "/templates/pink-bold-welcome-2-109-2/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-bold-welcome-2-109-2/6x4/preview-zh.webp",
+          "ko": "/templates/pink-bold-welcome-2-109-2/6x4/preview-ko.webp",
+          "en": "/templates/pink-bold-welcome-2-109-2/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

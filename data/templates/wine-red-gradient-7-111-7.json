@@ -1,0 +1,180 @@
+{
+  "id": "72f027a6-e43d-554d-b934-29dce6428242",
+  "slug": "wine-red-gradient-7-111-7",
+  "name": {
+    "zh": "酒红渐变 · 7",
+    "ko": "와인 레드 그라데이션 · 7",
+    "en": "Wine Red Gradient · 7"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:37.692Z",
+  "updatedAt": "2026-11-23T12:30:35.384Z",
+  "series": "p111",
+  "layouts": [
+    {
+      "id": "p111-7-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/wine-red-gradient-7-111-7/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "to our wedding",
+          "x": 1450,
+          "y": 584.4,
+          "w": 328.3,
+          "h": 55.2,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 25,
+          "minSize": 12.5,
+          "color": "#010101",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "Welcome",
+          "x": 1361.8,
+          "y": 435.4,
+          "w": 462.2,
+          "h": 147.2,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 33.3,
+          "minSize": 16.7,
+          "color": "#010101",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-3",
+          "role": "names",
+          "text": "{{groom}}\n{{bride}}",
+          "x": 125,
+          "y": 352,
+          "w": 874.7,
+          "h": 338.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 125,
+          "minSize": 62.5,
+          "color": "#000000",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-4",
+          "role": "custom",
+          "text": "＆",
+          "x": 208,
+          "y": 492.7,
+          "w": 28.1,
+          "h": 50.6,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 33.3,
+          "minSize": 16.7,
+          "color": "#010101",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-5",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 209,
+          "y": 682.5,
+          "w": 286,
+          "h": 39.1,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 25,
+          "minSize": 12.5,
+          "color": "#000000",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/wine-red-gradient-7-111-7/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/wine-red-gradient-7-111-7/welcome/sample-zh.webp",
+          "ko": "/templates/wine-red-gradient-7-111-7/welcome/sample-ko.webp",
+          "en": "/templates/wine-red-gradient-7-111-7/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/wine-red-gradient-7-111-7/welcome/preview-zh.webp",
+          "ko": "/templates/wine-red-gradient-7-111-7/welcome/preview-ko.webp",
+          "en": "/templates/wine-red-gradient-7-111-7/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

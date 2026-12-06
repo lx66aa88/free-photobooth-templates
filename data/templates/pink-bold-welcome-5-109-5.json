@@ -1,0 +1,93 @@
+{
+  "id": "ac39fd5f-5cf1-5cc5-bcf5-54b5199f5997",
+  "slug": "pink-bold-welcome-5-109-5",
+  "name": {
+    "zh": "粉色大字欢迎 · 5",
+    "ko": "핑크 타이포 웰컴 · 5",
+    "en": "Pink Bold Welcome · 5"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:47.692Z",
+  "updatedAt": "2026-11-23T12:30:35.377Z",
+  "downloads": 0,
+  "series": "p109",
+  "layouts": [
+    {
+      "id": "p109-5-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-bold-welcome-5-109-5/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 48,
+          "y": 64,
+          "w": 1104,
+          "h": 1048,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 747.3,
+          "y": 1206.4,
+          "w": 248.4,
+          "h": 52.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 34.9,
+          "minSize": 15.7,
+          "color": "#442933",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-bold-welcome-5-109-5/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-bold-welcome-5-109-5/4x6/sample-zh.webp",
+          "ko": "/templates/pink-bold-welcome-5-109-5/4x6/sample-ko.webp",
+          "en": "/templates/pink-bold-welcome-5-109-5/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-bold-welcome-5-109-5/4x6/preview-zh.webp",
+          "ko": "/templates/pink-bold-welcome-5-109-5/4x6/preview-ko.webp",
+          "en": "/templates/pink-bold-welcome-5-109-5/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

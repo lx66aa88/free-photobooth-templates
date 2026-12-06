@@ -1,0 +1,157 @@
+{
+  "id": "7a3c11ec-09a2-587c-aae5-5d5a3c1a8356",
+  "slug": "wine-glass-and-ribbon-3-030-3",
+  "name": {
+    "zh": "酒杯蝴蝶结 · 3",
+    "ko": "와인잔 리본 · 3",
+    "en": "Wine Glass & Ribbon · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:31:06.692Z",
+  "updatedAt": "2026-11-23T12:30:35.187Z",
+  "downloads": 0,
+  "series": "p030",
+  "layouts": [
+    {
+      "id": "p030-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/wine-glass-and-ribbon-3-030-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 70,
+          "y": 70,
+          "w": 485,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 640,
+          "y": 70,
+          "w": 485,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 75,
+          "y": 460,
+          "w": 480,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 640,
+          "y": 460,
+          "w": 485,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 75,
+          "y": 845,
+          "w": 480,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 640,
+          "y": 845,
+          "w": 485,
+          "h": 360,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 184.9,
+          "y": 1444.3,
+          "w": 265.2,
+          "h": 113.4,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 75.6,
+          "minSize": 34,
+          "color": "#EE5887",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x2",
+          "role": "names",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 622,
+          "y": 1288.6,
+          "w": 518,
+          "h": 451.4,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 167.2,
+          "minSize": 75.2,
+          "color": "#EC3974",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/wine-glass-and-ribbon-3-030-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/wine-glass-and-ribbon-3-030-3/4x6/sample-zh.webp",
+          "ko": "/templates/wine-glass-and-ribbon-3-030-3/4x6/sample-ko.webp",
+          "en": "/templates/wine-glass-and-ribbon-3-030-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/wine-glass-and-ribbon-3-030-3/4x6/preview-zh.webp",
+          "ko": "/templates/wine-glass-and-ribbon-3-030-3/4x6/preview-ko.webp",
+          "en": "/templates/wine-glass-and-ribbon-3-030-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

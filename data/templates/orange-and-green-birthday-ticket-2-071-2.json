@@ -1,0 +1,94 @@
+{
+  "id": "3f15a0a1-5732-5d4a-8eb9-f494675d23c8",
+  "slug": "orange-and-green-birthday-ticket-2-071-2",
+  "name": {
+    "zh": "橙绿生日票 · 2",
+    "ko": "오렌지 그린 생일 티켓 · 2",
+    "en": "Orange & Green Birthday Ticket · 2"
+  },
+  "category": "birthday",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green",
+    "gold"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:09.692Z",
+  "updatedAt": "2026-11-23T12:30:35.289Z",
+  "downloads": 0,
+  "series": "p071",
+  "layouts": [
+    {
+      "id": "p071-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/orange-and-green-birthday-ticket-2-071-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 96,
+          "y": 192,
+          "w": 1008,
+          "h": 1216,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 356.8,
+          "y": 1439.2,
+          "w": 458.4,
+          "h": 137.7,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 91.8,
+          "minSize": 41.3,
+          "color": "#3C3B38",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/orange-and-green-birthday-ticket-2-071-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/orange-and-green-birthday-ticket-2-071-2/4x6/sample-zh.webp",
+          "ko": "/templates/orange-and-green-birthday-ticket-2-071-2/4x6/sample-ko.webp",
+          "en": "/templates/orange-and-green-birthday-ticket-2-071-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/orange-and-green-birthday-ticket-2-071-2/4x6/preview-zh.webp",
+          "ko": "/templates/orange-and-green-birthday-ticket-2-071-2/4x6/preview-ko.webp",
+          "en": "/templates/orange-and-green-birthday-ticket-2-071-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "eade1ed4-f249-523a-b9da-f6382f4d9638",
+  "slug": "vintage-clock-garden-4-115-4",
+  "name": {
+    "zh": "复古时钟花园 · 4",
+    "ko": "빈티지 시계 가든 · 4",
+    "en": "Vintage Clock Garden · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "vintage"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:17.692Z",
+  "updatedAt": "2026-11-23T12:30:35.393Z",
+  "downloads": 0,
+  "series": "p115",
+  "layouts": [
+    {
+      "id": "p115-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/vintage-clock-garden-4-115-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 818.1,
+          "y": 653.8,
+          "w": 393.4,
+          "h": 30.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 22.4,
+          "minSize": 11.2,
+          "color": "#CF0000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 662,
+          "y": 390.1,
+          "w": 594.9,
+          "h": 260.69999999999993,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 75.8,
+          "minSize": 37.9,
+          "color": "#4D6334",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 751,
+          "y": 750.2,
+          "w": 419.2,
+          "h": 74.8,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 59.9,
+          "minSize": 29.9,
+          "color": "#4D6334",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-4",
+          "role": "custom",
+          "text": "welcome to our wedding",
+          "x": 419.8,
+          "y": 221,
+          "w": 1078.4,
+          "h": 151.6,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 103.1,
+          "minSize": 51.6,
+          "color": "#4D6334",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/vintage-clock-garden-4-115-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/vintage-clock-garden-4-115-4/welcome/sample-zh.webp",
+          "ko": "/templates/vintage-clock-garden-4-115-4/welcome/sample-ko.webp",
+          "en": "/templates/vintage-clock-garden-4-115-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/vintage-clock-garden-4-115-4/welcome/preview-zh.webp",
+          "ko": "/templates/vintage-clock-garden-4-115-4/welcome/preview-ko.webp",
+          "en": "/templates/vintage-clock-garden-4-115-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "2a3570c3-efc3-562d-aecf-c2f441ddf2d1",
+  "slug": "thank-you-card-sketch-3-108-3",
+  "name": {
+    "zh": "感谢卡手绘 · 3",
+    "ko": "땡큐 카드 손그림 · 3",
+    "en": "Thank-You Card Sketch · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:53.692Z",
+  "updatedAt": "2026-11-23T12:30:35.372Z",
+  "downloads": 0,
+  "series": "p108",
+  "layouts": [
+    {
+      "id": "p108-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/thank-you-card-sketch-3-108-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 88,
+          "y": 168,
+          "w": 464,
+          "h": 320,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 688,
+          "y": 168,
+          "w": 464,
+          "h": 320,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 88,
+          "y": 560,
+          "w": 464,
+          "h": 312,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 688,
+          "y": 560,
+          "w": 464,
+          "h": 312,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 88,
+          "y": 952,
+          "w": 464,
+          "h": 312,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 688,
+          "y": 952,
+          "w": 464,
+          "h": 312,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 261.6,
+          "y": 1366,
+          "w": 172.8,
+          "h": 37,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 24.7,
+          "minSize": 11.1,
+          "color": "#562533",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/thank-you-card-sketch-3-108-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/thank-you-card-sketch-3-108-3/4x6/sample-zh.webp",
+          "ko": "/templates/thank-you-card-sketch-3-108-3/4x6/sample-ko.webp",
+          "en": "/templates/thank-you-card-sketch-3-108-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/thank-you-card-sketch-3-108-3/4x6/preview-zh.webp",
+          "ko": "/templates/thank-you-card-sketch-3-108-3/4x6/preview-ko.webp",
+          "en": "/templates/thank-you-card-sketch-3-108-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

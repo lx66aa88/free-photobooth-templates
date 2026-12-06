@@ -1,0 +1,118 @@
+{
+  "id": "cd987fb8-dcef-522d-9198-ff4062af8543",
+  "slug": "line-drawn-couple-102-1",
+  "name": {
+    "zh": "线稿新人囍字",
+    "ko": "라인 드로잉 커플",
+    "en": "Line-Drawn Couple"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:16.692Z",
+  "updatedAt": "2026-11-23T12:30:35.359Z",
+  "downloads": 0,
+  "series": "p102",
+  "layouts": [
+    {
+      "id": "p102-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/line-drawn-couple-102-1/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 96,
+          "y": 216,
+          "w": 1008,
+          "h": 904,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 60,
+          "y": 1224,
+          "w": 641,
+          "h": 353.29999999999995,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 137.8,
+          "minSize": 62,
+          "color": "#60281F",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 184.1,
+          "y": 1580.3,
+          "w": 262.8,
+          "h": 34.4,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 23,
+          "minSize": 10.3,
+          "color": "#845850",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/line-drawn-couple-102-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/line-drawn-couple-102-1/4x6/sample-zh.webp",
+          "ko": "/templates/line-drawn-couple-102-1/4x6/sample-ko.webp",
+          "en": "/templates/line-drawn-couple-102-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/line-drawn-couple-102-1/4x6/preview-zh.webp",
+          "ko": "/templates/line-drawn-couple-102-1/4x6/preview-ko.webp",
+          "en": "/templates/line-drawn-couple-102-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

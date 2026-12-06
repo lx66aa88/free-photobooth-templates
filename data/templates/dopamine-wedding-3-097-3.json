@@ -1,0 +1,126 @@
+{
+  "id": "9b5ea339-65b7-5a33-909c-a155aaa15b02",
+  "slug": "dopamine-wedding-3-097-3",
+  "name": {
+    "zh": "多巴胺婚礼 · 3",
+    "ko": "도파민 웨딩 · 3",
+    "en": "Dopamine Wedding · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "dopamine"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:33.692Z",
+  "updatedAt": "2026-11-23T12:30:35.350Z",
+  "downloads": 0,
+  "series": "p097",
+  "layouts": [
+    {
+      "id": "p097-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/dopamine-wedding-3-097-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 136,
+          "y": 152,
+          "w": 928,
+          "h": 624,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 136,
+          "y": 808,
+          "w": 928,
+          "h": 616,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}}\n&\n{{bride}}",
+          "x": 567.2,
+          "y": 1444.6,
+          "w": 441.6,
+          "h": 258,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 72,
+          "minSize": 32.5,
+          "color": "#D3453B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 627.9,
+          "y": 1705.6,
+          "w": 181.2,
+          "h": 34.4,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 23,
+          "minSize": 10.3,
+          "color": "#DD6A5F",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/dopamine-wedding-3-097-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/dopamine-wedding-3-097-3/4x6/sample-zh.webp",
+          "ko": "/templates/dopamine-wedding-3-097-3/4x6/sample-ko.webp",
+          "en": "/templates/dopamine-wedding-3-097-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/dopamine-wedding-3-097-3/4x6/preview-zh.webp",
+          "ko": "/templates/dopamine-wedding-3-097-3/4x6/preview-ko.webp",
+          "en": "/templates/dopamine-wedding-3-097-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

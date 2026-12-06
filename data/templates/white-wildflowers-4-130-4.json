@@ -1,0 +1,107 @@
+{
+  "id": "8caa2192-90f4-5f25-a2f9-27194d9546c9",
+  "slug": "white-wildflowers-4-130-4",
+  "name": {
+    "zh": "白色野花 · 4",
+    "ko": "화이트 들꽃 · 4",
+    "en": "White Wildflowers · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "white"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:03.692Z",
+  "updatedAt": "2026-11-23T12:30:35.479Z",
+  "series": "p130",
+  "layouts": [
+    {
+      "id": "p130-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/white-wildflowers-4-130-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 642.5,
+          "y": 577.5,
+          "w": 907.1,
+          "h": 162,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 129.6,
+          "minSize": 64.8,
+          "color": "#000000",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 96,
+          "y": 96,
+          "w": 1728,
+          "h": 506.2,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 405,
+          "minSize": 202.5,
+          "color": "#000000",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/white-wildflowers-4-130-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/white-wildflowers-4-130-4/welcome/sample-zh.webp",
+          "ko": "/templates/white-wildflowers-4-130-4/welcome/sample-ko.webp",
+          "en": "/templates/white-wildflowers-4-130-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/white-wildflowers-4-130-4/welcome/preview-zh.webp",
+          "ko": "/templates/white-wildflowers-4-130-4/welcome/preview-ko.webp",
+          "en": "/templates/white-wildflowers-4-130-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

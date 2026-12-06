@@ -1,0 +1,118 @@
+{
+  "id": "12579df4-862b-5c08-936c-aa4b87eab027",
+  "slug": "brown-line-minimal-149-1",
+  "name": {
+    "zh": "棕色线条简约",
+    "ko": "브라운 라인 미니멀",
+    "en": "Brown Line Minimal"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:23:48.692Z",
+  "updatedAt": "2026-11-23T12:30:35.521Z",
+  "downloads": 0,
+  "series": "p149",
+  "layouts": [
+    {
+      "id": "p149-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/brown-line-minimal-149-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 96,
+          "y": 104,
+          "w": 1248,
+          "h": 1000,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome\n to our wedding",
+          "x": 1396.6,
+          "y": 186.6,
+          "w": 343.4,
+          "h": 144.9,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 53.6,
+          "minSize": 26.8,
+          "color": "#603216",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}}\n{{bride}}",
+          "x": 774.2,
+          "y": 960.8,
+          "w": 789.6,
+          "h": 179.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 72,
+          "minSize": 32.4,
+          "color": "#6C4127",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/brown-line-minimal-149-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/brown-line-minimal-149-1/6x4/sample-zh.webp",
+          "ko": "/templates/brown-line-minimal-149-1/6x4/sample-ko.webp",
+          "en": "/templates/brown-line-minimal-149-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/brown-line-minimal-149-1/6x4/preview-zh.webp",
+          "ko": "/templates/brown-line-minimal-149-1/6x4/preview-ko.webp",
+          "en": "/templates/brown-line-minimal-149-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

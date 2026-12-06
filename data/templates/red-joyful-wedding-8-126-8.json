@@ -1,0 +1,115 @@
+{
+  "id": "0d204e03-9820-5074-a217-98c12b0dd899",
+  "slug": "red-joyful-wedding-8-126-8",
+  "name": {
+    "zh": "红色吾家有喜 · 8",
+    "ko": "레드 경사 · 8",
+    "en": "Red Joyful Wedding · 8"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "chinese-festive"
+  ],
+  "colors": [
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:24.692Z",
+  "updatedAt": "2026-11-23T12:30:35.467Z",
+  "series": "p126",
+  "layouts": [
+    {
+      "id": "p126-8-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-joyful-wedding-8-126-8/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 128,
+          "y": 184,
+          "w": 944,
+          "h": 944,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 253,
+          "y": 1518.1,
+          "w": 702,
+          "h": 97.7,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 78.2,
+          "minSize": 39.1,
+          "color": "#F9ECCB",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 412.9,
+          "y": 1641.9,
+          "w": 370.2,
+          "h": 66.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 52.9,
+          "minSize": 26.4,
+          "color": "#F9ECCB",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-joyful-wedding-8-126-8/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-joyful-wedding-8-126-8/4x6/sample-zh.webp",
+          "ko": "/templates/red-joyful-wedding-8-126-8/4x6/sample-ko.webp",
+          "en": "/templates/red-joyful-wedding-8-126-8/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-joyful-wedding-8-126-8/4x6/preview-zh.webp",
+          "ko": "/templates/red-joyful-wedding-8-126-8/4x6/preview-ko.webp",
+          "en": "/templates/red-joyful-wedding-8-126-8/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

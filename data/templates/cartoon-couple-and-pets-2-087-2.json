@@ -1,0 +1,202 @@
+{
+  "id": "c4938d39-32d3-5fce-99e3-d6e556b91f73",
+  "slug": "cartoon-couple-and-pets-2-087-2",
+  "name": {
+    "zh": "卡通新人萌宠 · 2",
+    "ko": "카툰 커플과 반려동물 · 2",
+    "en": "Cartoon Couple & Pets · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "white"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:10.692Z",
+  "updatedAt": "2026-11-23T12:30:35.328Z",
+  "series": "p087",
+  "layouts": [
+    {
+      "id": "p087-2-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/cartoon-couple-and-pets-2-087-2/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}}",
+          "x": 506,
+          "y": 348.7,
+          "w": 450.2,
+          "h": 81.6,
+          "rotation": -10.3,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 48.4,
+          "minSize": 24.2,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "＆",
+          "x": 577,
+          "y": 371.8,
+          "w": 25.9,
+          "h": 40.4,
+          "rotation": -16.3,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 32.3,
+          "minSize": 16.2,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-4",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 532,
+          "y": 96,
+          "w": 1115.4,
+          "h": 138,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 106.5,
+          "minSize": 53.3,
+          "color": "#D65484",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-5",
+          "role": "names",
+          "text": "{{bride}}",
+          "x": 1044,
+          "y": 425.1,
+          "w": 737.6,
+          "h": 131.7,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 105.4,
+          "minSize": 52.7,
+          "color": "#E66D53",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-7",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1246,
+          "y": 722,
+          "w": 414.9,
+          "h": 74.1,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 59.3,
+          "minSize": 29.6,
+          "color": "#D87F6C",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-8",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1086.4,
+          "y": 554.1,
+          "w": 737.6,
+          "h": 131.7,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 105.4,
+          "minSize": 52.7,
+          "color": "#E66D53",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/cartoon-couple-and-pets-2-087-2/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/cartoon-couple-and-pets-2-087-2/welcome/sample-zh.webp",
+          "ko": "/templates/cartoon-couple-and-pets-2-087-2/welcome/sample-ko.webp",
+          "en": "/templates/cartoon-couple-and-pets-2-087-2/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/cartoon-couple-and-pets-2-087-2/welcome/preview-zh.webp",
+          "ko": "/templates/cartoon-couple-and-pets-2-087-2/welcome/preview-ko.webp",
+          "en": "/templates/cartoon-couple-and-pets-2-087-2/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

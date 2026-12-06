@@ -1,0 +1,208 @@
+{
+  "id": "c9f9b8f5-71e3-5b98-9cf0-e33dd0f44f66",
+  "slug": "fresh-green-floral-frame-3-078-3",
+  "name": {
+    "zh": "嫩绿花框 · 3",
+    "ko": "연두 플로럴 프레임 · 3",
+    "en": "Fresh Green Floral Frame · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:43.692Z",
+  "updatedAt": "2026-11-23T12:30:35.308Z",
+  "downloads": 0,
+  "series": "p078",
+  "layouts": [
+    {
+      "id": "p078-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/fresh-green-floral-frame-3-078-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 64,
+          "y": 288,
+          "w": 480,
+          "h": 304,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 656,
+          "y": 288,
+          "w": 480,
+          "h": 304,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 64,
+          "y": 616,
+          "w": 480,
+          "h": 304,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 656,
+          "y": 616,
+          "w": 480,
+          "h": 304,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 64,
+          "y": 952,
+          "w": 480,
+          "h": 296,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 656,
+          "y": 952,
+          "w": 480,
+          "h": 296,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 139.6,
+          "y": 1267.9,
+          "w": 328.8,
+          "h": 204.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 75.6,
+          "minSize": 34,
+          "color": "#99AA7E",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 139.6,
+          "y": 1472.3,
+          "w": 316.8,
+          "h": 62.5,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 41.7,
+          "minSize": 18.7,
+          "color": "#9AAB80",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x3",
+          "role": "names",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 786.9,
+          "y": 1302.9,
+          "w": 265.2,
+          "h": 165.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 61.2,
+          "minSize": 27.5,
+          "color": "#9DAE83",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x4",
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 785.9,
+          "y": 1472.2,
+          "w": 253.2,
+          "h": 44.6,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 29.8,
+          "minSize": 13.4,
+          "color": "#9CAD83",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/fresh-green-floral-frame-3-078-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/fresh-green-floral-frame-3-078-3/4x6/sample-zh.webp",
+          "ko": "/templates/fresh-green-floral-frame-3-078-3/4x6/sample-ko.webp",
+          "en": "/templates/fresh-green-floral-frame-3-078-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/fresh-green-floral-frame-3-078-3/4x6/preview-zh.webp",
+          "ko": "/templates/fresh-green-floral-frame-3-078-3/4x6/preview-ko.webp",
+          "en": "/templates/fresh-green-floral-frame-3-078-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

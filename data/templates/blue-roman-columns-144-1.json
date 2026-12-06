@@ -1,0 +1,116 @@
+{
+  "id": "1fee1c73-4cc2-5af3-bb2a-1a0072737f86",
+  "slug": "blue-roman-columns-144-1",
+  "name": {
+    "zh": "蓝色罗马柱",
+    "ko": "블루 로마 기둥",
+    "en": "Blue Roman Columns"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "vintage"
+  ],
+  "colors": [
+    "blue"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:07.692Z",
+  "updatedAt": "2026-11-23T12:30:35.510Z",
+  "series": "p144",
+  "layouts": [
+    {
+      "id": "p144-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/blue-roman-columns-144-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 88,
+          "y": 96,
+          "w": 1232,
+          "h": 1016,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1209.6,
+          "y": 831.2,
+          "w": 530.4,
+          "h": 165.6,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 61.8,
+          "minSize": 30.9,
+          "color": "#5068C0",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1378.2,
+          "y": 1008.9,
+          "w": 359.7,
+          "h": 64.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 51.4,
+          "minSize": 25.7,
+          "color": "#4869C6",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/blue-roman-columns-144-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/blue-roman-columns-144-1/6x4/sample-zh.webp",
+          "ko": "/templates/blue-roman-columns-144-1/6x4/sample-ko.webp",
+          "en": "/templates/blue-roman-columns-144-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/blue-roman-columns-144-1/6x4/preview-zh.webp",
+          "ko": "/templates/blue-roman-columns-144-1/6x4/preview-ko.webp",
+          "en": "/templates/blue-roman-columns-144-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

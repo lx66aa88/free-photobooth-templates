@@ -1,0 +1,206 @@
+{
+  "id": "e0faed8e-9151-5abb-97c5-63b8805e0b34",
+  "slug": "red-couple-minimal-12-122-12",
+  "name": {
+    "zh": "红色新人简约 · 12",
+    "ko": "레드 커플 미니멀 · 12",
+    "en": "Red Couple Minimal · 12"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:42.692Z",
+  "updatedAt": "2026-11-23T12:30:35.454Z",
+  "series": "p122",
+  "layouts": [
+    {
+      "id": "p122-12-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-couple-minimal-12-122-12/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 56,
+          "y": 176,
+          "w": 496,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 656,
+          "y": 176,
+          "w": 496,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 56,
+          "y": 568,
+          "w": 496,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 656,
+          "y": 568,
+          "w": 496,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 56,
+          "y": 968,
+          "w": 496,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 656,
+          "y": 968,
+          "w": 496,
+          "h": 352,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}}",
+          "x": 60,
+          "y": 1397.6,
+          "w": 427.8,
+          "h": 220.8,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 61.1,
+          "minSize": 30.6,
+          "color": "#FFFFFF",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 114,
+          "y": 1652.9,
+          "w": 224.6,
+          "h": 40.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 32.1,
+          "minSize": 16,
+          "color": "#FFFFFF",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-3",
+          "role": "names",
+          "text": "{{bride}}",
+          "x": 646,
+          "y": 1399.6,
+          "w": 427.8,
+          "h": 220.8,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 61.1,
+          "minSize": 30.6,
+          "color": "#FFFFFF",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 722,
+          "y": 1656.9,
+          "w": 224.6,
+          "h": 40.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 32.1,
+          "minSize": 16,
+          "color": "#FFFFFF",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-couple-minimal-12-122-12/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-couple-minimal-12-122-12/4x6/sample-zh.webp",
+          "ko": "/templates/red-couple-minimal-12-122-12/4x6/sample-ko.webp",
+          "en": "/templates/red-couple-minimal-12-122-12/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-couple-minimal-12-122-12/4x6/preview-zh.webp",
+          "ko": "/templates/red-couple-minimal-12-122-12/4x6/preview-ko.webp",
+          "en": "/templates/red-couple-minimal-12-122-12/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

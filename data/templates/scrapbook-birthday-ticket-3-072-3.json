@@ -1,0 +1,208 @@
+{
+  "id": "bc6b71fb-86d9-5c0e-a8e3-9c09d2d20051",
+  "slug": "scrapbook-birthday-ticket-3-072-3",
+  "name": {
+    "zh": "手账生日票 · 3",
+    "ko": "다이어리 생일 티켓 · 3",
+    "en": "Scrapbook Birthday Ticket · 3"
+  },
+  "category": "birthday",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:04.692Z",
+  "updatedAt": "2026-11-23T12:30:35.294Z",
+  "downloads": 0,
+  "series": "p072",
+  "layouts": [
+    {
+      "id": "p072-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/scrapbook-birthday-ticket-3-072-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 80,
+          "y": 240,
+          "w": 424,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 688,
+          "y": 240,
+          "w": 424,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 80,
+          "y": 616,
+          "w": 424,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 688,
+          "y": 616,
+          "w": 424,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 80,
+          "y": 992,
+          "w": 424,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 688,
+          "y": 992,
+          "w": 424,
+          "h": 344,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 158.1,
+          "y": 140.1,
+          "w": 262.8,
+          "h": 82.9,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 55.3,
+          "minSize": 24.9,
+          "color": "#716150",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x2",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 779.3,
+          "y": 157.3,
+          "w": 272.4,
+          "h": 71.4,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 47.6,
+          "minSize": 21.4,
+          "color": "#53524D",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 145.3,
+          "y": 1597.2,
+          "w": 284.4,
+          "h": 35.7,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 23.8,
+          "minSize": 10.7,
+          "color": "#FCB276",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 770,
+          "y": 1593.3,
+          "w": 288,
+          "h": 43.4,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 28.9,
+          "minSize": 13,
+          "color": "#FCB276",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/scrapbook-birthday-ticket-3-072-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/scrapbook-birthday-ticket-3-072-3/4x6/sample-zh.webp",
+          "ko": "/templates/scrapbook-birthday-ticket-3-072-3/4x6/sample-ko.webp",
+          "en": "/templates/scrapbook-birthday-ticket-3-072-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/scrapbook-birthday-ticket-3-072-3/4x6/preview-zh.webp",
+          "ko": "/templates/scrapbook-birthday-ticket-3-072-3/4x6/preview-ko.webp",
+          "en": "/templates/scrapbook-birthday-ticket-3-072-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

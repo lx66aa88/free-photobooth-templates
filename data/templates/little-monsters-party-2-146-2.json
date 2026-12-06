@@ -1,0 +1,125 @@
+{
+  "id": "ea684272-40cf-5572-9f34-ae5afe8cb7c4",
+  "slug": "little-monsters-party-2-146-2",
+  "name": {
+    "zh": "小怪兽派对 · 2",
+    "ko": "꼬마 몬스터 파티 · 2",
+    "en": "Little Monsters Party · 2"
+  },
+  "category": "birthday",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:23:59.692Z",
+  "updatedAt": "2026-11-23T12:30:35.515Z",
+  "downloads": 0,
+  "series": "p146",
+  "layouts": [
+    {
+      "id": "p146-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/little-monsters-party-2-146-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 200,
+          "y": 136,
+          "w": 800,
+          "h": 568,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 200,
+          "y": 760,
+          "w": 800,
+          "h": 560,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{name}}'s party",
+          "x": 550,
+          "y": 1560.5,
+          "w": 590,
+          "h": 95,
+          "rotation": 0,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Nanum Pen Script"
+            ],
+            "weight": 400
+          },
+          "size": 76,
+          "minSize": 38.1,
+          "color": "#5086C5",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 926.9,
+          "y": 1534.5,
+          "w": 169.2,
+          "h": 23,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 15.3,
+          "minSize": 10,
+          "color": "#5C85BF",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/little-monsters-party-2-146-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/little-monsters-party-2-146-2/4x6/sample-zh.webp",
+          "ko": "/templates/little-monsters-party-2-146-2/4x6/sample-ko.webp",
+          "en": "/templates/little-monsters-party-2-146-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/little-monsters-party-2-146-2/4x6/preview-zh.webp",
+          "ko": "/templates/little-monsters-party-2-146-2/4x6/preview-ko.webp",
+          "en": "/templates/little-monsters-party-2-146-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

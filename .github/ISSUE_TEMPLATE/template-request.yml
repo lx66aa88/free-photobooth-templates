@@ -1,0 +1,47 @@
+name: "🎨 Template request · 模板需求 · 템플릿 요청"
+description: "Ask for a new style, occasion or size · 想要新风格、新场景或新尺寸 · 새로운 스타일·행사·규격 요청"
+title: "[Template] "
+labels: ["template request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search existing requests first and 👍 them instead of opening a duplicate. Requests with the most 👍 get made first.
+        先搜一下有没有人提过，有的话点 👍 就好。👍 多的优先做。
+        먼저 비슷한 요청이 있는지 찾아보고, 있다면 👍를 눌러 주세요. 👍가 많은 요청부터 만들어요.
+  - type: dropdown
+    id: occasion
+    attributes:
+      label: "Occasion · 场景 · 행사"
+      options:
+        - "Wedding · 婚礼 · 웨딩"
+        - "Birthday · 生日 · 생일"
+        - "First birthday · 周岁宴 · 돌잔치"
+        - "Graduation · 毕业 · 졸업"
+        - "Holiday · 节日 · 명절/시즌"
+        - "Corporate · 企业活动 · 기업 행사"
+        - "Other · 其他 · 기타"
+    validations:
+      required: true
+  - type: checkboxes
+    id: sizes
+    attributes:
+      label: "Size · 尺寸 · 규격"
+      options:
+        - label: "2×6 strip · 条状 · 스트립"
+        - label: "4×6 portrait · 竖版 · 세로"
+        - label: "6×4 landscape · 横版 · 가로"
+        - label: "Welcome screen · 欢迎屏 · 웰컴 스크린"
+  - type: textarea
+    id: description
+    attributes:
+      label: "What should it look like? · 想要什么样的？ · 어떤 느낌이면 좋을까요?"
+      description: "Style, colors, number of photos, text… Links or pictures for reference are welcome. · 风格、颜色、几张照片、文字……可以附参考图。 · 스타일, 색상, 사진 개수, 문구… 참고 이미지도 환영해요."
+    validations:
+      required: true
+  - type: checkboxes
+    id: design
+    attributes:
+      label: "Sharing your own design? · 提供自己的设计稿？ · 직접 만든 디자인을 공유하나요?"
+      options:
+        - label: "I made the attached design myself and agree to share it under the MIT license · 附件是我自己的原创设计，同意以 MIT 授权共享 · 첨부한 디자인은 제가 직접 만들었고 MIT 라이선스로 공유하는 데 동의해요"

@@ -1,0 +1,117 @@
+{
+  "id": "b81d1ab2-2a2f-59fa-8b41-dd18c8b83796",
+  "slug": "modern-chinese-red-and-gold-6-127-6",
+  "name": {
+    "zh": "新中式红金 · 6",
+    "ko": "모던 중국풍 레드 골드 · 6",
+    "en": "Modern Chinese Red & Gold · 6"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "chinese-festive"
+  ],
+  "colors": [
+    "red"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:18.692Z",
+  "updatedAt": "2026-11-23T12:30:35.470Z",
+  "downloads": 0,
+  "series": "p127",
+  "layouts": [
+    {
+      "id": "p127-6-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/modern-chinese-red-and-gold-6-127-6/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 224,
+          "y": 136,
+          "w": 1368,
+          "h": 912,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 784.2,
+          "y": 1065.7,
+          "w": 225.6,
+          "h": 74.3,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 49.5,
+          "minSize": 22.3,
+          "color": "#E7A73A",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1468,
+          "y": 80.2,
+          "w": 272,
+          "h": 53.6,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 35.7,
+          "minSize": 16.1,
+          "color": "#E39740",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/modern-chinese-red-and-gold-6-127-6/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/modern-chinese-red-and-gold-6-127-6/6x4/sample-zh.webp",
+          "ko": "/templates/modern-chinese-red-and-gold-6-127-6/6x4/sample-ko.webp",
+          "en": "/templates/modern-chinese-red-and-gold-6-127-6/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/modern-chinese-red-and-gold-6-127-6/6x4/preview-zh.webp",
+          "ko": "/templates/modern-chinese-red-and-gold-6-127-6/6x4/preview-ko.webp",
+          "en": "/templates/modern-chinese-red-and-gold-6-127-6/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

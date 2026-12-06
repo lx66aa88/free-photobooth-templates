@@ -1,0 +1,208 @@
+{
+  "id": "ca2d8ab8-49cd-543e-b74b-faa1e2f1974c",
+  "slug": "line-drawn-couple-3-102-3",
+  "name": {
+    "zh": "线稿新人囍字 · 3",
+    "ko": "라인 드로잉 커플 · 3",
+    "en": "Line-Drawn Couple · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:14.692Z",
+  "updatedAt": "2026-11-23T12:30:35.360Z",
+  "downloads": 0,
+  "series": "p102",
+  "layouts": [
+    {
+      "id": "p102-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/line-drawn-couple-3-102-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 72,
+          "y": 200,
+          "w": 480,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 640,
+          "y": 200,
+          "w": 488,
+          "h": 352,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 72,
+          "y": 576,
+          "w": 480,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 648,
+          "y": 576,
+          "w": 480,
+          "h": 352,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 72,
+          "y": 952,
+          "w": 480,
+          "h": 352,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 648,
+          "y": 960,
+          "w": 480,
+          "h": 344,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}}",
+          "x": 74.1,
+          "y": 1432,
+          "w": 130.9,
+          "h": 56.1,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 37.4,
+          "minSize": 16.8,
+          "color": "#663028",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x2",
+          "role": "names",
+          "text": "{{bride}}",
+          "x": 423.6,
+          "y": 1468.3,
+          "w": 107.9,
+          "h": 67.5,
+          "rotation": 0,
+          "font": {
+            "family": "Playfair Display",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 700
+          },
+          "size": 45,
+          "minSize": 20.3,
+          "color": "#673229",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x3",
+          "role": "names",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 586,
+          "y": 1332.2,
+          "w": 554,
+          "h": 327.6,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 128.4,
+          "minSize": 57.8,
+          "color": "#F2EDEC",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 750.8,
+          "y": 1662.8,
+          "w": 266.4,
+          "h": 29.3,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 19.6,
+          "minSize": 10,
+          "color": "#CFBDBB",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/line-drawn-couple-3-102-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/line-drawn-couple-3-102-3/4x6/sample-zh.webp",
+          "ko": "/templates/line-drawn-couple-3-102-3/4x6/sample-ko.webp",
+          "en": "/templates/line-drawn-couple-3-102-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/line-drawn-couple-3-102-3/4x6/preview-zh.webp",
+          "ko": "/templates/line-drawn-couple-3-102-3/4x6/preview-ko.webp",
+          "en": "/templates/line-drawn-couple-3-102-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

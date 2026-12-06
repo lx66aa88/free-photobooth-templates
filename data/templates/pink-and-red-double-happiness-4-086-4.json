@@ -1,0 +1,209 @@
+{
+  "id": "635c9d68-cc4e-5fca-a645-d8f2606f4ba5",
+  "slug": "pink-and-red-double-happiness-4-086-4",
+  "name": {
+    "zh": "粉底红囍 · 4",
+    "ko": "핑크 레드 쌍희 · 4",
+    "en": "Pink & Red Double Happiness · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "chinese-festive"
+  ],
+  "colors": [
+    "pink",
+    "red"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:12.692Z",
+  "updatedAt": "2026-11-23T12:30:35.327Z",
+  "downloads": 0,
+  "series": "p086",
+  "layouts": [
+    {
+      "id": "p086-4-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-and-red-double-happiness-4-086-4/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 70,
+          "y": 70,
+          "w": 490,
+          "h": 365,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 640,
+          "y": 70,
+          "w": 490,
+          "h": 365,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 70,
+          "y": 460,
+          "w": 490,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 640,
+          "y": 460,
+          "w": 490,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 70,
+          "y": 845,
+          "w": 490,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 640,
+          "y": 845,
+          "w": 490,
+          "h": 360,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 216.7,
+          "y": 1352.4,
+          "w": 243.6,
+          "h": 71.1,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 26.4,
+          "minSize": 11.9,
+          "color": "#DA3537",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 236.8,
+          "y": 1445.1,
+          "w": 134.4,
+          "h": 26.8,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 17.8,
+          "minSize": 10,
+          "color": "#DA3638",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x3",
+          "role": "names",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 783.8,
+          "y": 1346.8,
+          "w": 242.4,
+          "h": 80.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 29.8,
+          "minSize": 13.4,
+          "color": "#DA373A",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 802.1,
+          "y": 1445.5,
+          "w": 130.8,
+          "h": 23,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 15.3,
+          "minSize": 10,
+          "color": "#DB393C",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-and-red-double-happiness-4-086-4/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-and-red-double-happiness-4-086-4/4x6/sample-zh.webp",
+          "ko": "/templates/pink-and-red-double-happiness-4-086-4/4x6/sample-ko.webp",
+          "en": "/templates/pink-and-red-double-happiness-4-086-4/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-and-red-double-happiness-4-086-4/4x6/preview-zh.webp",
+          "ko": "/templates/pink-and-red-double-happiness-4-086-4/4x6/preview-ko.webp",
+          "en": "/templates/pink-and-red-double-happiness-4-086-4/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "id": "1cf7e865-7427-55e8-87ab-4391280eba31",
+  "slug": "green-vintage-floral-152-1",
+  "name": {
+    "zh": "绿色复古小花",
+    "ko": "그린 빈티지 플라워",
+    "en": "Green Vintage Floral"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "vintage"
+  ],
+  "colors": [
+    "green"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:23:38.692Z",
+  "updatedAt": "2026-11-23T12:30:35.529Z",
+  "series": "p152",
+  "layouts": [
+    {
+      "id": "p152-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/green-vintage-floral-152-1/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 48,
+          "y": 288,
+          "w": 520,
+          "h": 352,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 632,
+          "y": 288,
+          "w": 520,
+          "h": 352,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 48,
+          "y": 664,
+          "w": 520,
+          "h": 352,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 632,
+          "y": 664,
+          "w": 520,
+          "h": 352,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 48,
+          "y": 1048,
+          "w": 520,
+          "h": 352,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 632,
+          "y": 1048,
+          "w": 520,
+          "h": 352,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "WEDDING DAY",
+          "x": 105.2,
+          "y": 143.5,
+          "w": 399.6,
+          "h": 39.1,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 28.9,
+          "minSize": 14.5,
+          "color": "#4F3722",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "WEDDING DAY",
+          "x": 683.1,
+          "y": 127.8,
+          "w": 401.8,
+          "h": 68.3,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 54.7,
+          "minSize": 27.3,
+          "color": "#FFFFFF",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-6",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 210.7,
+          "y": 1685.9,
+          "w": 166.6,
+          "h": 32.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 23.8,
+          "minSize": 11.9,
+          "color": "#4F3722",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-7",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 778.9,
+          "y": 1639.3,
+          "w": 214.2,
+          "h": 41.4,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 30.6,
+          "minSize": 15.3,
+          "color": "#5F8A66",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-8",
+          "role": "custom",
+          "text": "{{groom}} & {{bride}}",
+          "x": 653,
+          "y": 1489.1,
+          "w": 460.1,
+          "h": 125.9,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 100.7,
+          "minSize": 50.4,
+          "color": "#5F8A66",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/green-vintage-floral-152-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/green-vintage-floral-152-1/4x6/sample-zh.webp",
+          "ko": "/templates/green-vintage-floral-152-1/4x6/sample-ko.webp",
+          "en": "/templates/green-vintage-floral-152-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/green-vintage-floral-152-1/4x6/preview-zh.webp",
+          "ko": "/templates/green-vintage-floral-152-1/4x6/preview-ko.webp",
+          "en": "/templates/green-vintage-floral-152-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

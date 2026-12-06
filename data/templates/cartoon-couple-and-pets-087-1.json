@@ -1,0 +1,235 @@
+{
+  "id": "e37c6338-d5b7-5c54-96a9-c4f38823e2f3",
+  "slug": "cartoon-couple-and-pets-087-1",
+  "name": {
+    "zh": "卡通新人萌宠",
+    "ko": "카툰 커플과 반려동물",
+    "en": "Cartoon Couple & Pets"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:11.692Z",
+  "updatedAt": "2026-11-23T12:30:35.327Z",
+  "series": "p087",
+  "layouts": [
+    {
+      "id": "p087-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/cartoon-couple-and-pets-087-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 45,
+          "y": 45,
+          "w": 599,
+          "h": 514,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 655,
+          "y": 45,
+          "w": 599,
+          "h": 514,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 45,
+          "y": 650,
+          "w": 599,
+          "h": 514,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 655,
+          "y": 655,
+          "w": 599,
+          "h": 509,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1422.3,
+          "y": 99.1,
+          "w": 314.5,
+          "h": 64.2,
+          "rotation": -10.6,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 37.8,
+          "minSize": 18.9,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-4",
+          "role": "custom",
+          "text": "Happy\n Wedding",
+          "x": 1336.2,
+          "y": 665.1,
+          "w": 403.8,
+          "h": 224.4,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 84.2,
+          "minSize": 42.1,
+          "color": "#D65484",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-5",
+          "role": "names",
+          "text": "{{groom}}",
+          "x": 1270.1,
+          "y": 914.1,
+          "w": 469.9,
+          "h": 83.9,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 67.1,
+          "minSize": 33.6,
+          "color": "#E66D53",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-7",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1469,
+          "y": 1092.8,
+          "w": 264.3,
+          "h": 47.2,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 37.8,
+          "minSize": 18.9,
+          "color": "#D87F6C",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-6",
+          "role": "custom",
+          "text": "＆",
+          "x": 1467.7,
+          "y": 1015.5,
+          "w": 25.8,
+          "h": 47.2,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 37.8,
+          "minSize": 18.9,
+          "color": "#E66D53",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-8",
+          "role": "names",
+          "text": "{{bride}}",
+          "x": 1270.1,
+          "y": 996.5,
+          "w": 469.9,
+          "h": 83.9,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 67.1,
+          "minSize": 33.6,
+          "color": "#E66D53",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/cartoon-couple-and-pets-087-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/cartoon-couple-and-pets-087-1/6x4/sample-zh.webp",
+          "ko": "/templates/cartoon-couple-and-pets-087-1/6x4/sample-ko.webp",
+          "en": "/templates/cartoon-couple-and-pets-087-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/cartoon-couple-and-pets-087-1/6x4/preview-zh.webp",
+          "ko": "/templates/cartoon-couple-and-pets-087-1/6x4/preview-ko.webp",
+          "en": "/templates/cartoon-couple-and-pets-087-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "366bc6c9-28e7-563a-ad87-b0f25fe0ae50",
+  "slug": "blue-line-couple-3-116-3",
+  "name": {
+    "zh": "蓝色线稿新人 · 3",
+    "ko": "블루 라인 커플 · 3",
+    "en": "Blue Line Couple · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:14.692Z",
+  "updatedAt": "2026-11-23T12:30:35.395Z",
+  "series": "p116",
+  "layouts": [
+    {
+      "id": "p116-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/blue-line-couple-3-116-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 629,
+          "y": 804,
+          "w": 544,
+          "h": 369,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 629,
+          "y": 416,
+          "w": 544,
+          "h": 369,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 629,
+          "y": 28,
+          "w": 544,
+          "h": 369,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 28,
+          "y": 1401,
+          "w": 544,
+          "h": 369,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 28,
+          "y": 1013,
+          "w": 544,
+          "h": 369,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 28,
+          "y": 625,
+          "w": 544,
+          "h": 369,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 817,
+          "y": 1698.3,
+          "w": 233.3,
+          "h": 41.7,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 33.3,
+          "minSize": 16.7,
+          "color": "#04014A",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 742.2,
+          "y": 1687.9,
+          "w": 397.8,
+          "h": 52.1,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 41.7,
+          "minSize": 20.8,
+          "color": "#04014A",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 140,
+          "y": 567.2,
+          "w": 233.3,
+          "h": 41.7,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 33.3,
+          "minSize": 16.7,
+          "color": "#04014A",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-4",
+          "role": "names",
+          "text": "{{groom}}",
+          "x": 119,
+          "y": 221.1,
+          "w": 309.4,
+          "h": 151.8,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 41.7,
+          "minSize": 20.8,
+          "color": "#04014A",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-5",
+          "role": "custom",
+          "text": "＆",
+          "x": 237,
+          "y": 376,
+          "w": 38.9,
+          "h": 52.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 41.7,
+          "minSize": 20.8,
+          "color": "#04014A",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-6",
+          "role": "names",
+          "text": "{{bride}}",
+          "x": 288,
+          "y": 416.2,
+          "w": 366.6,
+          "h": 135.7,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 41.7,
+          "minSize": 20.8,
+          "color": "#04014A",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-7",
+          "role": "custom",
+          "text": "Welcome to our wedding",
+          "x": 63.3,
+          "y": 69.9,
+          "w": 542.2,
+          "h": 190.9,
+          "rotation": -2.1,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 40.6,
+          "minSize": 20.3,
+          "color": "#04014A",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/blue-line-couple-3-116-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/blue-line-couple-3-116-3/4x6/sample-zh.webp",
+          "ko": "/templates/blue-line-couple-3-116-3/4x6/sample-ko.webp",
+          "en": "/templates/blue-line-couple-3-116-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/blue-line-couple-3-116-3/4x6/preview-zh.webp",
+          "ko": "/templates/blue-line-couple-3-116-3/4x6/preview-ko.webp",
+          "en": "/templates/blue-line-couple-3-116-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "20d4a546-c621-55a4-9856-ca5edcf9f6bc",
+  "slug": "white-wildflowers-130-1",
+  "name": {
+    "zh": "白色野花",
+    "ko": "화이트 들꽃",
+    "en": "White Wildflowers"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "white"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:06.692Z",
+  "updatedAt": "2026-11-23T12:30:35.478Z",
+  "series": "p130",
+  "layouts": [
+    {
+      "id": "p130-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/white-wildflowers-130-1/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 128,
+          "y": 224,
+          "w": 952,
+          "h": 602,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 124,
+          "y": 848,
+          "w": 952,
+          "h": 602,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 60,
+          "y": 1469.3,
+          "w": 1080,
+          "h": 195.3,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 156.3,
+          "minSize": 78.1,
+          "color": "#000000",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 462,
+          "y": 1677.5,
+          "w": 358.8,
+          "h": 62.5,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 50,
+          "minSize": 25,
+          "color": "#000000",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/white-wildflowers-130-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/white-wildflowers-130-1/4x6/sample-zh.webp",
+          "ko": "/templates/white-wildflowers-130-1/4x6/sample-ko.webp",
+          "en": "/templates/white-wildflowers-130-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/white-wildflowers-130-1/4x6/preview-zh.webp",
+          "ko": "/templates/white-wildflowers-130-1/4x6/preview-ko.webp",
+          "en": "/templates/white-wildflowers-130-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

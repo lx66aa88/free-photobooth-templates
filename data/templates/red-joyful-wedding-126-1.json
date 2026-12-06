@@ -1,0 +1,108 @@
+{
+  "id": "a9db8cb9-1a85-5772-ad48-a37992e59b4b",
+  "slug": "red-joyful-wedding-126-1",
+  "name": {
+    "zh": "红色吾家有喜",
+    "ko": "레드 경사",
+    "en": "Red Joyful Wedding"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "chinese-festive"
+  ],
+  "colors": [
+    "red"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:31.692Z",
+  "updatedAt": "2026-11-23T12:30:35.464Z",
+  "downloads": 0,
+  "series": "p126",
+  "layouts": [
+    {
+      "id": "p126-1-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-joyful-wedding-126-1/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 583.3,
+          "y": 583.4,
+          "w": 856.7,
+          "h": 114.3,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 91.4,
+          "minSize": 45.7,
+          "color": "#FCEBC7",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 839.9,
+          "y": 738.1,
+          "w": 361.2,
+          "h": 63.8,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 42.5,
+          "minSize": 19.1,
+          "color": "#D5A996",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-joyful-wedding-126-1/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-joyful-wedding-126-1/welcome/sample-zh.webp",
+          "ko": "/templates/red-joyful-wedding-126-1/welcome/sample-ko.webp",
+          "en": "/templates/red-joyful-wedding-126-1/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-joyful-wedding-126-1/welcome/preview-zh.webp",
+          "ko": "/templates/red-joyful-wedding-126-1/welcome/preview-ko.webp",
+          "en": "/templates/red-joyful-wedding-126-1/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

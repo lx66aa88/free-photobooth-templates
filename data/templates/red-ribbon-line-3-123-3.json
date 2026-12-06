@@ -1,0 +1,116 @@
+{
+  "id": "d613de10-25bc-5dba-89f6-49a1ab1d278e",
+  "slug": "red-ribbon-line-3-123-3",
+  "name": {
+    "zh": "红丝带简约 · 3",
+    "ko": "레드 리본 라인 · 3",
+    "en": "Red Ribbon Line · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:39.692Z",
+  "updatedAt": "2026-11-23T12:30:35.460Z",
+  "series": "p123",
+  "layouts": [
+    {
+      "id": "p123-3-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-ribbon-line-3-123-3/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 144,
+          "y": 88,
+          "w": 1496,
+          "h": 960,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 422.7,
+          "y": 1030.1,
+          "w": 964.6,
+          "h": 109.9,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 87.9,
+          "minSize": 44,
+          "color": "#C63330",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1399.4,
+          "y": 1121.6,
+          "w": 340.6,
+          "h": 18.4,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 13.6,
+          "minSize": 8,
+          "color": "#C63330",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-ribbon-line-3-123-3/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-ribbon-line-3-123-3/6x4/sample-zh.webp",
+          "ko": "/templates/red-ribbon-line-3-123-3/6x4/sample-ko.webp",
+          "en": "/templates/red-ribbon-line-3-123-3/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-ribbon-line-3-123-3/6x4/preview-zh.webp",
+          "ko": "/templates/red-ribbon-line-3-123-3/6x4/preview-ko.webp",
+          "en": "/templates/red-ribbon-line-3-123-3/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

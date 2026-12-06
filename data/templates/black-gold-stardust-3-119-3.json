@@ -1,0 +1,117 @@
+{
+  "id": "3e5d20c8-cabb-509a-94b9-3b2aefe240f8",
+  "slug": "black-gold-stardust-3-119-3",
+  "name": {
+    "zh": "黑金星光 · 3",
+    "ko": "블랙 골드 스타더스트 · 3",
+    "en": "Black Gold Stardust · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "gold",
+    "black"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:02.692Z",
+  "updatedAt": "2026-11-23T12:30:35.445Z",
+  "series": "p119",
+  "layouts": [
+    {
+      "id": "p119-3-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/black-gold-stardust-3-119-3/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 144,
+          "y": 56,
+          "w": 1512,
+          "h": 872,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 557.8,
+          "y": 910,
+          "w": 654.5,
+          "h": 230,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 89.9,
+          "minSize": 45,
+          "color": "#FFDEA7",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1384,
+          "y": 956.1,
+          "w": 233.9,
+          "h": 41.8,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 33.4,
+          "minSize": 16.7,
+          "color": "#FFDEA7",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/black-gold-stardust-3-119-3/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/black-gold-stardust-3-119-3/6x4/sample-zh.webp",
+          "ko": "/templates/black-gold-stardust-3-119-3/6x4/sample-ko.webp",
+          "en": "/templates/black-gold-stardust-3-119-3/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/black-gold-stardust-3-119-3/6x4/preview-zh.webp",
+          "ko": "/templates/black-gold-stardust-3-119-3/6x4/preview-ko.webp",
+          "en": "/templates/black-gold-stardust-3-119-3/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

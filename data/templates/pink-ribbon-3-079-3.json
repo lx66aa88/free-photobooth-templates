@@ -1,0 +1,158 @@
+{
+  "id": "f45c2fda-35c6-54bb-b839-f82bd86c0b6b",
+  "slug": "pink-ribbon-3-079-3",
+  "name": {
+    "zh": "粉色蝴蝶结 · 3",
+    "ko": "핑크 리본 · 3",
+    "en": "Pink Ribbon · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:39.692Z",
+  "updatedAt": "2026-11-23T12:30:35.312Z",
+  "downloads": 0,
+  "series": "p079",
+  "layouts": [
+    {
+      "id": "p079-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-ribbon-3-079-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 80,
+          "y": 112,
+          "w": 424,
+          "h": 376,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 688,
+          "y": 112,
+          "w": 432,
+          "h": 376,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 80,
+          "y": 520,
+          "w": 424,
+          "h": 376,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 688,
+          "y": 520,
+          "w": 432,
+          "h": 376,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 80,
+          "y": 928,
+          "w": 424,
+          "h": 376,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 688,
+          "y": 928,
+          "w": 432,
+          "h": 376,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 98.4,
+          "y": 1530.3,
+          "w": 379.2,
+          "h": 43.4,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 28.9,
+          "minSize": 13,
+          "color": "#F5746B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x2",
+          "role": "names",
+          "text": "{{groom}}\n&\n{{bride}}",
+          "x": 779.8,
+          "y": 1489.4,
+          "w": 266.4,
+          "h": 174.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 44.7,
+          "minSize": 20.1,
+          "color": "#F35F57",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-ribbon-3-079-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-ribbon-3-079-3/4x6/sample-zh.webp",
+          "ko": "/templates/pink-ribbon-3-079-3/4x6/sample-ko.webp",
+          "en": "/templates/pink-ribbon-3-079-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-ribbon-3-079-3/4x6/preview-zh.webp",
+          "ko": "/templates/pink-ribbon-3-079-3/4x6/preview-ko.webp",
+          "en": "/templates/pink-ribbon-3-079-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

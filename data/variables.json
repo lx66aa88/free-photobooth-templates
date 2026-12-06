@@ -1,0 +1,53 @@
+{
+  "$comment": "模板变量字典。模板文字里用 {{key}} 引用：日期可写 {{date|dot}} / {{date|long}} / {{date|upper}} / {{date|year}}，名字取首字母写 {{groom|initial}}。一键换名表单、批量 CSV 的列都根据模板实际用到的变量自动生成。samples 为各语言的示例值：default 为通用，byCategory 按场景覆盖。",
+  "variables": [
+    { "key": "groom", "type": "text", "maxLength": 24, "label": { "zh": "新郎", "ko": "신랑", "en": "Groom" } },
+    { "key": "bride", "type": "text", "maxLength": 24, "label": { "zh": "新娘", "ko": "신부", "en": "Bride" } },
+    { "key": "name", "type": "text", "maxLength": 32, "label": { "zh": "主角名字", "ko": "주인공 이름", "en": "Name" } },
+    { "key": "title", "type": "text", "maxLength": 40, "label": { "zh": "活动标题", "ko": "행사명", "en": "Event title" } },
+    { "key": "date", "type": "date", "maxLength": 32, "label": { "zh": "日期", "ko": "날짜", "en": "Date" } },
+    { "key": "venue", "type": "text", "maxLength": 40, "label": { "zh": "场地", "ko": "장소", "en": "Venue" } },
+    { "key": "message", "type": "text", "maxLength": 60, "label": { "zh": "寄语", "ko": "문구", "en": "Message" } },
+    { "key": "studio", "type": "text", "maxLength": 32, "label": { "zh": "商家名称", "ko": "업체명", "en": "Studio name" } },
+    { "key": "logo", "type": "image", "maxLength": 0, "label": { "zh": "Logo", "ko": "로고", "en": "Logo" } }
+  ],
+  "samples": {
+    "default": {
+      "zh": { "groom": "浩然", "bride": "思琪", "name": "安安", "title": "年度盛典", "date": "2026-05-20", "venue": "上海 · 花园礼堂", "message": "谢谢你来", "studio": "你的照相亭" },
+      "ko": { "groom": "민준", "bride": "서연", "name": "지민", "title": "송년의 밤", "date": "2026-05-20", "venue": "서울 · 가든홀", "message": "와 주셔서 감사합니다", "studio": "우리 포토부스" },
+      "en": { "groom": "Daniel", "bride": "Grace", "name": "Mia", "title": "Annual Gala", "date": "2026-05-20", "venue": "The Garden Hall", "message": "Thanks for coming", "studio": "Your Booth Co." }
+    },
+    "byCategory": {
+      "wedding": {
+        "zh": { "message": "谢谢你见证我们的幸福" },
+        "ko": { "message": "함께해 주셔서 감사합니다" },
+        "en": { "message": "Thank you for sharing our day" }
+      },
+      "birthday": {
+        "zh": { "name": "安安", "message": "生日快乐" },
+        "ko": { "name": "지민", "message": "생일 축하해" },
+        "en": { "name": "Mia", "message": "Happy Birthday" }
+      },
+      "first-birthday": {
+        "zh": { "name": "小满", "message": "宝贝周岁快乐" },
+        "ko": { "name": "하윤", "message": "첫 번째 생일을 축하해" },
+        "en": { "name": "Olivia", "message": "Happy 1st Birthday" }
+      },
+      "graduation": {
+        "zh": { "name": "林一诺", "message": "毕业快乐 · 2026 届" },
+        "ko": { "name": "김지우", "message": "졸업을 축하합니다" },
+        "en": { "name": "Ethan Lee", "message": "Class of 2026" }
+      },
+      "corporate": {
+        "zh": { "title": "2026 年度盛典", "message": "感谢莅临" },
+        "ko": { "title": "2026 송년의 밤", "message": "참석해 주셔서 감사합니다" },
+        "en": { "title": "Annual Gala 2026", "message": "Thank you for joining us" }
+      },
+      "holiday": {
+        "zh": { "message": "新春快乐", "title": "阖家团圆" },
+        "ko": { "message": "새해 복 많이 받으세요", "title": "행복한 설날" },
+        "en": { "message": "Happy Lunar New Year", "title": "Year of Joy" }
+      }
+    }
+  }
+}

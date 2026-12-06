@@ -1,0 +1,377 @@
+{
+  "id": "4a20f802-762f-5fdc-8815-780862d813e3",
+  "slug": "chinese-festive-wedding-cream",
+  "name": {
+    "zh": "米金喜韵 · 婚礼",
+    "ko": "크림 레드 · 웨딩",
+    "en": "Cream & Cinnabar · Wedding"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "chinese-festive"
+  ],
+  "colors": [
+    "cream",
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "sample-generator",
+  "status": "published",
+  "createdAt": "2026-10-16T09:00:00.000Z",
+  "updatedAt": "2026-10-16T09:00:00.000Z",
+  "layouts": [
+    {
+      "id": "chinese-festive-wedding-cream-2x6",
+      "size": "2x6",
+      "canvas": {
+        "width": 600,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/chinese-festive-wedding-cream/2x6/background.svg"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 80,
+          "y": 110,
+          "w": 440,
+          "h": 320,
+          "rotation": 0,
+          "frame": {
+            "color": "#C59A45",
+            "width": 6,
+            "radius": 0
+          }
+        },
+        {
+          "id": "photo-2",
+          "x": 80,
+          "y": 460,
+          "w": 440,
+          "h": 320,
+          "rotation": 0,
+          "frame": {
+            "color": "#C59A45",
+            "width": 6,
+            "radius": 0
+          }
+        },
+        {
+          "id": "photo-3",
+          "x": 80,
+          "y": 810,
+          "w": 440,
+          "h": 320,
+          "rotation": 0,
+          "frame": {
+            "color": "#C59A45",
+            "width": 6,
+            "radius": 0
+          }
+        }
+      ],
+      "texts": [
+        {
+          "id": "deco-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": false,
+          "minSize": 72,
+          "role": "deco",
+          "text": "囍",
+          "x": 220,
+          "y": 1180,
+          "w": 160,
+          "h": 160,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 900
+          },
+          "size": 130,
+          "color": "#B8322C"
+        },
+        {
+          "id": "names-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 28,
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 70,
+          "y": 1370,
+          "w": 460,
+          "h": 120,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 50,
+          "color": "#8E1E1A",
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "message-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 15,
+          "role": "message",
+          "text": "{{message}}",
+          "x": 70,
+          "y": 1500,
+          "w": 460,
+          "h": 50,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 28,
+          "color": "#A0574A"
+        },
+        {
+          "id": "date-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 17,
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 70,
+          "y": 1560,
+          "w": 460,
+          "h": 50,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 30,
+          "color": "#8E1E1A"
+        },
+        {
+          "id": "studio-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 11,
+          "role": "studio",
+          "text": "{{studio}}",
+          "x": 70,
+          "y": 1640,
+          "w": 460,
+          "h": 36,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 20,
+          "color": "#A0574A"
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/chinese-festive-wedding-cream/2x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/chinese-festive-wedding-cream/2x6/sample-zh.webp",
+          "ko": "/templates/chinese-festive-wedding-cream/2x6/sample-ko.webp",
+          "en": "/templates/chinese-festive-wedding-cream/2x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/chinese-festive-wedding-cream/2x6/preview-zh.webp",
+          "ko": "/templates/chinese-festive-wedding-cream/2x6/preview-ko.webp",
+          "en": "/templates/chinese-festive-wedding-cream/2x6/preview-en.webp"
+        }
+      }
+    },
+    {
+      "id": "chinese-festive-wedding-cream-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/chinese-festive-wedding-cream/4x6/background.svg"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 110,
+          "y": 350,
+          "w": 980,
+          "h": 760,
+          "rotation": 0,
+          "frame": {
+            "color": "#C59A45",
+            "width": 6,
+            "radius": 0
+          }
+        }
+      ],
+      "texts": [
+        {
+          "id": "deco-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": false,
+          "minSize": 94,
+          "role": "deco",
+          "text": "囍",
+          "x": 490,
+          "y": 85,
+          "w": 220,
+          "h": 220,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 900
+          },
+          "size": 170,
+          "color": "#B8322C"
+        },
+        {
+          "id": "names-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 44,
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 100,
+          "y": 1165,
+          "w": 1000,
+          "h": 150,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 80,
+          "color": "#8E1E1A",
+          "maxLines": 2,
+          "lineHeight": 1.1
+        },
+        {
+          "id": "message-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 21,
+          "role": "message",
+          "text": "{{message}}",
+          "x": 100,
+          "y": 1335,
+          "w": 1000,
+          "h": 60,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 38,
+          "color": "#A0574A"
+        },
+        {
+          "id": "date-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 22,
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 100,
+          "y": 1410,
+          "w": 1000,
+          "h": 60,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 40,
+          "color": "#8E1E1A"
+        },
+        {
+          "id": "studio-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 13,
+          "role": "studio",
+          "text": "{{studio}}",
+          "x": 100,
+          "y": 1640,
+          "w": 1000,
+          "h": 40,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 24,
+          "color": "#A0574A"
+        }
+      ],
+      "logos": [
+        {
+          "id": "logo-1",
+          "x": 510,
+          "y": 1500,
+          "w": 180,
+          "h": 110,
+          "rotation": 0,
+          "fit": "contain"
+        }
+      ],
+      "assets": {
+        "thumbnail": "/templates/chinese-festive-wedding-cream/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/chinese-festive-wedding-cream/4x6/sample-zh.webp",
+          "ko": "/templates/chinese-festive-wedding-cream/4x6/sample-ko.webp",
+          "en": "/templates/chinese-festive-wedding-cream/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/chinese-festive-wedding-cream/4x6/preview-zh.webp",
+          "ko": "/templates/chinese-festive-wedding-cream/4x6/preview-ko.webp",
+          "en": "/templates/chinese-festive-wedding-cream/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

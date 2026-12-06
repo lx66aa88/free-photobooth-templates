@@ -1,0 +1,208 @@
+{
+  "id": "39601bfd-6f81-5d8d-96cc-cd94624feaec",
+  "slug": "pure-white-minimal-3-081-3",
+  "name": {
+    "zh": "纯白极简 · 3",
+    "ko": "퓨어 화이트 미니멀 · 3",
+    "en": "Pure White Minimal · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:31.692Z",
+  "updatedAt": "2026-11-23T12:30:35.316Z",
+  "downloads": 0,
+  "series": "p081",
+  "layouts": [
+    {
+      "id": "p081-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pure-white-minimal-3-081-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 72,
+          "y": 328,
+          "w": 480,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 640,
+          "y": 328,
+          "w": 488,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 72,
+          "y": 712,
+          "w": 480,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 648,
+          "y": 720,
+          "w": 480,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 72,
+          "y": 1104,
+          "w": 480,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 648,
+          "y": 1112,
+          "w": 480,
+          "h": 352,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 138.6,
+          "y": 1537.2,
+          "w": 364.8,
+          "h": 160.6,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 59.5,
+          "minSize": 26.8,
+          "color": "#DF5050",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 221.4,
+          "y": 1706.9,
+          "w": 187.2,
+          "h": 33.1,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 22.1,
+          "minSize": 10,
+          "color": "#DC4040",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x3",
+          "role": "names",
+          "text": "{{groom}}\n&\n{{bride}}",
+          "x": 709.2,
+          "y": 1479.5,
+          "w": 357.6,
+          "h": 224.4,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 59.5,
+          "minSize": 26.8,
+          "color": "#AAAAAA",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x5",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 786.4,
+          "y": 1706.9,
+          "w": 187.2,
+          "h": 33.1,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 22.1,
+          "minSize": 10,
+          "color": "#BBBBBB",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pure-white-minimal-3-081-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/pure-white-minimal-3-081-3/4x6/sample-zh.webp",
+          "ko": "/templates/pure-white-minimal-3-081-3/4x6/sample-ko.webp",
+          "en": "/templates/pure-white-minimal-3-081-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pure-white-minimal-3-081-3/4x6/preview-zh.webp",
+          "ko": "/templates/pure-white-minimal-3-081-3/4x6/preview-ko.webp",
+          "en": "/templates/pure-white-minimal-3-081-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

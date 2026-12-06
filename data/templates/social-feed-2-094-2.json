@@ -1,0 +1,157 @@
+{
+  "id": "78c11aca-9adb-5507-98f5-2e8f2465fedc",
+  "slug": "social-feed-2-094-2",
+  "name": {
+    "zh": "社交动态风 · 2",
+    "ko": "SNS 피드 · 2",
+    "en": "Social Feed · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:46.692Z",
+  "updatedAt": "2026-11-23T12:30:35.342Z",
+  "series": "p094",
+  "layouts": [
+    {
+      "id": "p094-2-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/social-feed-2-094-2/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "welcome",
+          "x": 230,
+          "y": 129.6,
+          "w": 654.5,
+          "h": 174.8,
+          "rotation": 5.1,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 80,
+          "minSize": 40,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "to our wedding",
+          "x": 341,
+          "y": 305.5,
+          "w": 421.2,
+          "h": 75,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 60,
+          "minSize": 30,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-3",
+          "role": "names",
+          "text": "{{groom}}\n{{bride}}",
+          "x": 207,
+          "y": 483.8,
+          "w": 938.6,
+          "h": 432.4,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 48,
+          "minSize": 24,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-4",
+          "role": "custom",
+          "text": "＆",
+          "x": 534,
+          "y": 680.5,
+          "w": 43.2,
+          "h": 75,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 60,
+          "minSize": 30,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/social-feed-2-094-2/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/social-feed-2-094-2/welcome/sample-zh.webp",
+          "ko": "/templates/social-feed-2-094-2/welcome/sample-ko.webp",
+          "en": "/templates/social-feed-2-094-2/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/social-feed-2-094-2/welcome/preview-zh.webp",
+          "ko": "/templates/social-feed-2-094-2/welcome/preview-ko.webp",
+          "en": "/templates/social-feed-2-094-2/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

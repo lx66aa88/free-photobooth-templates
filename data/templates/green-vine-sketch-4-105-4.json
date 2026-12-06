@@ -1,0 +1,109 @@
+{
+  "id": "f8fd7316-44a6-5827-8ff5-331d19e9ff55",
+  "slug": "green-vine-sketch-4-105-4",
+  "name": {
+    "zh": "绿藤手绘 · 4",
+    "ko": "그린 덩굴 손그림 · 4",
+    "en": "Green Vine Sketch · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:06.692Z",
+  "updatedAt": "2026-11-23T12:30:35.365Z",
+  "downloads": 0,
+  "series": "p105",
+  "layouts": [
+    {
+      "id": "p105-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/green-vine-sketch-4-105-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1061.1,
+          "y": 803.4,
+          "w": 643.4,
+          "h": 114.9,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 91.9,
+          "minSize": 46,
+          "color": "#507124",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}}\n&\n{{bride}}",
+          "x": 1123.9,
+          "y": 472.6,
+          "w": 565.2,
+          "h": 324.9,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 83.3,
+          "minSize": 37.5,
+          "color": "#76935F",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/green-vine-sketch-4-105-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/green-vine-sketch-4-105-4/welcome/sample-zh.webp",
+          "ko": "/templates/green-vine-sketch-4-105-4/welcome/sample-ko.webp",
+          "en": "/templates/green-vine-sketch-4-105-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/green-vine-sketch-4-105-4/welcome/preview-zh.webp",
+          "ko": "/templates/green-vine-sketch-4-105-4/welcome/preview-ko.webp",
+          "en": "/templates/green-vine-sketch-4-105-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "2df93de8-6df8-5482-9e05-8c63afa6ff41",
+  "slug": "blue-roman-columns-4-144-4",
+  "name": {
+    "zh": "蓝色罗马柱 · 4",
+    "ko": "블루 로마 기둥 · 4",
+    "en": "Blue Roman Columns · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "vintage"
+  ],
+  "colors": [
+    "blue"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:04.692Z",
+  "updatedAt": "2026-11-23T12:30:35.512Z",
+  "series": "p144",
+  "layouts": [
+    {
+      "id": "p144-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/blue-roman-columns-4-144-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 383,
+          "y": 805.7,
+          "w": 1103.4,
+          "h": 92.4,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 73.9,
+          "minSize": 37,
+          "color": "#5068C0",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 696,
+          "y": 891.6,
+          "w": 517.5,
+          "h": 92.4,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 73.9,
+          "minSize": 37,
+          "color": "#5068C0",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/blue-roman-columns-4-144-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/blue-roman-columns-4-144-4/welcome/sample-zh.webp",
+          "ko": "/templates/blue-roman-columns-4-144-4/welcome/sample-ko.webp",
+          "en": "/templates/blue-roman-columns-4-144-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/blue-roman-columns-4-144-4/welcome/preview-zh.webp",
+          "ko": "/templates/blue-roman-columns-4-144-4/welcome/preview-ko.webp",
+          "en": "/templates/blue-roman-columns-4-144-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

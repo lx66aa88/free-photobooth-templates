@@ -1,0 +1,306 @@
+{
+  "id": "8234276c-0fa7-5f75-b9e3-98348a0a811f",
+  "slug": "korean-wedding-blush",
+  "name": {
+    "zh": "樱粉韩式 · 婚礼",
+    "ko": "블러시 핑크 · 웨딩",
+    "en": "Soft Blush · Wedding"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "korean"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "sample-generator",
+  "status": "published",
+  "createdAt": "2026-10-25T09:00:00.000Z",
+  "updatedAt": "2026-10-25T09:00:00.000Z",
+  "layouts": [
+    {
+      "id": "korean-wedding-blush-2x6",
+      "size": "2x6",
+      "canvas": {
+        "width": 600,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/korean-wedding-blush/2x6/background.svg"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 60,
+          "y": 60,
+          "w": 480,
+          "h": 320,
+          "rotation": 0,
+          "frame": {
+            "color": "#FFFFFF",
+            "width": 0,
+            "radius": 22
+          }
+        },
+        {
+          "id": "photo-2",
+          "x": 60,
+          "y": 400,
+          "w": 480,
+          "h": 320,
+          "rotation": 0,
+          "frame": {
+            "color": "#FFFFFF",
+            "width": 0,
+            "radius": 22
+          }
+        },
+        {
+          "id": "photo-3",
+          "x": 60,
+          "y": 740,
+          "w": 480,
+          "h": 320,
+          "rotation": 0,
+          "frame": {
+            "color": "#FFFFFF",
+            "width": 0,
+            "radius": 22
+          }
+        },
+        {
+          "id": "photo-4",
+          "x": 60,
+          "y": 1080,
+          "w": 480,
+          "h": 320,
+          "rotation": 0,
+          "frame": {
+            "color": "#FFFFFF",
+            "width": 0,
+            "radius": 22
+          }
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 31,
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 110,
+          "y": 1440,
+          "w": 380,
+          "h": 140,
+          "font": {
+            "family": "Gowun Batang",
+            "fallbacks": [
+              "Noto Serif SC"
+            ],
+            "weight": 700
+          },
+          "size": 56,
+          "color": "#5A3B3B",
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 15,
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 70,
+          "y": 1620,
+          "w": 460,
+          "h": 46,
+          "font": {
+            "family": "Gowun Batang",
+            "fallbacks": [
+              "Noto Serif SC"
+            ],
+            "weight": 400
+          },
+          "size": 28,
+          "color": "#5A3B3B",
+          "letterSpacing": 150
+        },
+        {
+          "id": "studio-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 11,
+          "role": "studio",
+          "text": "{{studio}}",
+          "x": 70,
+          "y": 1680,
+          "w": 460,
+          "h": 36,
+          "font": {
+            "family": "Gowun Batang",
+            "fallbacks": [
+              "Noto Serif SC"
+            ],
+            "weight": 400
+          },
+          "size": 20,
+          "color": "#A88480"
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/korean-wedding-blush/2x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/korean-wedding-blush/2x6/sample-zh.webp",
+          "ko": "/templates/korean-wedding-blush/2x6/sample-ko.webp",
+          "en": "/templates/korean-wedding-blush/2x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/korean-wedding-blush/2x6/preview-zh.webp",
+          "ko": "/templates/korean-wedding-blush/2x6/preview-ko.webp",
+          "en": "/templates/korean-wedding-blush/2x6/preview-en.webp"
+        }
+      }
+    },
+    {
+      "id": "korean-wedding-blush-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/korean-wedding-blush/4x6/background.svg"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 100,
+          "y": 100,
+          "w": 1000,
+          "h": 620,
+          "rotation": 0,
+          "frame": {
+            "color": "#FFFFFF",
+            "width": 0,
+            "radius": 28
+          }
+        },
+        {
+          "id": "photo-2",
+          "x": 100,
+          "y": 760,
+          "w": 1000,
+          "h": 620,
+          "rotation": 0,
+          "frame": {
+            "color": "#FFFFFF",
+            "width": 0,
+            "radius": 28
+          }
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 46,
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 200,
+          "y": 1415,
+          "w": 800,
+          "h": 160,
+          "font": {
+            "family": "Gowun Batang",
+            "fallbacks": [
+              "Noto Serif SC"
+            ],
+            "weight": 700
+          },
+          "size": 84,
+          "color": "#5A3B3B",
+          "maxLines": 2,
+          "lineHeight": 1.1
+        },
+        {
+          "id": "date-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 20,
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 100,
+          "y": 1620,
+          "w": 1000,
+          "h": 50,
+          "font": {
+            "family": "Gowun Batang",
+            "fallbacks": [
+              "Noto Serif SC"
+            ],
+            "weight": 400
+          },
+          "size": 36,
+          "color": "#5A3B3B",
+          "letterSpacing": 150
+        },
+        {
+          "id": "studio-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 13,
+          "role": "studio",
+          "text": "{{studio}}",
+          "x": 100,
+          "y": 1685,
+          "w": 1000,
+          "h": 40,
+          "font": {
+            "family": "Gowun Batang",
+            "fallbacks": [
+              "Noto Serif SC"
+            ],
+            "weight": 400
+          },
+          "size": 24,
+          "color": "#A88480"
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/korean-wedding-blush/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/korean-wedding-blush/4x6/sample-zh.webp",
+          "ko": "/templates/korean-wedding-blush/4x6/sample-ko.webp",
+          "en": "/templates/korean-wedding-blush/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/korean-wedding-blush/4x6/preview-zh.webp",
+          "ko": "/templates/korean-wedding-blush/4x6/preview-ko.webp",
+          "en": "/templates/korean-wedding-blush/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

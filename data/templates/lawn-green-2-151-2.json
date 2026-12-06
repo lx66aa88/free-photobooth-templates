@@ -1,0 +1,126 @@
+{
+  "id": "22b15079-9e41-5832-b484-d21bb506f164",
+  "slug": "lawn-green-2-151-2",
+  "name": {
+    "zh": "草地绿 · 2",
+    "ko": "잔디 그린 · 2",
+    "en": "Lawn Green · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:23:41.692Z",
+  "updatedAt": "2026-11-23T12:30:35.526Z",
+  "downloads": 0,
+  "series": "p151",
+  "layouts": [
+    {
+      "id": "p151-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/lawn-green-2-151-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 128,
+          "y": 160,
+          "w": 936,
+          "h": 616,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 128,
+          "y": 816,
+          "w": 936,
+          "h": 616,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 60,
+          "y": 1544.6,
+          "w": 855.4,
+          "h": 96.9,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 77.5,
+          "minSize": 38.7,
+          "color": "#40603B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 221.8,
+          "y": 1676.9,
+          "w": 278.4,
+          "h": 19.1,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 12.8,
+          "minSize": 10,
+          "color": "#688061",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/lawn-green-2-151-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/lawn-green-2-151-2/4x6/sample-zh.webp",
+          "ko": "/templates/lawn-green-2-151-2/4x6/sample-ko.webp",
+          "en": "/templates/lawn-green-2-151-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/lawn-green-2-151-2/4x6/preview-zh.webp",
+          "ko": "/templates/lawn-green-2-151-2/4x6/preview-ko.webp",
+          "en": "/templates/lawn-green-2-151-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

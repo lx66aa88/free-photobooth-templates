@@ -1,0 +1,53 @@
+{
+  "$comment": "授权条款（通俗版）。详情页和授权说明页按 licenseId 展示。全部模板与代码采用 MIT 协议。",
+  "licenses": [
+    {
+      "id": "mit",
+      "name": {
+        "zh": "MIT 开源协议",
+        "ko": "MIT 오픈소스 라이선스",
+        "en": "MIT License"
+      },
+      "summary": {
+        "zh": "免费使用、修改、商用和分享，只需保留版权和授权声明。",
+        "ko": "무료로 사용·수정·상업적 이용·공유할 수 있으며, 저작권 및 라이선스 고지만 유지하면 됩니다.",
+        "en": "Free to use, modify, sell with and share — just keep the copyright and license notice."
+      },
+      "can": [
+        {
+          "zh": "用于收费的活动拍摄和现场打印（婚礼、派对、企业活动等）",
+          "ko": "유료 행사 촬영 및 현장 인화에 사용 (웨딩, 파티, 기업 행사 등)",
+          "en": "Use at paid events and print on site (weddings, parties, corporate events, etc.)"
+        },
+        {
+          "zh": "修改文字、颜色、照片位置和版式，加上你自己的商家名称和 Logo",
+          "ko": "문구, 색상, 사진 위치, 레이아웃을 수정하고 업체명과 로고 추가",
+          "en": "Change text, colors, photo positions and layout, and add your own business name and logo"
+        },
+        {
+          "zh": "分享、再发布模板文件，或基于它们做出新的模板",
+          "ko": "템플릿 파일을 공유·재배포하거나 이를 바탕으로 새 템플릿 제작",
+          "en": "Share or redistribute the template files, or build new templates from them"
+        },
+        {
+          "zh": "Fork 整个网站，部署成你自己的模板站",
+          "ko": "웹사이트 전체를 Fork 해서 나만의 템플릿 사이트로 배포",
+          "en": "Fork the whole site and run your own template library"
+        }
+      ],
+      "cannot": [
+        {
+          "zh": "再发布模板文件或代码时删掉原来的版权和授权声明",
+          "ko": "템플릿 파일이나 코드를 재배포하면서 원래의 저작권 및 라이선스 고지를 삭제",
+          "en": "Remove the original copyright and license notice when you redistribute the files or code"
+        },
+        {
+          "zh": "要求原作者对使用结果承担责任（按“现状”提供，不含任何担保）",
+          "ko": "원작자에게 사용 결과에 대한 책임을 요구 (‘있는 그대로’ 제공되며 어떠한 보증도 없음)",
+          "en": "Hold the authors liable — everything is provided “as is”, without warranty"
+        }
+      ],
+      "attributionRequired": false
+    }
+  ]
+}

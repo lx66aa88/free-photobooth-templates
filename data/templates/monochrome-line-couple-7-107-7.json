@@ -1,0 +1,126 @@
+{
+  "id": "6d8b0da5-3150-53de-90c7-4e1d3289ad8a",
+  "slug": "monochrome-line-couple-7-107-7",
+  "name": {
+    "zh": "黑白线稿新人 · 7",
+    "ko": "흑백 라인 커플 · 7",
+    "en": "Monochrome Line Couple · 7"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:56.692Z",
+  "updatedAt": "2026-11-23T12:30:35.371Z",
+  "downloads": 0,
+  "series": "p107",
+  "layouts": [
+    {
+      "id": "p107-7-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/monochrome-line-couple-7-107-7/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 200,
+          "y": 135,
+          "w": 800,
+          "h": 560,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 200,
+          "y": 750,
+          "w": 800,
+          "h": 565,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 192,
+          "y": 1458.2,
+          "w": 480,
+          "h": 160.6,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 59.5,
+          "minSize": 26.8,
+          "color": "#C7DFEB",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 264.5,
+          "y": 1629.8,
+          "w": 270,
+          "h": 48.4,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 32.3,
+          "minSize": 14.5,
+          "color": "#B6D4E3",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/monochrome-line-couple-7-107-7/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/monochrome-line-couple-7-107-7/4x6/sample-zh.webp",
+          "ko": "/templates/monochrome-line-couple-7-107-7/4x6/sample-ko.webp",
+          "en": "/templates/monochrome-line-couple-7-107-7/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/monochrome-line-couple-7-107-7/4x6/preview-zh.webp",
+          "ko": "/templates/monochrome-line-couple-7-107-7/4x6/preview-ko.webp",
+          "en": "/templates/monochrome-line-couple-7-107-7/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

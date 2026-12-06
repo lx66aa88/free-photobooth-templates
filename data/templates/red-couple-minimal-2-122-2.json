@@ -1,0 +1,65 @@
+{
+  "id": "16cc5cd7-05aa-5f78-abcb-4bb398f78c3c",
+  "slug": "red-couple-minimal-2-122-2",
+  "name": {
+    "zh": "红色新人简约 · 2",
+    "ko": "레드 커플 미니멀 · 2",
+    "en": "Red Couple Minimal · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:52.692Z",
+  "updatedAt": "2026-11-23T12:30:35.454Z",
+  "series": "p122",
+  "layouts": [
+    {
+      "id": "p122-2-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-couple-minimal-2-122-2/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 608,
+          "y": 128,
+          "w": 1136,
+          "h": 976,
+          "rotation": 0
+        }
+      ],
+      "texts": [],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-couple-minimal-2-122-2/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-couple-minimal-2-122-2/6x4/sample-zh.webp",
+          "ko": "/templates/red-couple-minimal-2-122-2/6x4/sample-ko.webp",
+          "en": "/templates/red-couple-minimal-2-122-2/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-couple-minimal-2-122-2/6x4/preview-zh.webp",
+          "ko": "/templates/red-couple-minimal-2-122-2/6x4/preview-ko.webp",
+          "en": "/templates/red-couple-minimal-2-122-2/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

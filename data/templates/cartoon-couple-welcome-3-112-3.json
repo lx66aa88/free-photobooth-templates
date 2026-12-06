@@ -1,0 +1,156 @@
+{
+  "id": "6e29034f-80fb-5817-b4d0-5823ebb8b08a",
+  "slug": "cartoon-couple-welcome-3-112-3",
+  "name": {
+    "zh": "卡通新人欢迎 · 3",
+    "ko": "카툰 커플 웰컴 · 3",
+    "en": "Cartoon Couple Welcome · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:30.692Z",
+  "updatedAt": "2026-11-23T12:30:35.386Z",
+  "series": "p112",
+  "layouts": [
+    {
+      "id": "p112-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/cartoon-couple-welcome-3-112-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 29,
+          "y": 824,
+          "w": 544,
+          "h": 384,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 29,
+          "y": 426,
+          "w": 544,
+          "h": 384,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 29,
+          "y": 28,
+          "w": 544,
+          "h": 384,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 629,
+          "y": 824,
+          "w": 544,
+          "h": 384,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 629,
+          "y": 426,
+          "w": 544,
+          "h": 384,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 629,
+          "y": 28,
+          "w": 544,
+          "h": 384,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 60,
+          "y": 1377.4,
+          "w": 350,
+          "h": 209.3,
+          "rotation": -90,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 50,
+          "minSize": 25,
+          "color": "#333333",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 789.9,
+          "y": 1377.4,
+          "w": 350.1,
+          "h": 209.3,
+          "rotation": 90,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 50,
+          "minSize": 25,
+          "color": "#333333",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/cartoon-couple-welcome-3-112-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/cartoon-couple-welcome-3-112-3/4x6/sample-zh.webp",
+          "ko": "/templates/cartoon-couple-welcome-3-112-3/4x6/sample-ko.webp",
+          "en": "/templates/cartoon-couple-welcome-3-112-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/cartoon-couple-welcome-3-112-3/4x6/preview-zh.webp",
+          "ko": "/templates/cartoon-couple-welcome-3-112-3/4x6/preview-ko.webp",
+          "en": "/templates/cartoon-couple-welcome-3-112-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

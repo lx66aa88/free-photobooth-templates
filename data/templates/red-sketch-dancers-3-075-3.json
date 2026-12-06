@@ -1,0 +1,118 @@
+{
+  "id": "d9bf542a-bfaf-53b0-a707-cab58563e9ad",
+  "slug": "red-sketch-dancers-3-075-3",
+  "name": {
+    "zh": "红色手绘舞者 · 3",
+    "ko": "레드 손그림 댄서 · 3",
+    "en": "Red Sketch Dancers · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:54.692Z",
+  "updatedAt": "2026-11-23T12:30:35.300Z",
+  "downloads": 0,
+  "series": "p075",
+  "layouts": [
+    {
+      "id": "p075-3-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-sketch-dancers-3-075-3/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 96,
+          "y": 96,
+          "w": 1256,
+          "h": 992,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1432,
+          "y": 618.1,
+          "w": 308,
+          "h": 100.7,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 67.1,
+          "minSize": 30.2,
+          "color": "#902929",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1473,
+          "y": 722,
+          "w": 267,
+          "h": 46,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 34,
+          "minSize": 34,
+          "color": "#912B2B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-sketch-dancers-3-075-3/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-sketch-dancers-3-075-3/6x4/sample-zh.webp",
+          "ko": "/templates/red-sketch-dancers-3-075-3/6x4/sample-ko.webp",
+          "en": "/templates/red-sketch-dancers-3-075-3/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-sketch-dancers-3-075-3/6x4/preview-zh.webp",
+          "ko": "/templates/red-sketch-dancers-3-075-3/6x4/preview-ko.webp",
+          "en": "/templates/red-sketch-dancers-3-075-3/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

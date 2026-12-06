@@ -1,0 +1,107 @@
+{
+  "id": "0f4b7c60-6868-57af-8502-2a207b05b00a",
+  "slug": "red-hand-drawn-frame-3-114-3",
+  "name": {
+    "zh": "红色手绘边框 · 3",
+    "ko": "레드 손그림 프레임 · 3",
+    "en": "Red Hand-Drawn Frame · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "white"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:22.692Z",
+  "updatedAt": "2026-11-23T12:30:35.390Z",
+  "downloads": 0,
+  "series": "p114",
+  "layouts": [
+    {
+      "id": "p114-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-hand-drawn-frame-3-114-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 72,
+          "y": 168,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 632,
+          "y": 168,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 72,
+          "y": 536,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 632,
+          "y": 536,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 72,
+          "y": 904,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 632,
+          "y": 904,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        }
+      ],
+      "texts": [],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-hand-drawn-frame-3-114-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-hand-drawn-frame-3-114-3/4x6/sample-zh.webp",
+          "ko": "/templates/red-hand-drawn-frame-3-114-3/4x6/sample-ko.webp",
+          "en": "/templates/red-hand-drawn-frame-3-114-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-hand-drawn-frame-3-114-3/4x6/preview-zh.webp",
+          "ko": "/templates/red-hand-drawn-frame-3-114-3/4x6/preview-ko.webp",
+          "en": "/templates/red-hand-drawn-frame-3-114-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

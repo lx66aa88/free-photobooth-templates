@@ -1,0 +1,182 @@
+{
+  "id": "ef370fd0-9ae0-57b5-a94c-fc0c97061e14",
+  "slug": "brown-ribbon-wedding-2-091-2",
+  "name": {
+    "zh": "棕色蝴蝶结婚礼 · 2",
+    "ko": "브라운 리본 웨딩 · 2",
+    "en": "Brown Ribbon Wedding · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:56.692Z",
+  "updatedAt": "2026-11-23T12:30:35.336Z",
+  "downloads": 0,
+  "series": "p091",
+  "layouts": [
+    {
+      "id": "p091-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/brown-ribbon-wedding-2-091-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 48,
+          "y": 88,
+          "w": 520,
+          "h": 352,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 632,
+          "y": 88,
+          "w": 520,
+          "h": 352,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 48,
+          "y": 472,
+          "w": 520,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 640,
+          "y": 472,
+          "w": 512,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 48,
+          "y": 848,
+          "w": 520,
+          "h": 352,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 648,
+          "y": 848,
+          "w": 504,
+          "h": 352,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "爱在深秋",
+          "x": 104.6,
+          "y": 1257.1,
+          "w": 416.9,
+          "h": 125.9,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 100.7,
+          "minSize": 50.4,
+          "color": "#560B00",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 60,
+          "y": 1386,
+          "w": 512,
+          "h": 286.0999999999999,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 119,
+          "minSize": 66.9,
+          "color": "#743529",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 177.2,
+          "y": 1675.1,
+          "w": 285.6,
+          "h": 54.8,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 36.6,
+          "minSize": 16.4,
+          "color": "#7D4236",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/brown-ribbon-wedding-2-091-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/brown-ribbon-wedding-2-091-2/4x6/sample-zh.webp",
+          "ko": "/templates/brown-ribbon-wedding-2-091-2/4x6/sample-ko.webp",
+          "en": "/templates/brown-ribbon-wedding-2-091-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/brown-ribbon-wedding-2-091-2/4x6/preview-zh.webp",
+          "ko": "/templates/brown-ribbon-wedding-2-091-2/4x6/preview-ko.webp",
+          "en": "/templates/brown-ribbon-wedding-2-091-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

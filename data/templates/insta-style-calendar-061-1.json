@@ -1,0 +1,240 @@
+{
+  "id": "8b535ed2-c7f2-5bd5-9c74-c998e8307cd9",
+  "slug": "insta-style-calendar-061-1",
+  "name": {
+    "zh": "ins 风日历",
+    "ko": "인스타 감성 캘린더",
+    "en": "Insta-style Calendar"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "korean"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:46.692Z",
+  "updatedAt": "2026-11-23T12:30:35.240Z",
+  "series": "p061",
+  "layouts": [
+    {
+      "id": "p061-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/insta-style-calendar-061-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 86,
+          "y": 70,
+          "w": 609,
+          "h": 488,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 755,
+          "y": 70,
+          "w": 609,
+          "h": 488,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 86,
+          "y": 639,
+          "w": 609,
+          "h": 493,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 755,
+          "y": 639,
+          "w": 609,
+          "h": 493,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}}",
+          "x": 528.5,
+          "y": 60,
+          "w": 1211.5,
+          "h": 217.4,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 173.1,
+          "minSize": 86.5,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-3",
+          "role": "names",
+          "text": "{{groom}}",
+          "x": 528.5,
+          "y": 595.5,
+          "w": 1211.5,
+          "h": 252.1,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 173.1,
+          "minSize": 86.5,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-5",
+          "role": "names",
+          "text": "{{bride}}",
+          "x": 1505,
+          "y": 480,
+          "w": 235,
+          "h": 42,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 33.6,
+          "minSize": 16.8,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-6",
+          "role": "custom",
+          "text": "{{date|long}}",
+          "x": 1519.8,
+          "y": 526.6,
+          "w": 220.2,
+          "h": 42,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 33.6,
+          "minSize": 16.8,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-7",
+          "role": "names",
+          "text": "{{bride}}",
+          "x": 1505,
+          "y": 1084.2,
+          "w": 235,
+          "h": 42,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 33.6,
+          "minSize": 16.8,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-8",
+          "role": "custom",
+          "text": "{{date|long}}",
+          "x": 1519.8,
+          "y": 1098,
+          "w": 220.2,
+          "h": 42,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 33.6,
+          "minSize": 16.8,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/insta-style-calendar-061-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/insta-style-calendar-061-1/6x4/sample-zh.webp",
+          "ko": "/templates/insta-style-calendar-061-1/6x4/sample-ko.webp",
+          "en": "/templates/insta-style-calendar-061-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/insta-style-calendar-061-1/6x4/preview-zh.webp",
+          "ko": "/templates/insta-style-calendar-061-1/6x4/preview-ko.webp",
+          "en": "/templates/insta-style-calendar-061-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

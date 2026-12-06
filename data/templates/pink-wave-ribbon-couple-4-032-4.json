@@ -1,0 +1,141 @@
+{
+  "id": "7d123874-7063-511d-ac8b-a2eef9f6153a",
+  "slug": "pink-wave-ribbon-couple-4-032-4",
+  "name": {
+    "zh": "粉色波浪蝴蝶结新人 · 4",
+    "ko": "핑크 웨이브 리본 커플 · 4",
+    "en": "Pink Wave Ribbon Couple · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:59.692Z",
+  "updatedAt": "2026-11-23T12:30:35.191Z",
+  "series": "p032",
+  "layouts": [
+    {
+      "id": "p032-4-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-wave-ribbon-couple-4-032-4/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 80,
+          "y": 152,
+          "w": 1280,
+          "h": 888,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{groom|initial}} & {{bride|initial}}\n{{date|dot}}",
+          "x": 1252.1,
+          "y": 854.7,
+          "w": 487.9,
+          "h": 188.6,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 69.7,
+          "minSize": 34.9,
+          "color": "#861529",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "WELCOME",
+          "x": 1338.2,
+          "y": 203.5,
+          "w": 401.8,
+          "h": 85.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 62.9,
+          "minSize": 31.5,
+          "color": "#333333",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "to our wedding",
+          "x": 1447.5,
+          "y": 289.3,
+          "w": 257,
+          "h": 37.5,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 30,
+          "minSize": 15,
+          "color": "#861529",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-wave-ribbon-couple-4-032-4/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-wave-ribbon-couple-4-032-4/6x4/sample-zh.webp",
+          "ko": "/templates/pink-wave-ribbon-couple-4-032-4/6x4/sample-ko.webp",
+          "en": "/templates/pink-wave-ribbon-couple-4-032-4/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-wave-ribbon-couple-4-032-4/6x4/preview-zh.webp",
+          "ko": "/templates/pink-wave-ribbon-couple-4-032-4/6x4/preview-ko.webp",
+          "en": "/templates/pink-wave-ribbon-couple-4-032-4/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

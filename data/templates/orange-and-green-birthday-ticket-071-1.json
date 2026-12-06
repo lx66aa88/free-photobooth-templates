@@ -1,0 +1,135 @@
+{
+  "id": "71c14d55-0bdc-5826-9e8b-b6b980c7e91a",
+  "slug": "orange-and-green-birthday-ticket-071-1",
+  "name": {
+    "zh": "橙绿生日票",
+    "ko": "오렌지 그린 생일 티켓",
+    "en": "Orange & Green Birthday Ticket"
+  },
+  "category": "birthday",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green",
+    "gold"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:10.692Z",
+  "updatedAt": "2026-11-23T12:30:35.288Z",
+  "downloads": 0,
+  "series": "p071",
+  "layouts": [
+    {
+      "id": "p071-1-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/orange-and-green-birthday-ticket-071-1/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 746.5,
+          "y": 583,
+          "w": 401.6,
+          "h": 32.7,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 24.2,
+          "minSize": 12.1,
+          "color": "#E54D26",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "birthday ticket",
+          "x": 420.1,
+          "y": 207.7,
+          "w": 1155.8,
+          "h": 81.2,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 60,
+          "minSize": 30,
+          "color": "#E54D26",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 530.4,
+          "y": 355.2,
+          "w": 931.2,
+          "h": 174.7,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 116.5,
+          "minSize": 52.4,
+          "color": "#C6694C",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/orange-and-green-birthday-ticket-071-1/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/orange-and-green-birthday-ticket-071-1/welcome/sample-zh.webp",
+          "ko": "/templates/orange-and-green-birthday-ticket-071-1/welcome/sample-ko.webp",
+          "en": "/templates/orange-and-green-birthday-ticket-071-1/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/orange-and-green-birthday-ticket-071-1/welcome/preview-zh.webp",
+          "ko": "/templates/orange-and-green-birthday-ticket-071-1/welcome/preview-ko.webp",
+          "en": "/templates/orange-and-green-birthday-ticket-071-1/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

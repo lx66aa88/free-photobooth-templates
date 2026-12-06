@@ -1,0 +1,124 @@
+{
+  "id": "3e4c90fb-d514-5506-9f5f-6812ac15dfae",
+  "slug": "sweet-treats-099-1",
+  "name": {
+    "zh": "请您吃糖",
+    "ko": "달콤한 사탕",
+    "en": "Sweet Treats"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:28.692Z",
+  "updatedAt": "2026-11-23T12:30:35.353Z",
+  "series": "p099",
+  "layouts": [
+    {
+      "id": "p099-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/sweet-treats-099-1/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 136,
+          "y": 152,
+          "w": 928,
+          "h": 624,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 136,
+          "y": 808,
+          "w": 928,
+          "h": 616,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 379.3,
+          "y": 1611.2,
+          "w": 439.4,
+          "h": 77.5,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 62,
+          "minSize": 31,
+          "color": "#9B0601",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 247.7,
+          "y": 1524.9,
+          "w": 730.6,
+          "h": 80.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 64.1,
+          "minSize": 32.1,
+          "color": "#9B0601",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/sweet-treats-099-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/sweet-treats-099-1/4x6/sample-zh.webp",
+          "ko": "/templates/sweet-treats-099-1/4x6/sample-ko.webp",
+          "en": "/templates/sweet-treats-099-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/sweet-treats-099-1/4x6/preview-zh.webp",
+          "ko": "/templates/sweet-treats-099-1/4x6/preview-ko.webp",
+          "en": "/templates/sweet-treats-099-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

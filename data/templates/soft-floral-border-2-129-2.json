@@ -1,0 +1,118 @@
+{
+  "id": "91206e27-31ed-542c-b5fc-ca0593e4bc6b",
+  "slug": "soft-floral-border-2-129-2",
+  "name": {
+    "zh": "淡雅花边 · 2",
+    "ko": "은은한 플라워 · 2",
+    "en": "Soft Floral Border · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:09.692Z",
+  "updatedAt": "2026-11-23T12:30:35.474Z",
+  "downloads": 0,
+  "series": "p129",
+  "layouts": [
+    {
+      "id": "p129-2-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/soft-floral-border-2-129-2/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 174,
+          "y": 110,
+          "w": 1462,
+          "h": 833,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 572,
+          "y": 925.1,
+          "w": 636,
+          "h": 183.9999999999999,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 135.2,
+          "minSize": 60.8,
+          "color": "#827877",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 839.3,
+          "y": 1112.1,
+          "w": 128.4,
+          "h": 26.8,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 17.8,
+          "minSize": 10,
+          "color": "#8F8E8D",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/soft-floral-border-2-129-2/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/soft-floral-border-2-129-2/6x4/sample-zh.webp",
+          "ko": "/templates/soft-floral-border-2-129-2/6x4/sample-ko.webp",
+          "en": "/templates/soft-floral-border-2-129-2/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/soft-floral-border-2-129-2/6x4/preview-zh.webp",
+          "ko": "/templates/soft-floral-border-2-129-2/6x4/preview-ko.webp",
+          "en": "/templates/soft-floral-border-2-129-2/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

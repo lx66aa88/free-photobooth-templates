@@ -1,0 +1,126 @@
+{
+  "id": "4e594078-f628-56c5-8712-9feb63f8fe40",
+  "slug": "champagne-chinese-double-happiness-2-052-2",
+  "name": {
+    "zh": "香槟底中式囍字 · 2",
+    "ko": "샴페인 중국풍 쌍희 · 2",
+    "en": "Champagne Chinese Double Happiness · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "chinese-festive"
+  ],
+  "colors": [
+    "gold"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:07.692Z",
+  "updatedAt": "2026-11-23T12:30:35.227Z",
+  "downloads": 0,
+  "series": "p052",
+  "layouts": [
+    {
+      "id": "p052-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/champagne-chinese-double-happiness-2-052-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 104,
+          "y": 96,
+          "w": 1000,
+          "h": 552,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 104,
+          "y": 688,
+          "w": 1000,
+          "h": 544,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 300.5,
+          "y": 1459.7,
+          "w": 594,
+          "h": 95.6,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 63.8,
+          "minSize": 28.7,
+          "color": "#CFA8A3",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 464.5,
+          "y": 1687.7,
+          "w": 246,
+          "h": 52.3,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 34.9,
+          "minSize": 15.7,
+          "color": "#B35A59",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/champagne-chinese-double-happiness-2-052-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/champagne-chinese-double-happiness-2-052-2/4x6/sample-zh.webp",
+          "ko": "/templates/champagne-chinese-double-happiness-2-052-2/4x6/sample-ko.webp",
+          "en": "/templates/champagne-chinese-double-happiness-2-052-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/champagne-chinese-double-happiness-2-052-2/4x6/preview-zh.webp",
+          "ko": "/templates/champagne-chinese-double-happiness-2-052-2/4x6/preview-ko.webp",
+          "en": "/templates/champagne-chinese-double-happiness-2-052-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

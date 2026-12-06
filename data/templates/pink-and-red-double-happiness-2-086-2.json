@@ -1,0 +1,119 @@
+{
+  "id": "5bff7261-a023-55ae-ad7a-d91ad5de9ccd",
+  "slug": "pink-and-red-double-happiness-2-086-2",
+  "name": {
+    "zh": "粉底红囍 · 2",
+    "ko": "핑크 레드 쌍희 · 2",
+    "en": "Pink & Red Double Happiness · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "chinese-festive"
+  ],
+  "colors": [
+    "pink",
+    "red"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:14.692Z",
+  "updatedAt": "2026-11-23T12:30:35.326Z",
+  "downloads": 0,
+  "series": "p086",
+  "layouts": [
+    {
+      "id": "p086-2-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-and-red-double-happiness-2-086-2/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 81,
+          "y": 141,
+          "w": 1153,
+          "h": 931,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1098.5,
+          "y": 913.2,
+          "w": 641.5,
+          "h": 49.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 39.1,
+          "minSize": 19.5,
+          "color": "#CE0000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1402.4,
+          "y": 994,
+          "w": 260.2,
+          "h": 26.1,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 19.3,
+          "minSize": 9.6,
+          "color": "#CE0000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-and-red-double-happiness-2-086-2/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-and-red-double-happiness-2-086-2/6x4/sample-zh.webp",
+          "ko": "/templates/pink-and-red-double-happiness-2-086-2/6x4/sample-ko.webp",
+          "en": "/templates/pink-and-red-double-happiness-2-086-2/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-and-red-double-happiness-2-086-2/6x4/preview-zh.webp",
+          "ko": "/templates/pink-and-red-double-happiness-2-086-2/6x4/preview-ko.webp",
+          "en": "/templates/pink-and-red-double-happiness-2-086-2/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

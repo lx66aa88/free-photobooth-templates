@@ -1,0 +1,209 @@
+{
+  "id": "3ddc4ad3-6a35-5312-921c-3c8eb5d49ffa",
+  "slug": "orange-and-green-birthday-ticket-4-071-4",
+  "name": {
+    "zh": "橙绿生日票 · 4",
+    "ko": "오렌지 그린 생일 티켓 · 4",
+    "en": "Orange & Green Birthday Ticket · 4"
+  },
+  "category": "birthday",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green",
+    "gold"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:07.692Z",
+  "updatedAt": "2026-11-23T12:30:35.290Z",
+  "downloads": 0,
+  "series": "p071",
+  "layouts": [
+    {
+      "id": "p071-4-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/orange-and-green-birthday-ticket-4-071-4/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 40,
+          "y": 168,
+          "w": 528,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 632,
+          "y": 168,
+          "w": 528,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 40,
+          "y": 536,
+          "w": 528,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 632,
+          "y": 536,
+          "w": 528,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 40,
+          "y": 904,
+          "w": 528,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 632,
+          "y": 904,
+          "w": 528,
+          "h": 336,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 692.5,
+          "y": 1581,
+          "w": 447.5,
+          "h": 79.9,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 63.9,
+          "minSize": 32,
+          "color": "#FFFFFF",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 77.2,
+          "y": 1582,
+          "w": 447.5,
+          "h": 79.9,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 63.9,
+          "minSize": 32,
+          "color": "#FFFFFF",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 149.6,
+          "y": 1475.9,
+          "w": 328.8,
+          "h": 75.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 50.2,
+          "minSize": 22.6,
+          "color": "#F9D4CA",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x2",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 770.6,
+          "y": 1473,
+          "w": 316.8,
+          "h": 73.9,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 49.3,
+          "minSize": 22.2,
+          "color": "#B6D4CC",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/orange-and-green-birthday-ticket-4-071-4/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/orange-and-green-birthday-ticket-4-071-4/4x6/sample-zh.webp",
+          "ko": "/templates/orange-and-green-birthday-ticket-4-071-4/4x6/sample-ko.webp",
+          "en": "/templates/orange-and-green-birthday-ticket-4-071-4/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/orange-and-green-birthday-ticket-4-071-4/4x6/preview-zh.webp",
+          "ko": "/templates/orange-and-green-birthday-ticket-4-071-4/4x6/preview-ko.webp",
+          "en": "/templates/orange-and-green-birthday-ticket-4-071-4/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

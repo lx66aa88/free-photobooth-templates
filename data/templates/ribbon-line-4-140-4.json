@@ -1,0 +1,107 @@
+{
+  "id": "be653a41-5d60-5dd2-83bf-d514395c7b4a",
+  "slug": "ribbon-line-4-140-4",
+  "name": {
+    "zh": "蝴蝶结线条 · 4",
+    "ko": "리본 라인 · 4",
+    "en": "Ribbon Line · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "white"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:18.692Z",
+  "updatedAt": "2026-11-23T12:30:35.505Z",
+  "series": "p140",
+  "layouts": [
+    {
+      "id": "p140-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/ribbon-line-4-140-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1234.6,
+          "y": 262.2,
+          "w": 293.3,
+          "h": 21.8,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 16.1,
+          "minSize": 8.1,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "{{groom}} & {{bride}}",
+          "x": 570.1,
+          "y": 523.2,
+          "w": 777.7,
+          "h": 75.5,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 60.4,
+          "minSize": 30.2,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/ribbon-line-4-140-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/ribbon-line-4-140-4/welcome/sample-zh.webp",
+          "ko": "/templates/ribbon-line-4-140-4/welcome/sample-ko.webp",
+          "en": "/templates/ribbon-line-4-140-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/ribbon-line-4-140-4/welcome/preview-zh.webp",
+          "ko": "/templates/ribbon-line-4-140-4/welcome/preview-ko.webp",
+          "en": "/templates/ribbon-line-4-140-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

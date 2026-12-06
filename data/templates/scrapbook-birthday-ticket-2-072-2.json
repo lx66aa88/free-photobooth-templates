@@ -1,0 +1,176 @@
+{
+  "id": "68915508-fe05-5555-954f-8331052dcc7d",
+  "slug": "scrapbook-birthday-ticket-2-072-2",
+  "name": {
+    "zh": "手账生日票 · 2",
+    "ko": "다이어리 생일 티켓 · 2",
+    "en": "Scrapbook Birthday Ticket · 2"
+  },
+  "category": "birthday",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:05.692Z",
+  "updatedAt": "2026-11-23T12:30:35.293Z",
+  "downloads": 0,
+  "series": "p072",
+  "layouts": [
+    {
+      "id": "p072-2-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/scrapbook-birthday-ticket-2-072-2/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 448,
+          "y": 72,
+          "w": 1104,
+          "h": 440,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 448,
+          "y": 680,
+          "w": 1104,
+          "h": 448,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 60,
+          "y": 207.1,
+          "w": 293,
+          "h": 82.9,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 55.3,
+          "minSize": 24.9,
+          "color": "#383835",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 126.9,
+          "y": 315.8,
+          "w": 169.2,
+          "h": 20.4,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 13.6,
+          "minSize": 10,
+          "color": "#494845",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x3",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 60,
+          "y": 820.4,
+          "w": 295,
+          "h": 89.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 59.5,
+          "minSize": 26.8,
+          "color": "#393836",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 126.7,
+          "y": 927.9,
+          "w": 171.6,
+          "h": 19.1,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 12.8,
+          "minSize": 10,
+          "color": "#494945",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/scrapbook-birthday-ticket-2-072-2/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/scrapbook-birthday-ticket-2-072-2/6x4/sample-zh.webp",
+          "ko": "/templates/scrapbook-birthday-ticket-2-072-2/6x4/sample-ko.webp",
+          "en": "/templates/scrapbook-birthday-ticket-2-072-2/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/scrapbook-birthday-ticket-2-072-2/6x4/preview-zh.webp",
+          "ko": "/templates/scrapbook-birthday-ticket-2-072-2/6x4/preview-ko.webp",
+          "en": "/templates/scrapbook-birthday-ticket-2-072-2/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

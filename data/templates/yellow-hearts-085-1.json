@@ -1,0 +1,118 @@
+{
+  "id": "a51c38fc-62d1-5816-a64d-7bd897fefc5e",
+  "slug": "yellow-hearts-085-1",
+  "name": {
+    "zh": "黄色爱心",
+    "ko": "옐로 하트",
+    "en": "Yellow Hearts"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "gold"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:19.692Z",
+  "updatedAt": "2026-11-23T12:30:35.323Z",
+  "downloads": 0,
+  "series": "p085",
+  "layouts": [
+    {
+      "id": "p085-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/yellow-hearts-085-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 80,
+          "y": 128,
+          "w": 1152,
+          "h": 936,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}}\n&\n{{bride}}",
+          "x": 1360.8,
+          "y": 833.9,
+          "w": 326.4,
+          "h": 174.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 44.7,
+          "minSize": 20.1,
+          "color": "#696968",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x3",
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 882.2,
+          "y": 1068.6,
+          "w": 393.6,
+          "h": 71.4,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 47.6,
+          "minSize": 21.4,
+          "color": "#1B1B1B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/yellow-hearts-085-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/yellow-hearts-085-1/6x4/sample-zh.webp",
+          "ko": "/templates/yellow-hearts-085-1/6x4/sample-ko.webp",
+          "en": "/templates/yellow-hearts-085-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/yellow-hearts-085-1/6x4/preview-zh.webp",
+          "ko": "/templates/yellow-hearts-085-1/6x4/preview-ko.webp",
+          "en": "/templates/yellow-hearts-085-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "5cc44126-914d-55ad-a50e-7cdcf259c89c",
+  "slug": "green-and-purple-131-1",
+  "name": {
+    "zh": "绿底紫字",
+    "ko": "그린 바탕 퍼플",
+    "en": "Green & Purple"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green",
+    "purple"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:01.692Z",
+  "updatedAt": "2026-11-23T12:30:35.480Z",
+  "series": "p131",
+  "layouts": [
+    {
+      "id": "p131-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/green-and-purple-131-1/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 72,
+          "y": 168,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 632,
+          "y": 168,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 72,
+          "y": 536,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 632,
+          "y": 536,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 72,
+          "y": 904,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 632,
+          "y": 904,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 160.6,
+          "y": 1479.8,
+          "w": 306.8,
+          "h": 248.4,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 24.8,
+          "minSize": 12.4,
+          "color": "#8C458A",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 175.6,
+          "y": 1696.3,
+          "w": 280.8,
+          "h": 43.7,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 24.8,
+          "minSize": 12.4,
+          "color": "#8C458A",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-3",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 726.3,
+          "y": 1480,
+          "w": 309.4,
+          "h": 246.1,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 24.8,
+          "minSize": 12.4,
+          "color": "#8C458A",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 741.3,
+          "y": 1698.6,
+          "w": 283.4,
+          "h": 41.4,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 24.8,
+          "minSize": 12.4,
+          "color": "#8C458A",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/green-and-purple-131-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/green-and-purple-131-1/4x6/sample-zh.webp",
+          "ko": "/templates/green-and-purple-131-1/4x6/sample-ko.webp",
+          "en": "/templates/green-and-purple-131-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/green-and-purple-131-1/4x6/preview-zh.webp",
+          "ko": "/templates/green-and-purple-131-1/4x6/preview-ko.webp",
+          "en": "/templates/green-and-purple-131-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

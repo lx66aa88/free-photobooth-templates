@@ -1,0 +1,124 @@
+{
+  "id": "4a9ff573-da71-5aae-979a-fb8866fc0ef8",
+  "slug": "angel-hearts-074-1",
+  "name": {
+    "zh": "天使红心",
+    "ko": "천사 하트",
+    "en": "Angel Hearts"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:59.692Z",
+  "updatedAt": "2026-11-23T12:30:35.297Z",
+  "series": "p074",
+  "layouts": [
+    {
+      "id": "p074-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/angel-hearts-074-1/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 56,
+          "y": 120,
+          "w": 1088,
+          "h": 632,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 56,
+          "y": 800,
+          "w": 1088,
+          "h": 632,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 60,
+          "y": 1489.3,
+          "w": 1080,
+          "h": 250.7,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 93.7,
+          "minSize": 46.8,
+          "color": "#8B172E",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 700.2,
+          "y": 1564.1,
+          "w": 275.6,
+          "h": 29.9,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 22.1,
+          "minSize": 11,
+          "color": "#8B172E",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/angel-hearts-074-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/angel-hearts-074-1/4x6/sample-zh.webp",
+          "ko": "/templates/angel-hearts-074-1/4x6/sample-ko.webp",
+          "en": "/templates/angel-hearts-074-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/angel-hearts-074-1/4x6/preview-zh.webp",
+          "ko": "/templates/angel-hearts-074-1/4x6/preview-ko.webp",
+          "en": "/templates/angel-hearts-074-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

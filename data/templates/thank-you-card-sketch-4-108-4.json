@@ -1,0 +1,165 @@
+{
+  "id": "6f471e81-4835-5826-979f-08ad0067cfe2",
+  "slug": "thank-you-card-sketch-4-108-4",
+  "name": {
+    "zh": "感谢卡手绘 · 4",
+    "ko": "땡큐 카드 손그림 · 4",
+    "en": "Thank-You Card Sketch · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:52.692Z",
+  "updatedAt": "2026-11-23T12:30:35.374Z",
+  "series": "p108",
+  "layouts": [
+    {
+      "id": "p108-4-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/thank-you-card-sketch-4-108-4/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 42,
+          "y": 48,
+          "w": 1264,
+          "h": 1104,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome",
+          "x": 1380,
+          "y": 60,
+          "w": 352.1,
+          "h": 108.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 50,
+          "minSize": 25,
+          "color": "#020202",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "to our wedding",
+          "x": 1380,
+          "y": 155.6,
+          "w": 352.1,
+          "h": 98.9,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 41.7,
+          "minSize": 20.8,
+          "color": "#020202",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1451,
+          "y": 1095.8,
+          "w": 265.2,
+          "h": 34.5,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 25,
+          "minSize": 12.5,
+          "color": "#040404",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-4",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1272,
+          "y": 1012.6,
+          "w": 468,
+          "h": 52.9,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 39.1,
+          "minSize": 19.6,
+          "color": "#010101",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/thank-you-card-sketch-4-108-4/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/thank-you-card-sketch-4-108-4/6x4/sample-zh.webp",
+          "ko": "/templates/thank-you-card-sketch-4-108-4/6x4/sample-ko.webp",
+          "en": "/templates/thank-you-card-sketch-4-108-4/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/thank-you-card-sketch-4-108-4/6x4/preview-zh.webp",
+          "ko": "/templates/thank-you-card-sketch-4-108-4/6x4/preview-ko.webp",
+          "en": "/templates/thank-you-card-sketch-4-108-4/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

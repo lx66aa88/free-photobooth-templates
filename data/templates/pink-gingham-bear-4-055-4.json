@@ -1,0 +1,106 @@
+{
+  "id": "dedc4d41-92a4-5f90-87ce-11fd49836bb0",
+  "slug": "pink-gingham-bear-4-055-4",
+  "name": {
+    "zh": "粉格子小熊 · 4",
+    "ko": "핑크 체크 곰돌이 · 4",
+    "en": "Pink Gingham Bear · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:00.692Z",
+  "updatedAt": "2026-11-23T12:30:35.232Z",
+  "series": "p055",
+  "layouts": [
+    {
+      "id": "p055-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-gingham-bear-4-055-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 677.4,
+          "y": 242.7,
+          "w": 571.6,
+          "h": 89.2,
+          "rotation": 0,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Nanum Pen Script"
+            ],
+            "weight": 400
+          },
+          "size": 71.3,
+          "minSize": 35.7,
+          "color": "#EA0059",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 846.7,
+          "y": 343.5,
+          "w": 219.3,
+          "h": 36.4,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 26.9,
+          "minSize": 13.4,
+          "color": "#EA0059",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-gingham-bear-4-055-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-gingham-bear-4-055-4/welcome/sample-zh.webp",
+          "ko": "/templates/pink-gingham-bear-4-055-4/welcome/sample-ko.webp",
+          "en": "/templates/pink-gingham-bear-4-055-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-gingham-bear-4-055-4/welcome/preview-zh.webp",
+          "ko": "/templates/pink-gingham-bear-4-055-4/welcome/preview-ko.webp",
+          "en": "/templates/pink-gingham-bear-4-055-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

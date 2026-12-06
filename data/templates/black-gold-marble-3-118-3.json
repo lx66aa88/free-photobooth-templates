@@ -1,0 +1,209 @@
+{
+  "id": "fa5f709e-c324-541b-9815-323e75cda4ef",
+  "slug": "black-gold-marble-3-118-3",
+  "name": {
+    "zh": "黑金大理石 · 3",
+    "ko": "블랙 골드 마블 · 3",
+    "en": "Black Gold Marble · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "gold",
+    "black"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:06.692Z",
+  "updatedAt": "2026-11-23T12:30:35.416Z",
+  "downloads": 0,
+  "series": "p118",
+  "layouts": [
+    {
+      "id": "p118-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/black-gold-marble-3-118-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 72,
+          "y": 176,
+          "w": 504,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 632,
+          "y": 176,
+          "w": 504,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 72,
+          "y": 544,
+          "w": 504,
+          "h": 328,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 632,
+          "y": 544,
+          "w": 504,
+          "h": 328,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 72,
+          "y": 904,
+          "w": 504,
+          "h": 328,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 632,
+          "y": 904,
+          "w": 504,
+          "h": 328,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 115,
+          "y": 1642.7,
+          "w": 338,
+          "h": 58.5,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 46.8,
+          "minSize": 23.4,
+          "color": "#FFFFFF",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 741,
+          "y": 1638.7,
+          "w": 338,
+          "h": 58.5,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 46.8,
+          "minSize": 23.4,
+          "color": "#FFFFFF",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}}\n&\n{{bride}}",
+          "x": 116,
+          "y": 1303.4,
+          "w": 360,
+          "h": 307.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 78.8,
+          "minSize": 35.4,
+          "color": "#968C7F",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x2",
+          "role": "names",
+          "text": "{{groom}}\n&\n{{bride}}",
+          "x": 702,
+          "y": 1301.4,
+          "w": 360,
+          "h": 307.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 78.8,
+          "minSize": 35.4,
+          "color": "#8F7F67",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/black-gold-marble-3-118-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/black-gold-marble-3-118-3/4x6/sample-zh.webp",
+          "ko": "/templates/black-gold-marble-3-118-3/4x6/sample-ko.webp",
+          "en": "/templates/black-gold-marble-3-118-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/black-gold-marble-3-118-3/4x6/preview-zh.webp",
+          "ko": "/templates/black-gold-marble-3-118-3/4x6/preview-ko.webp",
+          "en": "/templates/black-gold-marble-3-118-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

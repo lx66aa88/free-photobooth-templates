@@ -1,0 +1,101 @@
+{
+  "id": "9b512144-1d71-5bc2-bd6a-acb2a3858a67",
+  "slug": "pink-ribbon-2-079-2",
+  "name": {
+    "zh": "粉色蝴蝶结 · 2",
+    "ko": "핑크 리본 · 2",
+    "en": "Pink Ribbon · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:40.692Z",
+  "updatedAt": "2026-11-23T12:30:35.311Z",
+  "downloads": 0,
+  "series": "p079",
+  "layouts": [
+    {
+      "id": "p079-2-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-ribbon-2-079-2/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 112,
+          "y": 72,
+          "w": 736,
+          "h": 864,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 936,
+          "y": 232,
+          "w": 792,
+          "h": 688,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 433,
+          "y": 1023.2,
+          "w": 828,
+          "h": 116.9,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 77.9,
+          "minSize": 35.1,
+          "color": "#F2554C",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-ribbon-2-079-2/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-ribbon-2-079-2/6x4/sample-zh.webp",
+          "ko": "/templates/pink-ribbon-2-079-2/6x4/sample-ko.webp",
+          "en": "/templates/pink-ribbon-2-079-2/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-ribbon-2-079-2/6x4/preview-zh.webp",
+          "ko": "/templates/pink-ribbon-2-079-2/6x4/preview-ko.webp",
+          "en": "/templates/pink-ribbon-2-079-2/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

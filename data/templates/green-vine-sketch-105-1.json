@@ -1,0 +1,118 @@
+{
+  "id": "f391755b-5485-5ba9-ab28-cbc39f20c907",
+  "slug": "green-vine-sketch-105-1",
+  "name": {
+    "zh": "绿藤手绘",
+    "ko": "그린 덩굴 손그림",
+    "en": "Green Vine Sketch"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:09.692Z",
+  "updatedAt": "2026-11-23T12:30:35.363Z",
+  "downloads": 0,
+  "series": "p105",
+  "layouts": [
+    {
+      "id": "p105-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/green-vine-sketch-105-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 80,
+          "y": 72,
+          "w": 1192,
+          "h": 1056,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1375.1,
+          "y": 1033.6,
+          "w": 317.8,
+          "h": 56.7,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 45.4,
+          "minSize": 22.7,
+          "color": "#5E8146",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 1328,
+          "y": 836.3,
+          "w": 412,
+          "h": 181.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 67.1,
+          "minSize": 30.2,
+          "color": "#72905B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/green-vine-sketch-105-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/green-vine-sketch-105-1/6x4/sample-zh.webp",
+          "ko": "/templates/green-vine-sketch-105-1/6x4/sample-ko.webp",
+          "en": "/templates/green-vine-sketch-105-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/green-vine-sketch-105-1/6x4/preview-zh.webp",
+          "ko": "/templates/green-vine-sketch-105-1/6x4/preview-ko.webp",
+          "en": "/templates/green-vine-sketch-105-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "id": "72e2a932-fa29-5b96-b489-7a3dd388e02e",
+  "slug": "orange-and-green-birthday-ticket-3-071-3",
+  "name": {
+    "zh": "橙绿生日票 · 3",
+    "ko": "오렌지 그린 생일 티켓 · 3",
+    "en": "Orange & Green Birthday Ticket · 3"
+  },
+  "category": "birthday",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green",
+    "gold"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:08.692Z",
+  "updatedAt": "2026-11-23T12:30:35.290Z",
+  "downloads": 0,
+  "series": "p071",
+  "layouts": [
+    {
+      "id": "p071-3-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/orange-and-green-birthday-ticket-3-071-3/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 336,
+          "y": 88,
+          "w": 672,
+          "h": 440,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 1072,
+          "y": 88,
+          "w": 672,
+          "h": 440,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 336,
+          "y": 656,
+          "w": 672,
+          "h": 448,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 1072,
+          "y": 656,
+          "w": 672,
+          "h": 448,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 66.6,
+          "y": 291.4,
+          "w": 220.8,
+          "h": 61.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 40.8,
+          "minSize": 18.4,
+          "color": "#BCD7CF",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 66.3,
+          "y": 373.3,
+          "w": 200.4,
+          "h": 43.4,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 28.9,
+          "minSize": 13,
+          "color": "#BDD8D0",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x3",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 60,
+          "y": 870.1,
+          "w": 226,
+          "h": 45.9,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 30.6,
+          "minSize": 13.8,
+          "color": "#F3D0C5",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 63,
+          "y": 941.1,
+          "w": 204,
+          "h": 45.9,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 30.6,
+          "minSize": 13.8,
+          "color": "#F9D3C9",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/orange-and-green-birthday-ticket-3-071-3/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/orange-and-green-birthday-ticket-3-071-3/6x4/sample-zh.webp",
+          "ko": "/templates/orange-and-green-birthday-ticket-3-071-3/6x4/sample-ko.webp",
+          "en": "/templates/orange-and-green-birthday-ticket-3-071-3/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/orange-and-green-birthday-ticket-3-071-3/6x4/preview-zh.webp",
+          "ko": "/templates/orange-and-green-birthday-ticket-3-071-3/6x4/preview-ko.webp",
+          "en": "/templates/orange-and-green-birthday-ticket-3-071-3/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

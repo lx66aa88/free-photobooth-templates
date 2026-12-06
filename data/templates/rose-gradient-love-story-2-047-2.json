@@ -1,0 +1,183 @@
+{
+  "id": "4e5e9222-54c6-53bc-a73f-92b76380b107",
+  "slug": "rose-gradient-love-story-2-047-2",
+  "name": {
+    "zh": "玫红渐变爱情故事 · 2",
+    "ko": "로즈 그라데이션 러브스토리 · 2",
+    "en": "Rose Gradient Love Story · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:19.692Z",
+  "updatedAt": "2026-11-23T12:30:35.219Z",
+  "downloads": 0,
+  "series": "p047",
+  "layouts": [
+    {
+      "id": "p047-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/rose-gradient-love-story-2-047-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 40,
+          "y": 96,
+          "w": 528,
+          "h": 352,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 640,
+          "y": 104,
+          "w": 528,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 40,
+          "y": 480,
+          "w": 528,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 640,
+          "y": 480,
+          "w": 528,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 40,
+          "y": 856,
+          "w": 528,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 640,
+          "y": 856,
+          "w": 528,
+          "h": 352,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-x1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 379.5,
+          "y": 1208.2,
+          "w": 198,
+          "h": 35.7,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 23.8,
+          "minSize": 10.7,
+          "color": "#FBF5F7",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x2",
+          "role": "names",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 689.4,
+          "y": 1437,
+          "w": 439.2,
+          "h": 194.0999999999999,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 80,
+          "minSize": 42.8,
+          "color": "#F4E5EA",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 778.5,
+          "y": 1634.1,
+          "w": 162,
+          "h": 26.8,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 17.8,
+          "minSize": 10,
+          "color": "#E6C5D2",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/rose-gradient-love-story-2-047-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/rose-gradient-love-story-2-047-2/4x6/sample-zh.webp",
+          "ko": "/templates/rose-gradient-love-story-2-047-2/4x6/sample-ko.webp",
+          "en": "/templates/rose-gradient-love-story-2-047-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/rose-gradient-love-story-2-047-2/4x6/preview-zh.webp",
+          "ko": "/templates/rose-gradient-love-story-2-047-2/4x6/preview-ko.webp",
+          "en": "/templates/rose-gradient-love-story-2-047-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

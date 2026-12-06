@@ -1,0 +1,134 @@
+{
+  "id": "393db630-879c-5947-ad7b-89bc1f71702a",
+  "slug": "red-hand-drawn-frame-4-114-4",
+  "name": {
+    "zh": "红色手绘边框 · 4",
+    "ko": "레드 손그림 프레임 · 4",
+    "en": "Red Hand-Drawn Frame · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:21.692Z",
+  "updatedAt": "2026-11-23T12:30:35.391Z",
+  "downloads": 0,
+  "series": "p114",
+  "layouts": [
+    {
+      "id": "p114-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-hand-drawn-frame-4-114-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1360.1,
+          "y": 630.5,
+          "w": 283.7,
+          "h": 40,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 32,
+          "minSize": 16,
+          "color": "#818332",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1273.3,
+          "y": 383.7,
+          "w": 448.9,
+          "h": 240.5,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 64.1,
+          "minSize": 32.1,
+          "color": "#80831D",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 374.8,
+          "y": 202.6,
+          "w": 181.5,
+          "h": 77.8,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 51.9,
+          "minSize": 23.3,
+          "color": "#A3A469",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-hand-drawn-frame-4-114-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-hand-drawn-frame-4-114-4/welcome/sample-zh.webp",
+          "ko": "/templates/red-hand-drawn-frame-4-114-4/welcome/sample-ko.webp",
+          "en": "/templates/red-hand-drawn-frame-4-114-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-hand-drawn-frame-4-114-4/welcome/preview-zh.webp",
+          "ko": "/templates/red-hand-drawn-frame-4-114-4/welcome/preview-ko.webp",
+          "en": "/templates/red-hand-drawn-frame-4-114-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

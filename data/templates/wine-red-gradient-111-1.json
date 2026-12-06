@@ -1,0 +1,157 @@
+{
+  "id": "125ab96d-5b34-5674-8068-4c0298df2b1f",
+  "slug": "wine-red-gradient-111-1",
+  "name": {
+    "zh": "酒红渐变",
+    "ko": "와인 레드 그라데이션",
+    "en": "Wine Red Gradient"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:43.692Z",
+  "updatedAt": "2026-11-23T12:30:35.380Z",
+  "series": "p111",
+  "layouts": [
+    {
+      "id": "p111-1-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/wine-red-gradient-111-1/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 843.5,
+          "y": 900.1,
+          "w": 393.9,
+          "h": 67.9,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 42.8,
+          "minSize": 21.4,
+          "color": "#FAFAFA",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 509.5,
+          "y": 327.1,
+          "w": 1171.3,
+          "h": 542.8,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 71.8,
+          "minSize": 35.9,
+          "color": "#FEFCFC",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "WELCOME",
+          "x": 687,
+          "y": 96,
+          "w": 589.7,
+          "h": 162.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 58.3,
+          "minSize": 29.1,
+          "color": "#FAF7F7",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-4",
+          "role": "custom",
+          "text": "- TO OUR WEDDING -",
+          "x": 724.5,
+          "y": 237.2,
+          "w": 508.7,
+          "h": 43.7,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 25,
+          "minSize": 12.5,
+          "color": "#FAF7F7",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/wine-red-gradient-111-1/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/wine-red-gradient-111-1/welcome/sample-zh.webp",
+          "ko": "/templates/wine-red-gradient-111-1/welcome/sample-ko.webp",
+          "en": "/templates/wine-red-gradient-111-1/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/wine-red-gradient-111-1/welcome/preview-zh.webp",
+          "ko": "/templates/wine-red-gradient-111-1/welcome/preview-ko.webp",
+          "en": "/templates/wine-red-gradient-111-1/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "20e374af-80d5-55cc-815f-9a766bffe60a",
+  "slug": "green-vintage-floral-3-152-3",
+  "name": {
+    "zh": "绿色复古小花 · 3",
+    "ko": "그린 빈티지 플라워 · 3",
+    "en": "Green Vintage Floral · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "vintage"
+  ],
+  "colors": [
+    "green"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:23:36.692Z",
+  "updatedAt": "2026-11-23T12:30:35.530Z",
+  "series": "p152",
+  "layouts": [
+    {
+      "id": "p152-3-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/green-vintage-floral-3-152-3/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 96,
+          "y": 80,
+          "w": 1592,
+          "h": 920,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "WEDDING DAY",
+          "x": 690.6,
+          "y": 60,
+          "w": 416.9,
+          "h": 70.9,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 56.8,
+          "minSize": 28.4,
+          "color": "#5F8A66",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 810.8,
+          "y": 1105.5,
+          "w": 178.5,
+          "h": 34.5,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 25.5,
+          "minSize": 12.8,
+          "color": "#FFFFFF",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "{{groom}} & {{bride}}",
+          "x": 606.1,
+          "y": 977.6,
+          "w": 591.8,
+          "h": 162.4,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 130,
+          "minSize": 65,
+          "color": "#FFFFFF",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/green-vintage-floral-3-152-3/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/green-vintage-floral-3-152-3/6x4/sample-zh.webp",
+          "ko": "/templates/green-vintage-floral-3-152-3/6x4/sample-ko.webp",
+          "en": "/templates/green-vintage-floral-3-152-3/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/green-vintage-floral-3-152-3/6x4/preview-zh.webp",
+          "ko": "/templates/green-vintage-floral-3-152-3/6x4/preview-ko.webp",
+          "en": "/templates/green-vintage-floral-3-152-3/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

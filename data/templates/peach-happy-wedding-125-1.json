@@ -1,0 +1,82 @@
+{
+  "id": "4cae9ddf-c945-5e0e-8a30-db46e22d594d",
+  "slug": "peach-happy-wedding-125-1",
+  "name": {
+    "zh": "蜜桃色 Happy Wedding",
+    "ko": "피치 해피 웨딩",
+    "en": "Peach Happy Wedding"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:34.692Z",
+  "updatedAt": "2026-11-23T12:30:35.462Z",
+  "series": "p125",
+  "layouts": [
+    {
+      "id": "p125-1-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/peach-happy-wedding-125-1/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 712.5,
+          "y": 897.7,
+          "w": 656.5,
+          "h": 86.3,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 36.9,
+          "minSize": 18.5,
+          "color": "#000000",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/peach-happy-wedding-125-1/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/peach-happy-wedding-125-1/welcome/sample-zh.webp",
+          "ko": "/templates/peach-happy-wedding-125-1/welcome/sample-ko.webp",
+          "en": "/templates/peach-happy-wedding-125-1/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/peach-happy-wedding-125-1/welcome/preview-zh.webp",
+          "ko": "/templates/peach-happy-wedding-125-1/welcome/preview-ko.webp",
+          "en": "/templates/peach-happy-wedding-125-1/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

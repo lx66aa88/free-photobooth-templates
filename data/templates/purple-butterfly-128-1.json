@@ -1,0 +1,149 @@
+{
+  "id": "418d5e0c-137e-52fd-b579-b78860f3c625",
+  "slug": "purple-butterfly-128-1",
+  "name": {
+    "zh": "紫色蝴蝶",
+    "ko": "퍼플 나비",
+    "en": "Purple Butterfly"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "purple"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:13.692Z",
+  "updatedAt": "2026-11-23T12:30:35.472Z",
+  "series": "p128",
+  "layouts": [
+    {
+      "id": "p128-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/purple-butterfly-128-1/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 120,
+          "y": 140,
+          "w": 965,
+          "h": 585,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 120,
+          "y": 780,
+          "w": 965,
+          "h": 585,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome to our wedding",
+          "x": 219.4,
+          "y": 60,
+          "w": 758.7,
+          "h": 81.9,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 52.1,
+          "minSize": 26,
+          "color": "#8A2D98",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 180.4,
+          "y": 1505.5,
+          "w": 570.4,
+          "h": 107.8,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 68,
+          "minSize": 34,
+          "color": "#8A2D98",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 326.3,
+          "y": 1631.8,
+          "w": 294.9,
+          "h": 52.7,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 42.1,
+          "minSize": 21.1,
+          "color": "#8A2D98",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/purple-butterfly-128-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/purple-butterfly-128-1/4x6/sample-zh.webp",
+          "ko": "/templates/purple-butterfly-128-1/4x6/sample-ko.webp",
+          "en": "/templates/purple-butterfly-128-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/purple-butterfly-128-1/4x6/preview-zh.webp",
+          "ko": "/templates/purple-butterfly-128-1/4x6/preview-ko.webp",
+          "en": "/templates/purple-butterfly-128-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

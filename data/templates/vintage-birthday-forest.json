@@ -1,0 +1,307 @@
+{
+  "id": "fde30a69-a629-55ae-ba54-5f46a1cb8898",
+  "slug": "vintage-birthday-forest",
+  "name": {
+    "zh": "墨绿典藏 · 生日",
+    "ko": "포레스트 골드 · 생일",
+    "en": "Forest Gold · Birthday"
+  },
+  "category": "birthday",
+  "styleTags": [
+    "vintage"
+  ],
+  "colors": [
+    "green",
+    "gold"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "sample-generator",
+  "status": "published",
+  "createdAt": "2026-11-07T21:00:00.000Z",
+  "updatedAt": "2026-11-07T21:00:00.000Z",
+  "layouts": [
+    {
+      "id": "vintage-birthday-forest-2x6",
+      "size": "2x6",
+      "canvas": {
+        "width": 600,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/vintage-birthday-forest/2x6/background.svg"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 80,
+          "y": 100,
+          "w": 440,
+          "h": 330,
+          "rotation": 0,
+          "frame": {
+            "color": "#C8A55A",
+            "width": 6,
+            "radius": 0
+          }
+        },
+        {
+          "id": "photo-2",
+          "x": 80,
+          "y": 460,
+          "w": 440,
+          "h": 330,
+          "rotation": 0,
+          "frame": {
+            "color": "#C8A55A",
+            "width": 6,
+            "radius": 0
+          }
+        },
+        {
+          "id": "photo-3",
+          "x": 80,
+          "y": 820,
+          "w": 440,
+          "h": 330,
+          "rotation": 0,
+          "frame": {
+            "color": "#C8A55A",
+            "width": 6,
+            "radius": 0
+          }
+        }
+      ],
+      "texts": [
+        {
+          "id": "title-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 22,
+          "role": "title",
+          "text": "{{message}}",
+          "x": 70,
+          "y": 1200,
+          "w": 460,
+          "h": 70,
+          "font": {
+            "family": "Playfair Display",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 700
+          },
+          "size": 40,
+          "color": "#C8A55A",
+          "letterSpacing": 150,
+          "uppercase": true,
+          "maxLines": 2,
+          "lineHeight": 1.05
+        },
+        {
+          "id": "names-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 61,
+          "role": "names",
+          "text": "{{name}}",
+          "x": 70,
+          "y": 1280,
+          "w": 460,
+          "h": 170,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 110,
+          "color": "#F1E6D2",
+          "maxLines": 2,
+          "lineHeight": 1
+        },
+        {
+          "id": "date-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 15,
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 70,
+          "y": 1510,
+          "w": 460,
+          "h": 50,
+          "font": {
+            "family": "Playfair Display",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 28,
+          "color": "#F1E6D2",
+          "letterSpacing": 250
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/vintage-birthday-forest/2x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/vintage-birthday-forest/2x6/sample-zh.webp",
+          "ko": "/templates/vintage-birthday-forest/2x6/sample-ko.webp",
+          "en": "/templates/vintage-birthday-forest/2x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/vintage-birthday-forest/2x6/preview-zh.webp",
+          "ko": "/templates/vintage-birthday-forest/2x6/preview-ko.webp",
+          "en": "/templates/vintage-birthday-forest/2x6/preview-en.webp"
+        }
+      }
+    },
+    {
+      "id": "vintage-birthday-forest-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/vintage-birthday-forest/4x6/background.svg"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 110,
+          "y": 110,
+          "w": 980,
+          "h": 600,
+          "rotation": 0,
+          "frame": {
+            "color": "#C8A55A",
+            "width": 6,
+            "radius": 0
+          }
+        },
+        {
+          "id": "photo-2",
+          "x": 110,
+          "y": 760,
+          "w": 980,
+          "h": 600,
+          "rotation": 0,
+          "frame": {
+            "color": "#C8A55A",
+            "width": 6,
+            "radius": 0
+          }
+        }
+      ],
+      "texts": [
+        {
+          "id": "title-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 24,
+          "role": "title",
+          "text": "{{message}}",
+          "x": 110,
+          "y": 1390,
+          "w": 980,
+          "h": 70,
+          "font": {
+            "family": "Playfair Display",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 700
+          },
+          "size": 44,
+          "color": "#C8A55A",
+          "letterSpacing": 200,
+          "uppercase": true,
+          "maxLines": 2,
+          "lineHeight": 1.05
+        },
+        {
+          "id": "names-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 66,
+          "role": "names",
+          "text": "{{name}}",
+          "x": 110,
+          "y": 1460,
+          "w": 980,
+          "h": 150,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 120,
+          "color": "#F1E6D2",
+          "lineHeight": 1
+        },
+        {
+          "id": "date-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 17,
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 110,
+          "y": 1655,
+          "w": 980,
+          "h": 50,
+          "font": {
+            "family": "Playfair Display",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 30,
+          "color": "#F1E6D2",
+          "letterSpacing": 250
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/vintage-birthday-forest/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/vintage-birthday-forest/4x6/sample-zh.webp",
+          "ko": "/templates/vintage-birthday-forest/4x6/sample-ko.webp",
+          "en": "/templates/vintage-birthday-forest/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/vintage-birthday-forest/4x6/preview-zh.webp",
+          "ko": "/templates/vintage-birthday-forest/4x6/preview-ko.webp",
+          "en": "/templates/vintage-birthday-forest/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

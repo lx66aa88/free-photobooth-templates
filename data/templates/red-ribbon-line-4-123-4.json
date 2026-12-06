@@ -1,0 +1,109 @@
+{
+  "id": "cfc020fa-1352-50a1-b09d-28d2299de50f",
+  "slug": "red-ribbon-line-4-123-4",
+  "name": {
+    "zh": "红丝带简约 · 4",
+    "ko": "레드 리본 라인 · 4",
+    "en": "Red Ribbon Line · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:38.692Z",
+  "updatedAt": "2026-11-23T12:30:35.460Z",
+  "downloads": 0,
+  "series": "p123",
+  "layouts": [
+    {
+      "id": "p123-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-ribbon-line-4-123-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 760.8,
+          "y": 926.8,
+          "w": 470.1,
+          "h": 40,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 32,
+          "minSize": 16,
+          "color": "#C63330",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 650.1,
+          "y": 735.9,
+          "w": 766.8,
+          "h": 103.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 68.9,
+          "minSize": 31,
+          "color": "#DFAB9C",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-ribbon-line-4-123-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-ribbon-line-4-123-4/welcome/sample-zh.webp",
+          "ko": "/templates/red-ribbon-line-4-123-4/welcome/sample-ko.webp",
+          "en": "/templates/red-ribbon-line-4-123-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-ribbon-line-4-123-4/welcome/preview-zh.webp",
+          "ko": "/templates/red-ribbon-line-4-123-4/welcome/preview-ko.webp",
+          "en": "/templates/red-ribbon-line-4-123-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

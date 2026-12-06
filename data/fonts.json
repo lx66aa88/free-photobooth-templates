@@ -1,0 +1,193 @@
+{
+  "$comment": "模板可用字体白名单。只有登记在这里的字体才能出现在模板里（校验脚本会检查）。全部为 SIL OFL 1.1 授权，可商用、可嵌入印刷品；通过 npm 的 @fontsource 包自托管，不依赖外部 CDN。scripts 表示字体覆盖的文字：latin=拉丁字母，han=汉字，hangul=韩文。weights 为站点实际加载的字重。",
+  "fonts": [
+    {
+      "family": "Cormorant Garamond",
+      "package": "@fontsource/cormorant-garamond",
+      "license": "OFL-1.1",
+      "category": "serif",
+      "scripts": [
+        "latin"
+      ],
+      "weights": [
+        400,
+        600
+      ]
+    },
+    {
+      "family": "Playfair Display",
+      "package": "@fontsource/playfair-display",
+      "license": "OFL-1.1",
+      "category": "serif",
+      "scripts": [
+        "latin"
+      ],
+      "weights": [
+        400,
+        700
+      ]
+    },
+    {
+      "family": "Great Vibes",
+      "package": "@fontsource/great-vibes",
+      "license": "OFL-1.1",
+      "category": "script",
+      "scripts": [
+        "latin"
+      ],
+      "weights": [
+        400
+      ]
+    },
+    {
+      "family": "Caveat",
+      "package": "@fontsource/caveat",
+      "license": "OFL-1.1",
+      "category": "handwriting",
+      "scripts": [
+        "latin"
+      ],
+      "weights": [
+        600
+      ]
+    },
+    {
+      "family": "Montserrat",
+      "package": "@fontsource/montserrat",
+      "license": "OFL-1.1",
+      "category": "sans",
+      "scripts": [
+        "latin"
+      ],
+      "weights": [
+        300,
+        500
+      ]
+    },
+    {
+      "family": "Courier Prime",
+      "package": "@fontsource/courier-prime",
+      "license": "OFL-1.1",
+      "category": "mono",
+      "scripts": [
+        "latin"
+      ],
+      "weights": [
+        400,
+        700
+      ]
+    },
+    {
+      "family": "Noto Serif SC",
+      "package": "@fontsource/noto-serif-sc",
+      "license": "OFL-1.1",
+      "category": "serif",
+      "scripts": [
+        "latin",
+        "han"
+      ],
+      "weights": [
+        400,
+        600,
+        900
+      ]
+    },
+    {
+      "family": "Noto Sans SC",
+      "package": "@fontsource/noto-sans-sc",
+      "license": "OFL-1.1",
+      "category": "sans",
+      "scripts": [
+        "latin",
+        "han"
+      ],
+      "weights": [
+        300,
+        500
+      ]
+    },
+    {
+      "family": "Noto Serif KR",
+      "package": "@fontsource/noto-serif-kr",
+      "license": "OFL-1.1",
+      "category": "serif",
+      "scripts": [
+        "latin",
+        "hangul",
+        "han"
+      ],
+      "weights": [
+        400,
+        600
+      ]
+    },
+    {
+      "family": "Noto Sans KR",
+      "package": "@fontsource/noto-sans-kr",
+      "license": "OFL-1.1",
+      "category": "sans",
+      "scripts": [
+        "latin",
+        "hangul",
+        "han"
+      ],
+      "weights": [
+        300,
+        500
+      ]
+    },
+    {
+      "family": "Gowun Batang",
+      "package": "@fontsource/gowun-batang",
+      "license": "OFL-1.1",
+      "category": "serif",
+      "scripts": [
+        "latin",
+        "hangul"
+      ],
+      "weights": [
+        400,
+        700
+      ]
+    },
+    {
+      "family": "Nanum Pen Script",
+      "package": "@fontsource/nanum-pen-script",
+      "license": "OFL-1.1",
+      "category": "handwriting",
+      "scripts": [
+        "latin",
+        "hangul"
+      ],
+      "weights": [
+        400
+      ]
+    },
+    {
+      "family": "Ma Shan Zheng",
+      "package": "@fontsource/ma-shan-zheng",
+      "license": "OFL-1.1",
+      "category": "brush",
+      "scripts": [
+        "latin",
+        "han"
+      ],
+      "weights": [
+        400
+      ]
+    },
+    {
+      "family": "ZCOOL KuaiLe",
+      "package": "@fontsource/zcool-kuaile",
+      "license": "OFL-1.1",
+      "category": "handwriting",
+      "scripts": [
+        "latin",
+        "han"
+      ],
+      "weights": [
+        400
+      ]
+    }
+  ]
+}

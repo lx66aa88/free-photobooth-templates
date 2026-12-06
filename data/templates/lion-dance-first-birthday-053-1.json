@@ -1,0 +1,105 @@
+{
+  "id": "cfbfad6c-05a9-572d-bd8a-96338ec07f2c",
+  "slug": "lion-dance-first-birthday-053-1",
+  "name": {
+    "zh": "醒狮周岁宴",
+    "ko": "사자춤 돌잔치",
+    "en": "Lion Dance First Birthday"
+  },
+  "category": "first-birthday",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:04.692Z",
+  "updatedAt": "2026-11-23T12:30:35.229Z",
+  "series": "p053",
+  "layouts": [
+    {
+      "id": "p053-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/lion-dance-first-birthday-053-1/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 72,
+          "y": 56,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 72,
+          "y": 432,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 648,
+          "y": 480,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 72,
+          "y": 800,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 648,
+          "y": 848,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 648,
+          "y": 1224,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        }
+      ],
+      "texts": [],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/lion-dance-first-birthday-053-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/lion-dance-first-birthday-053-1/4x6/sample-zh.webp",
+          "ko": "/templates/lion-dance-first-birthday-053-1/4x6/sample-ko.webp",
+          "en": "/templates/lion-dance-first-birthday-053-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/lion-dance-first-birthday-053-1/4x6/preview-zh.webp",
+          "ko": "/templates/lion-dance-first-birthday-053-1/4x6/preview-ko.webp",
+          "en": "/templates/lion-dance-first-birthday-053-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": "b1f1efa0-f453-5db6-9569-b4f941515aef",
+  "slug": "animal-friends-party-2-066-2",
+  "name": {
+    "zh": "萌宠动物园派对 · 2",
+    "ko": "동물 친구 파티 · 2",
+    "en": "Animal Friends Party · 2"
+  },
+  "category": "corporate",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:29.692Z",
+  "updatedAt": "2026-11-23T12:30:35.251Z",
+  "downloads": 0,
+  "series": "p066",
+  "layouts": [
+    {
+      "id": "p066-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/animal-friends-party-2-066-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 64,
+          "y": 152,
+          "w": 480,
+          "h": 376,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 656,
+          "y": 160,
+          "w": 472,
+          "h": 368,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 72,
+          "y": 600,
+          "w": 480,
+          "h": 368,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 656,
+          "y": 600,
+          "w": 480,
+          "h": 368,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 64,
+          "y": 1048,
+          "w": 480,
+          "h": 368,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 656,
+          "y": 1048,
+          "w": 480,
+          "h": 368,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome to \nthe garden party",
+          "x": 132.6,
+          "y": 60,
+          "w": 360.7,
+          "h": 126.5,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 50.6,
+          "minSize": 25.3,
+          "color": "#B31116",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{title}}",
+          "x": 700.7,
+          "y": 60,
+          "w": 387.6,
+          "h": 102.6,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 83.7,
+          "minSize": 37.7,
+          "color": "#C12D31",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x2",
+          "role": "names",
+          "text": "{{title}}",
+          "x": 78.7,
+          "y": 1499.5,
+          "w": 435.6,
+          "h": 89.1,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 59.4,
+          "minSize": 26.7,
+          "color": "#C84446",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/animal-friends-party-2-066-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/animal-friends-party-2-066-2/4x6/sample-zh.webp",
+          "ko": "/templates/animal-friends-party-2-066-2/4x6/sample-ko.webp",
+          "en": "/templates/animal-friends-party-2-066-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/animal-friends-party-2-066-2/4x6/preview-zh.webp",
+          "ko": "/templates/animal-friends-party-2-066-2/4x6/preview-ko.webp",
+          "en": "/templates/animal-friends-party-2-066-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

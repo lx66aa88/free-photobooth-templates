@@ -1,0 +1,222 @@
+{
+  "id": "18c214f7-c9a8-5888-9384-132b95514d6b",
+  "slug": "red-joyful-wedding-4-126-4",
+  "name": {
+    "zh": "红色吾家有喜 · 4",
+    "ko": "레드 경사 · 4",
+    "en": "Red Joyful Wedding · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "chinese-festive"
+  ],
+  "colors": [
+    "red"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:28.692Z",
+  "updatedAt": "2026-11-23T12:30:35.465Z",
+  "downloads": 0,
+  "series": "p126",
+  "layouts": [
+    {
+      "id": "p126-4-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-joyful-wedding-4-126-4/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 48,
+          "y": 80,
+          "w": 520,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 632,
+          "y": 80,
+          "w": 512,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 48,
+          "y": 456,
+          "w": 520,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 632,
+          "y": 456,
+          "w": 512,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 48,
+          "y": 824,
+          "w": 520,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 632,
+          "y": 824,
+          "w": 512,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-7",
+          "x": 48,
+          "y": 1200,
+          "w": 520,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-8",
+          "x": 632,
+          "y": 1200,
+          "w": 512,
+          "h": 344,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 153.1,
+          "y": 1661.1,
+          "w": 322.8,
+          "h": 41.5,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 30.6,
+          "minSize": 13.8,
+          "color": "#E4C6AD",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 723.1,
+          "y": 1664.7,
+          "w": 322.8,
+          "h": 43,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 32.4,
+          "minSize": 14.6,
+          "color": "#E5C6AD",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 235,
+          "y": 1705.6,
+          "w": 156,
+          "h": 34.4,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 23,
+          "minSize": 10.3,
+          "color": "#D5AA97",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 799.7,
+          "y": 1710.7,
+          "w": 159.6,
+          "h": 29.3,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 19.6,
+          "minSize": 10,
+          "color": "#D5AA97",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-joyful-wedding-4-126-4/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-joyful-wedding-4-126-4/4x6/sample-zh.webp",
+          "ko": "/templates/red-joyful-wedding-4-126-4/4x6/sample-ko.webp",
+          "en": "/templates/red-joyful-wedding-4-126-4/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-joyful-wedding-4-126-4/4x6/preview-zh.webp",
+          "ko": "/templates/red-joyful-wedding-4-126-4/4x6/preview-ko.webp",
+          "en": "/templates/red-joyful-wedding-4-126-4/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

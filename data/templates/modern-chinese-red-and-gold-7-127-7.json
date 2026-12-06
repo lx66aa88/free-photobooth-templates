@@ -1,0 +1,65 @@
+{
+  "id": "0e15ba27-47b0-5654-a4c8-57ef7526a14b",
+  "slug": "modern-chinese-red-and-gold-7-127-7",
+  "name": {
+    "zh": "新中式红金 · 7",
+    "ko": "모던 중국풍 레드 골드 · 7",
+    "en": "Modern Chinese Red & Gold · 7"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "chinese-festive"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:17.692Z",
+  "updatedAt": "2026-11-23T12:30:35.471Z",
+  "series": "p127",
+  "layouts": [
+    {
+      "id": "p127-7-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/modern-chinese-red-and-gold-7-127-7/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 136,
+          "y": 120,
+          "w": 1328,
+          "h": 960,
+          "rotation": 0
+        }
+      ],
+      "texts": [],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/modern-chinese-red-and-gold-7-127-7/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/modern-chinese-red-and-gold-7-127-7/6x4/sample-zh.webp",
+          "ko": "/templates/modern-chinese-red-and-gold-7-127-7/6x4/sample-ko.webp",
+          "en": "/templates/modern-chinese-red-and-gold-7-127-7/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/modern-chinese-red-and-gold-7-127-7/6x4/preview-zh.webp",
+          "ko": "/templates/modern-chinese-red-and-gold-7-127-7/6x4/preview-ko.webp",
+          "en": "/templates/modern-chinese-red-and-gold-7-127-7/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

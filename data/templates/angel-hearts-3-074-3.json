@@ -1,0 +1,116 @@
+{
+  "id": "4e63fc7e-ec3a-5bf5-9116-4349ac9ed896",
+  "slug": "angel-hearts-3-074-3",
+  "name": {
+    "zh": "天使红心 · 3",
+    "ko": "천사 하트 · 3",
+    "en": "Angel Hearts · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:57.692Z",
+  "updatedAt": "2026-11-23T12:30:35.298Z",
+  "series": "p074",
+  "layouts": [
+    {
+      "id": "p074-3-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/angel-hearts-3-074-3/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 72,
+          "y": 64,
+          "w": 1656,
+          "h": 944,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 434.9,
+          "y": 1040.1,
+          "w": 928.2,
+          "h": 81.9,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 65.5,
+          "minSize": 32.7,
+          "color": "#851B31",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 751.5,
+          "y": 1107.8,
+          "w": 299,
+          "h": 32.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 23.8,
+          "minSize": 11.9,
+          "color": "#851B31",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/angel-hearts-3-074-3/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/angel-hearts-3-074-3/6x4/sample-zh.webp",
+          "ko": "/templates/angel-hearts-3-074-3/6x4/sample-ko.webp",
+          "en": "/templates/angel-hearts-3-074-3/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/angel-hearts-3-074-3/6x4/preview-zh.webp",
+          "ko": "/templates/angel-hearts-3-074-3/6x4/preview-ko.webp",
+          "en": "/templates/angel-hearts-3-074-3/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

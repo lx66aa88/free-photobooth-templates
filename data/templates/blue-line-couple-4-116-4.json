@@ -1,0 +1,215 @@
+{
+  "id": "20f4aab9-6ac9-5d20-916e-ce77d5429601",
+  "slug": "blue-line-couple-4-116-4",
+  "name": {
+    "zh": "蓝色线稿新人 · 4",
+    "ko": "블루 라인 커플 · 4",
+    "en": "Blue Line Couple · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:13.692Z",
+  "updatedAt": "2026-11-23T12:30:35.395Z",
+  "series": "p116",
+  "layouts": [
+    {
+      "id": "p116-4-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/blue-line-couple-4-116-4/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 49,
+          "y": 99,
+          "w": 1203,
+          "h": 1003,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome",
+          "x": 1362,
+          "y": 122.1,
+          "w": 378,
+          "h": 93.7,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 75,
+          "minSize": 37.5,
+          "color": "#04014A",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "to our wedding",
+          "x": 1407,
+          "y": 242.2,
+          "w": 280.8,
+          "h": 41.7,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 33.3,
+          "minSize": 16.7,
+          "color": "#04014A",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1307,
+          "y": 1087.9,
+          "w": 291.7,
+          "h": 52.1,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 41.7,
+          "minSize": 20.8,
+          "color": "#04014A",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-4",
+          "role": "names",
+          "text": "{{groom}}",
+          "x": 1273.3,
+          "y": 861.2,
+          "w": 466.7,
+          "h": 119.6,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 66.7,
+          "minSize": 33.3,
+          "color": "#04014A",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-5",
+          "role": "names",
+          "text": "{{bride}}",
+          "x": 1273.3,
+          "y": 982.2,
+          "w": 466.7,
+          "h": 119.6,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 66.7,
+          "minSize": 33.3,
+          "color": "#04014A",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-6",
+          "role": "custom",
+          "text": "＆",
+          "x": 1451,
+          "y": 982,
+          "w": 38.9,
+          "h": 52.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 41.7,
+          "minSize": 20.8,
+          "color": "#04014A",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/blue-line-couple-4-116-4/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/blue-line-couple-4-116-4/6x4/sample-zh.webp",
+          "ko": "/templates/blue-line-couple-4-116-4/6x4/sample-ko.webp",
+          "en": "/templates/blue-line-couple-4-116-4/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/blue-line-couple-4-116-4/6x4/preview-zh.webp",
+          "ko": "/templates/blue-line-couple-4-116-4/6x4/preview-ko.webp",
+          "en": "/templates/blue-line-couple-4-116-4/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": "85698a92-3272-5e51-915d-767b8ac6d59e",
+  "slug": "wine-glass-and-ribbon-2-030-2",
+  "name": {
+    "zh": "酒杯蝴蝶结 · 2",
+    "ko": "와인잔 리본 · 2",
+    "en": "Wine Glass & Ribbon · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:31:07.692Z",
+  "updatedAt": "2026-11-23T12:30:35.186Z",
+  "downloads": 0,
+  "series": "p030",
+  "layouts": [
+    {
+      "id": "p030-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/wine-glass-and-ribbon-2-030-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 200,
+          "y": 135,
+          "w": 800,
+          "h": 565,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 200,
+          "y": 755,
+          "w": 800,
+          "h": 565,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}}\n& {{bride}}",
+          "x": 467,
+          "y": 1338,
+          "w": 210,
+          "h": 128,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 46,
+          "minSize": 20.7,
+          "color": "#D65582",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 496,
+          "y": 1630,
+          "w": 200,
+          "h": 44,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 30,
+          "minSize": 13.5,
+          "color": "#D74F7E",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 483.4,
+          "y": 1703,
+          "w": 187.2,
+          "h": 37,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 24.7,
+          "minSize": 11.1,
+          "color": "#E1477B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/wine-glass-and-ribbon-2-030-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/wine-glass-and-ribbon-2-030-2/4x6/sample-zh.webp",
+          "ko": "/templates/wine-glass-and-ribbon-2-030-2/4x6/sample-ko.webp",
+          "en": "/templates/wine-glass-and-ribbon-2-030-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/wine-glass-and-ribbon-2-030-2/4x6/preview-zh.webp",
+          "ko": "/templates/wine-glass-and-ribbon-2-030-2/4x6/preview-ko.webp",
+          "en": "/templates/wine-glass-and-ribbon-2-030-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

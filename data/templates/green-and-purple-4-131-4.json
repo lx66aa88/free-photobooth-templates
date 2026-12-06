@@ -1,0 +1,110 @@
+{
+  "id": "dc14aa58-0815-598f-83a0-6b0552ad2cdf",
+  "slug": "green-and-purple-4-131-4",
+  "name": {
+    "zh": "绿底紫字 · 4",
+    "ko": "그린 바탕 퍼플 · 4",
+    "en": "Green & Purple · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green",
+    "purple"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:58.692Z",
+  "updatedAt": "2026-11-23T12:30:35.482Z",
+  "downloads": 0,
+  "series": "p131",
+  "layouts": [
+    {
+      "id": "p131-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/green-and-purple-4-131-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1214.5,
+          "y": 259,
+          "w": 293.3,
+          "h": 21.8,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 16.1,
+          "minSize": 8.1,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 750,
+          "y": 402.1,
+          "w": 398.9,
+          "h": 349.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 30.6,
+          "minSize": 15.3,
+          "color": "#752178",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/green-and-purple-4-131-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/green-and-purple-4-131-4/welcome/sample-zh.webp",
+          "ko": "/templates/green-and-purple-4-131-4/welcome/sample-ko.webp",
+          "en": "/templates/green-and-purple-4-131-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/green-and-purple-4-131-4/welcome/preview-zh.webp",
+          "ko": "/templates/green-and-purple-4-131-4/welcome/preview-ko.webp",
+          "en": "/templates/green-and-purple-4-131-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

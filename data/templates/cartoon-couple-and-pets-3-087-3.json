@@ -1,0 +1,251 @@
+{
+  "id": "98e53a1b-783c-5664-99b5-267e031265ed",
+  "slug": "cartoon-couple-and-pets-3-087-3",
+  "name": {
+    "zh": "卡通新人萌宠 · 3",
+    "ko": "카툰 커플과 반려동물 · 3",
+    "en": "Cartoon Couple & Pets · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:09.692Z",
+  "updatedAt": "2026-11-23T12:30:35.329Z",
+  "series": "p087",
+  "layouts": [
+    {
+      "id": "p087-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/cartoon-couple-and-pets-3-087-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 45,
+          "y": 45,
+          "w": 510,
+          "h": 375,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 645,
+          "y": 50,
+          "w": 510,
+          "h": 375,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 45,
+          "y": 445,
+          "w": 510,
+          "h": 375,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 645,
+          "y": 445,
+          "w": 510,
+          "h": 370,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 650,
+          "y": 845,
+          "w": 505,
+          "h": 375,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 45,
+          "y": 850,
+          "w": 510,
+          "h": 370,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 211.9,
+          "y": 1283.6,
+          "w": 345.7,
+          "h": 63.5,
+          "rotation": -10.4,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 37.2,
+          "minSize": 18.6,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "Happy\n Wedding",
+          "x": 714.4,
+          "y": 1256.2,
+          "w": 403.7,
+          "h": 221.4,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 83,
+          "minSize": 41.5,
+          "color": "#D65484",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-4",
+          "role": "names",
+          "text": "{{groom}}",
+          "x": 676.6,
+          "y": 1502.4,
+          "w": 463.4,
+          "h": 82.8,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 66.2,
+          "minSize": 33.1,
+          "color": "#E66D53",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-5",
+          "role": "custom",
+          "text": "＆",
+          "x": 832.5,
+          "y": 1601.1,
+          "w": 25.7,
+          "h": 46.5,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 37.2,
+          "minSize": 18.6,
+          "color": "#E66D53",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-6",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 833.8,
+          "y": 1688.6,
+          "w": 260.7,
+          "h": 46.5,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 37.2,
+          "minSize": 18.6,
+          "color": "#D87F6C",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-7",
+          "role": "names",
+          "text": "{{bride}}",
+          "x": 676.6,
+          "y": 1583.6,
+          "w": 463.4,
+          "h": 82.8,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 66.2,
+          "minSize": 33.1,
+          "color": "#E66D53",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/cartoon-couple-and-pets-3-087-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/cartoon-couple-and-pets-3-087-3/4x6/sample-zh.webp",
+          "ko": "/templates/cartoon-couple-and-pets-3-087-3/4x6/sample-ko.webp",
+          "en": "/templates/cartoon-couple-and-pets-3-087-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/cartoon-couple-and-pets-3-087-3/4x6/preview-zh.webp",
+          "ko": "/templates/cartoon-couple-and-pets-3-087-3/4x6/preview-ko.webp",
+          "en": "/templates/cartoon-couple-and-pets-3-087-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

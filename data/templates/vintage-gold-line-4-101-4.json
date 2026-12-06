@@ -1,0 +1,110 @@
+{
+  "id": "da03f5b3-cf20-567d-a6fc-92e7bca10d3e",
+  "slug": "vintage-gold-line-4-101-4",
+  "name": {
+    "zh": "复古金线 · 4",
+    "ko": "빈티지 골드 라인 · 4",
+    "en": "Vintage Gold Line · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "vintage",
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:17.692Z",
+  "updatedAt": "2026-11-23T12:30:35.359Z",
+  "downloads": 0,
+  "series": "p101",
+  "layouts": [
+    {
+      "id": "p101-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/vintage-gold-line-4-101-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1172.7,
+          "y": 693.3,
+          "w": 290.6,
+          "h": 40,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 32,
+          "minSize": 16,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1125,
+          "y": 572,
+          "w": 390,
+          "h": 95,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 64,
+          "minSize": 32,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/vintage-gold-line-4-101-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/vintage-gold-line-4-101-4/welcome/sample-zh.webp",
+          "ko": "/templates/vintage-gold-line-4-101-4/welcome/sample-ko.webp",
+          "en": "/templates/vintage-gold-line-4-101-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/vintage-gold-line-4-101-4/welcome/preview-zh.webp",
+          "ko": "/templates/vintage-gold-line-4-101-4/welcome/preview-ko.webp",
+          "en": "/templates/vintage-gold-line-4-101-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

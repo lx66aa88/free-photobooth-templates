@@ -1,0 +1,132 @@
+{
+  "id": "3925798a-a752-589f-b24e-bd74c9ed5547",
+  "slug": "soft-floral-border-4-129-4",
+  "name": {
+    "zh": "淡雅花边 · 4",
+    "ko": "은은한 플라워 · 4",
+    "en": "Soft Floral Border · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:07.692Z",
+  "updatedAt": "2026-11-23T12:30:35.475Z",
+  "series": "p129",
+  "layouts": [
+    {
+      "id": "p129-4-2x6",
+      "size": "2x6",
+      "canvas": {
+        "width": 600,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/soft-floral-border-4-129-4/2x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 38,
+          "y": 1021,
+          "w": 525,
+          "h": 450,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 38,
+          "y": 550,
+          "w": 525,
+          "h": 450,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 38,
+          "y": 79,
+          "w": 525,
+          "h": 450,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 60,
+          "y": 1524.8,
+          "w": 480,
+          "h": 126.5,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 93.5,
+          "minSize": 46.8,
+          "color": "#000000",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 214.5,
+          "y": 1660.5,
+          "w": 222.3,
+          "h": 46,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 20.8,
+          "minSize": 10.4,
+          "color": "#000000",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/soft-floral-border-4-129-4/2x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/soft-floral-border-4-129-4/2x6/sample-zh.webp",
+          "ko": "/templates/soft-floral-border-4-129-4/2x6/sample-ko.webp",
+          "en": "/templates/soft-floral-border-4-129-4/2x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/soft-floral-border-4-129-4/2x6/preview-zh.webp",
+          "ko": "/templates/soft-floral-border-4-129-4/2x6/preview-ko.webp",
+          "en": "/templates/soft-floral-border-4-129-4/2x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

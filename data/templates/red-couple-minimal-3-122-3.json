@@ -1,0 +1,89 @@
+{
+  "id": "9001aa41-4ae3-5376-b80e-dc3b8433751b",
+  "slug": "red-couple-minimal-3-122-3",
+  "name": {
+    "zh": "红色新人简约 · 3",
+    "ko": "레드 커플 미니멀 · 3",
+    "en": "Red Couple Minimal · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:51.692Z",
+  "updatedAt": "2026-11-23T12:30:35.455Z",
+  "series": "p122",
+  "layouts": [
+    {
+      "id": "p122-3-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-couple-minimal-3-122-3/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 32,
+          "y": 80,
+          "w": 648,
+          "h": 480,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 1120,
+          "y": 80,
+          "w": 648,
+          "h": 480,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 32,
+          "y": 664,
+          "w": 648,
+          "h": 480,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 1120,
+          "y": 664,
+          "w": 648,
+          "h": 480,
+          "rotation": 0
+        }
+      ],
+      "texts": [],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-couple-minimal-3-122-3/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-couple-minimal-3-122-3/6x4/sample-zh.webp",
+          "ko": "/templates/red-couple-minimal-3-122-3/6x4/sample-ko.webp",
+          "en": "/templates/red-couple-minimal-3-122-3/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-couple-minimal-3-122-3/6x4/preview-zh.webp",
+          "ko": "/templates/red-couple-minimal-3-122-3/6x4/preview-ko.webp",
+          "en": "/templates/red-couple-minimal-3-122-3/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

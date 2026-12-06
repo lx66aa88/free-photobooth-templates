@@ -1,0 +1,206 @@
+{
+  "id": "18bbacbd-02f3-534b-b5e3-0832d1fdea85",
+  "slug": "starry-night-baby-banquet-2-068-2",
+  "name": {
+    "zh": "梵高星空宝宝宴 · 2",
+    "ko": "별이 빛나는 밤 아기 잔치 · 2",
+    "en": "Starry Night Baby Banquet · 2"
+  },
+  "category": "first-birthday",
+  "styleTags": [
+    "vintage"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:22.692Z",
+  "updatedAt": "2026-11-23T12:30:35.256Z",
+  "downloads": 0,
+  "series": "p068",
+  "layouts": [
+    {
+      "id": "p068-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/starry-night-baby-banquet-2-068-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 51,
+          "y": 164,
+          "w": 519,
+          "h": 372,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 626,
+          "y": 164,
+          "w": 525,
+          "h": 372,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 51,
+          "y": 564,
+          "w": 519,
+          "h": 378,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 626,
+          "y": 564,
+          "w": 525,
+          "h": 378,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 51,
+          "y": 971,
+          "w": 519,
+          "h": 372,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 626,
+          "y": 971,
+          "w": 525,
+          "h": 372,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 139.8,
+          "y": 1359.2,
+          "w": 350.4,
+          "h": 110.89999999999986,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 86.4,
+          "minSize": 38.9,
+          "color": "#161616",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 112,
+          "y": 1473.1,
+          "w": 408,
+          "h": 63.8,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 42.5,
+          "minSize": 19.1,
+          "color": "#4E4E4E",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x3",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 704.5,
+          "y": 1359.2,
+          "w": 354,
+          "h": 110.89999999999986,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 86.4,
+          "minSize": 38.9,
+          "color": "#171717",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x4",
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 676.8,
+          "y": 1473.1,
+          "w": 410.4,
+          "h": 63.8,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 42.5,
+          "minSize": 19.1,
+          "color": "#515B72",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/starry-night-baby-banquet-2-068-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/starry-night-baby-banquet-2-068-2/4x6/sample-zh.webp",
+          "ko": "/templates/starry-night-baby-banquet-2-068-2/4x6/sample-ko.webp",
+          "en": "/templates/starry-night-baby-banquet-2-068-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/starry-night-baby-banquet-2-068-2/4x6/preview-zh.webp",
+          "ko": "/templates/starry-night-baby-banquet-2-068-2/4x6/preview-ko.webp",
+          "en": "/templates/starry-night-baby-banquet-2-068-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "7f32a931-6840-58df-b682-67f3fa404048",
+  "slug": "red-hand-drawn-frame-114-1",
+  "name": {
+    "zh": "红色手绘边框",
+    "ko": "레드 손그림 프레임",
+    "en": "Red Hand-Drawn Frame"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:24.692Z",
+  "updatedAt": "2026-11-23T12:30:35.389Z",
+  "downloads": 0,
+  "series": "p114",
+  "layouts": [
+    {
+      "id": "p114-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-hand-drawn-frame-114-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 120,
+          "y": 152,
+          "w": 1048,
+          "h": 896,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1392,
+          "y": 223.6,
+          "w": 192,
+          "h": 68.9,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 45.9,
+          "minSize": 20.7,
+          "color": "#9F9A56",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1298.8,
+          "y": 1015.4,
+          "w": 326.4,
+          "h": 33.1,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 22.1,
+          "minSize": 10,
+          "color": "#93954F",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-hand-drawn-frame-114-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-hand-drawn-frame-114-1/6x4/sample-zh.webp",
+          "ko": "/templates/red-hand-drawn-frame-114-1/6x4/sample-ko.webp",
+          "en": "/templates/red-hand-drawn-frame-114-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-hand-drawn-frame-114-1/6x4/preview-zh.webp",
+          "ko": "/templates/red-hand-drawn-frame-114-1/6x4/preview-ko.webp",
+          "en": "/templates/red-hand-drawn-frame-114-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

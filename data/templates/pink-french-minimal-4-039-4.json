@@ -1,0 +1,133 @@
+{
+  "id": "e05d803a-5d3b-5284-9bed-b7cbf4de0e07",
+  "slug": "pink-french-minimal-4-039-4",
+  "name": {
+    "zh": "粉色法式简约 · 4",
+    "ko": "핑크 프렌치 미니멀 · 4",
+    "en": "Pink French Minimal · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "french",
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:35.692Z",
+  "updatedAt": "2026-11-23T12:30:35.208Z",
+  "series": "p039",
+  "layouts": [
+    {
+      "id": "p039-4-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-french-minimal-4-039-4/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 88,
+          "y": 88,
+          "w": 1024,
+          "h": 688,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 88,
+          "y": 808,
+          "w": 488,
+          "h": 560,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 616,
+          "y": 808,
+          "w": 496,
+          "h": 560,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 218.8,
+          "y": 1717,
+          "w": 218.4,
+          "h": 23,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 17,
+          "minSize": 8.5,
+          "color": "#F48BAB",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}}\n{{bride}}",
+          "x": 60,
+          "y": 1494.4,
+          "w": 585.3,
+          "h": 239.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 83.6,
+          "minSize": 41.8,
+          "color": "#F48BAB",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-french-minimal-4-039-4/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-french-minimal-4-039-4/4x6/sample-zh.webp",
+          "ko": "/templates/pink-french-minimal-4-039-4/4x6/sample-ko.webp",
+          "en": "/templates/pink-french-minimal-4-039-4/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-french-minimal-4-039-4/4x6/preview-zh.webp",
+          "ko": "/templates/pink-french-minimal-4-039-4/4x6/preview-ko.webp",
+          "en": "/templates/pink-french-minimal-4-039-4/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

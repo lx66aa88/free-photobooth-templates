@@ -1,0 +1,134 @@
+{
+  "id": "faffe9ec-76fe-5dd4-8805-d76065d9ce9d",
+  "slug": "line-drawn-couple-4-102-4",
+  "name": {
+    "zh": "线稿新人囍字 · 4",
+    "ko": "라인 드로잉 커플 · 4",
+    "en": "Line-Drawn Couple · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:13.692Z",
+  "updatedAt": "2026-11-23T12:30:35.361Z",
+  "downloads": 0,
+  "series": "p102",
+  "layouts": [
+    {
+      "id": "p102-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/line-drawn-couple-4-102-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 406.2,
+          "y": 798.9,
+          "w": 445.5,
+          "h": 54.3,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 43.5,
+          "minSize": 21.7,
+          "color": "#52160C",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "Welcome to our wedding",
+          "x": 96,
+          "y": 194.9,
+          "w": 1141,
+          "h": 133.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 106.5,
+          "minSize": 53.3,
+          "color": "#52160C",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 127.3,
+          "y": 374.2,
+          "w": 1064.4,
+          "h": 401.6,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 148.8,
+          "minSize": 66.9,
+          "color": "#5C231A",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/line-drawn-couple-4-102-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/line-drawn-couple-4-102-4/welcome/sample-zh.webp",
+          "ko": "/templates/line-drawn-couple-4-102-4/welcome/sample-ko.webp",
+          "en": "/templates/line-drawn-couple-4-102-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/line-drawn-couple-4-102-4/welcome/preview-zh.webp",
+          "ko": "/templates/line-drawn-couple-4-102-4/welcome/preview-ko.webp",
+          "en": "/templates/line-drawn-couple-4-102-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

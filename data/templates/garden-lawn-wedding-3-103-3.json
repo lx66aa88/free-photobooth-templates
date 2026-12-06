@@ -1,0 +1,108 @@
+{
+  "id": "032f4f10-1fc1-5bee-93aa-cd059303e1ca",
+  "slug": "garden-lawn-wedding-3-103-3",
+  "name": {
+    "zh": "草地户外婚礼 · 3",
+    "ko": "잔디 야외 웨딩 · 3",
+    "en": "Garden Lawn Wedding · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:10.692Z",
+  "updatedAt": "2026-11-23T12:30:35.363Z",
+  "downloads": 0,
+  "series": "p103",
+  "layouts": [
+    {
+      "id": "p103-3-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/garden-lawn-wedding-3-103-3/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 704.9,
+          "y": 935.6,
+          "w": 570.2,
+          "h": 48.4,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 38.8,
+          "minSize": 19.4,
+          "color": "#3A2A26",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-3",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 639.9,
+          "y": 820.6,
+          "w": 694.9,
+          "h": 90,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 72,
+          "minSize": 36,
+          "color": "#3D2925",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/garden-lawn-wedding-3-103-3/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/garden-lawn-wedding-3-103-3/welcome/sample-zh.webp",
+          "ko": "/templates/garden-lawn-wedding-3-103-3/welcome/sample-ko.webp",
+          "en": "/templates/garden-lawn-wedding-3-103-3/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/garden-lawn-wedding-3-103-3/welcome/preview-zh.webp",
+          "ko": "/templates/garden-lawn-wedding-3-103-3/welcome/preview-ko.webp",
+          "en": "/templates/garden-lawn-wedding-3-103-3/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

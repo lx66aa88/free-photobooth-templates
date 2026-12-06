@@ -1,0 +1,157 @@
+{
+  "id": "82f4596b-4dab-5450-9ad4-1930c6ac0f0a",
+  "slug": "blue-line-couple-2-116-2",
+  "name": {
+    "zh": "蓝色线稿新人 · 2",
+    "ko": "블루 라인 커플 · 2",
+    "en": "Blue Line Couple · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:15.692Z",
+  "updatedAt": "2026-11-23T12:30:35.394Z",
+  "series": "p116",
+  "layouts": [
+    {
+      "id": "p116-2-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/blue-line-couple-2-116-2/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome",
+          "x": 624,
+          "y": 96,
+          "w": 725.8,
+          "h": 253,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 60,
+          "minSize": 30,
+          "color": "#04014A",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}}\n{{bride}}",
+          "x": 135,
+          "y": 344.5,
+          "w": 577.2,
+          "h": 391,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 48,
+          "minSize": 24,
+          "color": "#04014A",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "＆",
+          "x": 213,
+          "y": 510,
+          "w": 43.2,
+          "h": 60,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 48,
+          "minSize": 24,
+          "color": "#04014A",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-4",
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 1317,
+          "y": 502.5,
+          "w": 507,
+          "h": 75,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 60,
+          "minSize": 30,
+          "color": "#04014A",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/blue-line-couple-2-116-2/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/blue-line-couple-2-116-2/welcome/sample-zh.webp",
+          "ko": "/templates/blue-line-couple-2-116-2/welcome/sample-ko.webp",
+          "en": "/templates/blue-line-couple-2-116-2/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/blue-line-couple-2-116-2/welcome/preview-zh.webp",
+          "ko": "/templates/blue-line-couple-2-116-2/welcome/preview-ko.webp",
+          "en": "/templates/blue-line-couple-2-116-2/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

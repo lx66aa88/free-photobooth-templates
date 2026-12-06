@@ -1,0 +1,124 @@
+{
+  "id": "33055b5f-7df1-532d-8d33-4096d902ea70",
+  "slug": "we-are-married-3-120-3",
+  "name": {
+    "zh": "我们结婚啦 · 3",
+    "ko": "우리 결혼해요 · 3",
+    "en": "We Are Married · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "white"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:58.692Z",
+  "updatedAt": "2026-11-23T12:30:35.449Z",
+  "series": "p120",
+  "layouts": [
+    {
+      "id": "p120-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/we-are-married-3-120-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 100,
+          "y": 85,
+          "w": 1005,
+          "h": 580,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 100,
+          "y": 720,
+          "w": 1005,
+          "h": 580,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 192.9,
+          "y": 1467.3,
+          "w": 862.9,
+          "h": 115.3,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 92.2,
+          "minSize": 46.1,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 440.6,
+          "y": 1562.4,
+          "w": 316.2,
+          "h": 56.5,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 45.2,
+          "minSize": 22.6,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/we-are-married-3-120-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/we-are-married-3-120-3/4x6/sample-zh.webp",
+          "ko": "/templates/we-are-married-3-120-3/4x6/sample-ko.webp",
+          "en": "/templates/we-are-married-3-120-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/we-are-married-3-120-3/4x6/preview-zh.webp",
+          "ko": "/templates/we-are-married-3-120-3/4x6/preview-ko.webp",
+          "en": "/templates/we-are-married-3-120-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "4e133870-6ea9-596d-9f85-42de0391a377",
+  "slug": "pink-french-minimal-039-1",
+  "name": {
+    "zh": "粉色法式简约",
+    "ko": "핑크 프렌치 미니멀",
+    "en": "Pink French Minimal"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "french",
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:38.692Z",
+  "updatedAt": "2026-11-23T12:30:35.207Z",
+  "downloads": 0,
+  "series": "p039",
+  "layouts": [
+    {
+      "id": "p039-1-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-french-minimal-039-1/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 691.8,
+          "y": 138.8,
+          "w": 538.5,
+          "h": 348.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 145,
+          "minSize": 69.2,
+          "color": "#F490AD",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 845.8,
+          "y": 490.1,
+          "w": 254.4,
+          "h": 54.8,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 36.6,
+          "minSize": 16.4,
+          "color": "#F597B2",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-french-minimal-039-1/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-french-minimal-039-1/welcome/sample-zh.webp",
+          "ko": "/templates/pink-french-minimal-039-1/welcome/sample-ko.webp",
+          "en": "/templates/pink-french-minimal-039-1/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-french-minimal-039-1/welcome/preview-zh.webp",
+          "ko": "/templates/pink-french-minimal-039-1/welcome/preview-ko.webp",
+          "en": "/templates/pink-french-minimal-039-1/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

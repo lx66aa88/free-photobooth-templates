@@ -1,0 +1,166 @@
+{
+  "id": "ecd48297-8775-5f27-aaa5-71bcbb33474f",
+  "slug": "red-couple-minimal-10-122-10",
+  "name": {
+    "zh": "红色新人简约 · 10",
+    "ko": "레드 커플 미니멀 · 10",
+    "en": "Red Couple Minimal · 10"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:44.692Z",
+  "updatedAt": "2026-11-23T12:30:35.453Z",
+  "series": "p122",
+  "layouts": [
+    {
+      "id": "p122-10-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-couple-minimal-10-122-10/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 56,
+          "y": 56,
+          "w": 1232,
+          "h": 1088,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome",
+          "x": 1416,
+          "y": 94.9,
+          "w": 293.8,
+          "h": 84.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 67.3,
+          "minSize": 33.7,
+          "color": "#020202",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "to our wedding",
+          "x": 1394,
+          "y": 193.5,
+          "w": 334.8,
+          "h": 59,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 47.2,
+          "minSize": 23.6,
+          "color": "#020202",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1470,
+          "y": 1123.9,
+          "w": 179.4,
+          "h": 16.1,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 11.9,
+          "minSize": 8,
+          "color": "#040404",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-4",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1357.8,
+          "y": 1057.3,
+          "w": 382.2,
+          "h": 51.4,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 41.1,
+          "minSize": 20.6,
+          "color": "#040404",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-couple-minimal-10-122-10/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-couple-minimal-10-122-10/6x4/sample-zh.webp",
+          "ko": "/templates/red-couple-minimal-10-122-10/6x4/sample-ko.webp",
+          "en": "/templates/red-couple-minimal-10-122-10/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-couple-minimal-10-122-10/6x4/preview-zh.webp",
+          "ko": "/templates/red-couple-minimal-10-122-10/6x4/preview-ko.webp",
+          "en": "/templates/red-couple-minimal-10-122-10/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

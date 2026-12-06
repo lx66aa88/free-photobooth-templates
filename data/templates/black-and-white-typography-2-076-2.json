@@ -1,0 +1,156 @@
+{
+  "id": "8d28a959-86cb-5225-98e9-fde78981395a",
+  "slug": "black-and-white-typography-2-076-2",
+  "name": {
+    "zh": "黑白大字极简 · 2",
+    "ko": "블랙 화이트 타이포 · 2",
+    "en": "Black & White Typography · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "white"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:52.692Z",
+  "updatedAt": "2026-11-23T12:30:35.301Z",
+  "series": "p076",
+  "layouts": [
+    {
+      "id": "p076-2-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/black-and-white-typography-2-076-2/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "WELCOME TO OUR WEDDING",
+          "x": 96,
+          "y": 912.8,
+          "w": 464.4,
+          "h": 34.4,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 27.5,
+          "minSize": 13.8,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "WELCOME\n               TO\n              OUR\n        WEDDING",
+          "x": 791.5,
+          "y": 96,
+          "w": 1032.5,
+          "h": 680.8,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 125.8,
+          "minSize": 62.9,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 4,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-3",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 120,
+          "y": 754.3,
+          "w": 729,
+          "h": 133.4,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 98.6,
+          "minSize": 49.3,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-5",
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 162,
+          "y": 946.5,
+          "w": 345.8,
+          "h": 37.5,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 30,
+          "minSize": 15,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/black-and-white-typography-2-076-2/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/black-and-white-typography-2-076-2/welcome/sample-zh.webp",
+          "ko": "/templates/black-and-white-typography-2-076-2/welcome/sample-ko.webp",
+          "en": "/templates/black-and-white-typography-2-076-2/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/black-and-white-typography-2-076-2/welcome/preview-zh.webp",
+          "ko": "/templates/black-and-white-typography-2-076-2/welcome/preview-ko.webp",
+          "en": "/templates/black-and-white-typography-2-076-2/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "1dde6060-e8cf-5c7b-8383-2cee9a69a889",
+  "slug": "red-couple-minimal-11-122-11",
+  "name": {
+    "zh": "红色新人简约 · 11",
+    "ko": "레드 커플 미니멀 · 11",
+    "en": "Red Couple Minimal · 11"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:43.692Z",
+  "updatedAt": "2026-11-23T12:30:35.453Z",
+  "series": "p122",
+  "layouts": [
+    {
+      "id": "p122-11-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-couple-minimal-11-122-11/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 56,
+          "y": 184,
+          "w": 1088,
+          "h": 1080,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 282,
+          "y": 1684.4,
+          "w": 234,
+          "h": 25.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 18.7,
+          "minSize": 9.4,
+          "color": "#F9F9F9",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "{{groom}}\n＆ {{bride}}",
+          "x": 108,
+          "y": 1375.3,
+          "w": 814.3,
+          "h": 287.5,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 75.1,
+          "minSize": 37.6,
+          "color": "#FEFCFC",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "WELCOME TO OUR WEDDING",
+          "x": 258,
+          "y": 60,
+          "w": 749.5,
+          "h": 60.6,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 48.5,
+          "minSize": 24.2,
+          "color": "#FAF7F7",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-couple-minimal-11-122-11/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-couple-minimal-11-122-11/4x6/sample-zh.webp",
+          "ko": "/templates/red-couple-minimal-11-122-11/4x6/sample-ko.webp",
+          "en": "/templates/red-couple-minimal-11-122-11/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-couple-minimal-11-122-11/4x6/preview-zh.webp",
+          "ko": "/templates/red-couple-minimal-11-122-11/4x6/preview-ko.webp",
+          "en": "/templates/red-couple-minimal-11-122-11/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

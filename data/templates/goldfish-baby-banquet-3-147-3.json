@@ -1,0 +1,208 @@
+{
+  "id": "bca2f08a-cc24-5d05-990e-8366cb88a4ea",
+  "slug": "goldfish-baby-banquet-3-147-3",
+  "name": {
+    "zh": "小金鱼宝宝宴 · 3",
+    "ko": "금붕어 아기 잔치 · 3",
+    "en": "Goldfish Baby Banquet · 3"
+  },
+  "category": "first-birthday",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "gold"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:23:54.692Z",
+  "updatedAt": "2026-11-23T12:30:35.518Z",
+  "downloads": 0,
+  "series": "p147",
+  "layouts": [
+    {
+      "id": "p147-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/goldfish-baby-banquet-3-147-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 72,
+          "y": 168,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 632,
+          "y": 168,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 72,
+          "y": 536,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 632,
+          "y": 536,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 72,
+          "y": 904,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 632,
+          "y": 904,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Attending a baby banquet",
+          "x": 71.9,
+          "y": 60,
+          "w": 488.2,
+          "h": 46.9,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 37.5,
+          "minSize": 18.8,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "Attending a baby banquet",
+          "x": 654,
+          "y": 60,
+          "w": 486,
+          "h": 46.9,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 37.5,
+          "minSize": 18.8,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 60,
+          "y": 1293.6,
+          "w": 341,
+          "h": 114.8,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 76.5,
+          "minSize": 34.4,
+          "color": "#91495E",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x2",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 617.9,
+          "y": 1298.9,
+          "w": 385.2,
+          "h": 103.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 68.9,
+          "minSize": 31,
+          "color": "#914A5E",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/goldfish-baby-banquet-3-147-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/goldfish-baby-banquet-3-147-3/4x6/sample-zh.webp",
+          "ko": "/templates/goldfish-baby-banquet-3-147-3/4x6/sample-ko.webp",
+          "en": "/templates/goldfish-baby-banquet-3-147-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/goldfish-baby-banquet-3-147-3/4x6/preview-zh.webp",
+          "ko": "/templates/goldfish-baby-banquet-3-147-3/4x6/preview-ko.webp",
+          "en": "/templates/goldfish-baby-banquet-3-147-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

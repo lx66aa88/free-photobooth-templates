@@ -1,0 +1,562 @@
+{
+  "site": {
+    "name": "照相亭模板库",
+    "tagline": "免费开源的照相亭模板：在线换名、批量生成，导出即可打印"
+  },
+  "nav": {
+    "brand": "照相亭模板库",
+    "main": "主导航",
+    "browse": "模板",
+    "guides": "教程",
+    "language": "语言",
+    "byScene": "按场景",
+    "byLayout": "按版式",
+    "byStyle": "按风格",
+    "byColor": "按颜色",
+    "viewAll": "查看全部",
+    "menu": "菜单",
+    "close": "关闭",
+    "allTemplates": "全部模板",
+    "favorites": "我的收藏",
+    "faq": "常见问题",
+    "github": "GitHub 开源仓库"
+  },
+  "search": {
+    "placeholder": "试试“粉色 韩式 婚礼”",
+    "label": "搜索模板",
+    "submit": "搜索"
+  },
+  "sizes": {
+    "2x6": "2×6 条状",
+    "4x6": "4×6 竖版",
+    "6x4": "6×4 横版",
+    "5x5": "5×5 方形",
+    "welcome": "欢迎屏"
+  },
+  "common": {
+    "free": "免费",
+    "photoCount": "{count} 张",
+    "templateCount": "{count} 个模板"
+  },
+  "card": {
+    "favorite": "收藏",
+    "unfavorite": "取消收藏",
+    "quickPreview": "快速预览",
+    "useTemplate": "使用模板"
+  },
+  "preview": {
+    "close": "关闭",
+    "specs": "{size} 规格",
+    "finished": "成品尺寸",
+    "screen": "屏幕显示",
+    "pixels": "像素",
+    "dpi": "分辨率",
+    "bleed": "出血（每边）",
+    "none": "无",
+    "safe": "安全区（距裁切线）",
+    "photos": "照片格数",
+    "photoCount": "{count} 张",
+    "useTemplate": "使用这个模板"
+  },
+  "filters": {
+    "title": "筛选",
+    "all": "全部",
+    "category": "场景",
+    "size": "版式尺寸",
+    "photos": "照片格数",
+    "style": "风格",
+    "color": "颜色",
+    "keyword": "关键词：{q}",
+    "active": "已选筛选",
+    "remove": "删除",
+    "clearAll": "清除全部",
+    "close": "关闭",
+    "updating": "更新中…",
+    "showResults": "查看 {count} 个结果",
+    "results": "共 {count} 个模板",
+    "sort": "排序",
+    "sort_recommended": "推荐",
+    "sort_newest": "最新",
+    "emptyTitle": "没有符合条件的模板",
+    "emptyDesc": "换几个条件试试，或清除全部筛选。",
+    "loadingMore": "加载中…",
+    "end": "已经到底了",
+    "view": "浏览方式",
+    "view_grid": "标准网格",
+    "view_masonry": "瀑布流"
+  },
+  "list": {
+    "title": "模板库",
+    "subtitle": "按场景、版式、风格和颜色筛选。所有模板都免费，不用注册就能换名、下载。"
+  },
+  "detail": {
+    "breadcrumb": "全部模板",
+    "breadcrumbLabel": "页面位置",
+    "related": "更多{category}模板",
+    "series": "同系列其他版式",
+    "seriesHint": "同一套设计的其他尺寸和用途，可以搭配使用",
+    "layouts": "版式",
+    "photoCount": "{count} 张照片",
+    "showPhotos": "示例照片",
+    "guides": "出血 / 安全区",
+    "guidesLegend": "红色区域为出血（裁切后会被切掉），红线为裁切线，蓝色虚线内为安全区（文字和 Logo 必须在线内）。",
+    "renameTitle": "一键换名",
+    "renameDesc": "改这里，左边预览会实时更新。名字太长会自动缩小字号。",
+    "reset": "恢复示例",
+    "clear": "清空",
+    "logoUpload": "上传 Logo",
+    "logoReplace": "更换 Logo",
+    "logoRemove": "移除",
+    "logoHint": "PNG（透明背景）或 SVG 效果最好",
+    "tooLong": "太长了，已缩到最小字号仍放不下，建议缩短。",
+    "studioRemembered": "商家名称会保存在本机，换模板时自动填入。",
+    "downloadTitle": "下载 PNG",
+    "purposeBooth": "照相亭软件用",
+    "purposeBoothDesc": "照片位透明，导入照相亭软件后把现场照片放在模板下层。",
+    "purposeProof": "打印校样",
+    "purposeProofDesc": "带当前预览里的照片，用来给客户确认效果。",
+    "includeBleed": "包含出血（每边 3mm）",
+    "includeBleedDesc": "交给印刷厂时勾选；照相亭软件一般用成品尺寸。",
+    "downloadPng": "下载 PNG（300dpi 原尺寸）",
+    "downloading": "正在生成…",
+    "downloaded": "已开始下载。",
+    "downloadError": "生成失败，请重试。",
+    "openEditor": "在编辑器中打开",
+    "batch": "批量生成",
+    "specsTitle": "规格",
+    "specFinished": "成品尺寸",
+    "specScreen": "屏幕显示",
+    "specPixels": "成品像素",
+    "specPixelsBleed": "含出血像素",
+    "specDpi": "分辨率",
+    "specBleed": "出血（每边）",
+    "specSafe": "安全区（距裁切线）",
+    "specPhotos": "照片格数",
+    "specFormat": "导出格式",
+    "specFormatValue": "PNG（可选照片位透明）",
+    "none": "无",
+    "licenseTitle": "授权",
+    "licenseMore": "查看完整授权说明",
+    "metaDescription": "{name}：免费{category}照相亭模板，提供 {sizes} 版式，300dpi 打印规格。网页里一键换名、批量生成，导出即可打印，无需注册。",
+    "fullscreen": "全屏查看",
+    "closeFullscreen": "退出全屏",
+    "zoomIn": "放大",
+    "zoomOut": "缩小",
+    "zoomReset": "恢复原始大小",
+    "prevLayout": "上一个版式",
+    "nextLayout": "下一个版式",
+    "textColor": "文字颜色",
+    "textColorDesc": "统一修改模板里所有文字的颜色，下载的文件也会用这个颜色。",
+    "colorDefault": "模板原色",
+    "color_ink": "墨黑",
+    "color_white": "白色",
+    "color_gold": "香槟金",
+    "color_clay": "陶土",
+    "color_wine": "酒红",
+    "color_forest": "墨绿",
+    "color_mist": "雾蓝",
+    "share": "分享",
+    "shareCopied": "链接已复制",
+    "shareText": "{name} · 免费照相亭模板，在线换名字后直接下载打印"
+  },
+  "home": {
+    "heroTitle": "免费照相亭模板，改好名字就能打印",
+    "heroSubtitle": "给照相亭租赁、婚礼活动和影楼用的模板，全部免费、开源，不用注册。在网页里换名字、批量生成，导出 300dpi 打印文件；照片只在你的浏览器里处理，不会上传。",
+    "try": "试试：",
+    "examples": [
+      "粉色 韩式 婚礼",
+      "胶片 生日",
+      "中式 春节",
+      "2×6 条状"
+    ],
+    "feature0Title": "一键换名",
+    "feature0Desc": "输入新人名字和日期，预览实时更新；名字太长会自动缩小字号，不用打开 Photoshop。",
+    "feature1Title": "批量生成",
+    "feature1Desc": "粘贴或上传名单，一次生成多组新人的版本，打包成 ZIP 下载。",
+    "feature2Title": "打印级导出",
+    "feature2Desc": "按 300dpi 原尺寸导出 PNG / PDF，出血和安全区标得清清楚楚，直接送去打印。",
+    "byLayout": "按版式选",
+    "collections": "精选合集",
+    "newest": "最新上架",
+    "viewAll": "查看全部",
+    "byColor": "按颜色浏览",
+    "segScene": "场合",
+    "segSize": "尺寸",
+    "segStyle": "风格",
+    "any": "不限",
+    "pickScene": "选择场合",
+    "pickSize": "选择尺寸",
+    "pickStyle": "选择风格",
+    "all": "全部",
+    "rowWedding": "热门婚礼模板",
+    "rowParty": "生日、周岁与节日",
+    "viewAllCount": "查看全部 {count} 套",
+    "ctaTitle": "觉得好用？去 GitHub 点个 Star",
+    "ctaDesc": "模板和网站代码都以 MIT 协议开源，可以免费商用、修改和分享。想要新的风格、发现了问题，都可以在 GitHub 上告诉我们。",
+    "ctaButton": "去 GitHub 点 Star",
+    "eyebrow": "{count} 套免费照相亭模板 · 开源 · 无需注册",
+    "ctaRequest": "我想要新模板"
+  },
+  "footer": {
+    "tagline": "免费、开源的照相亭模板库。",
+    "resources": "资源",
+    "faq": "常见问题",
+    "license": "授权说明",
+    "copyright": "© {year} 照相亭模板库 · 模板与代码均以 MIT 协议开源",
+    "source": "GitHub 源代码",
+    "request": "想要新模板？提需求"
+  },
+  "license": {
+    "title": "授权说明",
+    "intro": "所有模板和网站代码都以 MIT 协议开源。下面用简单的话说明能做什么、不能做什么。",
+    "can": "可以",
+    "cannot": "不可以",
+    "attributionYes": "使用时需要署名",
+    "attributionNo": "使用时不需要署名",
+    "fullText": "阅读 MIT 协议全文"
+  },
+  "dev": {
+    "previewTitle": "模板渲染预览（仅开发环境）",
+    "locale": "示例语言",
+    "photos": "示例照片",
+    "guides": "参考线（出血/裁切/安全区）",
+    "longNames": "超长名字测试",
+    "rendering": "渲染中…",
+    "overflow": "文字放不下"
+  },
+  "editor": {
+    "title": "编辑器",
+    "backToDetail": "返回模板详情",
+    "undo": "撤销",
+    "redo": "重做",
+    "size": "尺寸",
+    "export": "导出",
+    "exporting": "正在生成…",
+    "exportBooth": "PNG · 照相亭软件用",
+    "exportBoothDesc": "照片位透明，300dpi 原尺寸",
+    "exportProof": "PNG · 打印校样",
+    "exportProofDesc": "带当前照片，用于给客户确认",
+    "exportPdf": "PDF · 打印文件",
+    "exportPdfDesc": "页面即成品尺寸，图像 300dpi",
+    "includeBleed": "包含出血（每边 3mm）",
+    "tools": "工具",
+    "canvas": "画布",
+    "rail_template": "模板",
+    "rail_rename": "换名",
+    "rail_text": "文字",
+    "rail_photos": "照片",
+    "rail_logo": "Logo",
+    "rail_batch": "批量",
+    "panel_template": "模板与版式",
+    "panel_text": "文字",
+    "panel_photos": "上传照片",
+    "panel_logo": "Logo",
+    "panel_batch": "批量生成",
+    "guides": "显示出血 / 安全区参考线",
+    "restored": "已恢复你上次在这台设备上的修改。",
+    "autosave": "修改会自动保存在这台设备的浏览器里。",
+    "resetTemplate": "恢复为模板原样",
+    "newTextPlaceholder": "输入要添加的文字",
+    "addText": "添加",
+    "variablesHint": "文字里可以用 '{{groom}}'、'{{bride}}'、'{{date}}' 等变量，换名时会自动替换。",
+    "role_names": "名字",
+    "role_date": "日期",
+    "role_venue": "场地",
+    "role_message": "寄语",
+    "role_studio": "商家名称",
+    "role_title": "标题",
+    "role_deco": "装饰文字",
+    "role_custom": "自定义文字",
+    "uploadMany": "选择多张照片，按顺序填入",
+    "useSamples": "空的照片位显示示例照片",
+    "slotN": "照片位 {n}",
+    "slotEmpty": "未上传",
+    "replacePhoto": "替换",
+    "uploadPhoto": "上传",
+    "photosHint": "照片只在浏览器里使用，不会上传到服务器。导出“照相亭软件用”PNG 时照片位是透明的。",
+    "uploadLogo": "上传 Logo",
+    "replaceLogo": "更换 Logo",
+    "removeLogo": "移除",
+    "addLogoSlot": "在模板上添加 Logo 位",
+    "logoSlotHint": "在画布上拖动 Logo 框调整位置和大小。",
+    "logoHint": "透明背景的 PNG 或 SVG 效果最好。",
+    "batchDesc": "导入名单（新郎、新娘、日期……），一次生成多份并打包下载。",
+    "openBatch": "打开批量生成",
+    "batchUsesEdits": "批量生成会使用你在编辑器里改好的版式。",
+    "overflowBar": "有文字缩到最小字号仍放不下，已强制压缩。建议缩短文字或把文字框拉宽。",
+    "hintSelect": "点选画布上的文字、照片位或 Logo 进行编辑。方向键微调，⌘Z 撤销。",
+    "font": "字体",
+    "weight": "字重",
+    "color": "颜色",
+    "customColor": "自定义颜色",
+    "align": "对齐",
+    "align_left": "左对齐",
+    "align_center": "居中",
+    "align_right": "右对齐",
+    "spacing": "字距",
+    "delete": "删除",
+    "outsideSafe": "超出安全区，裁切时可能被切掉。",
+    "removePhoto": "移除照片",
+    "crop": "裁切",
+    "zoom": "放大",
+    "panX": "左右",
+    "panY": "上下",
+    "resetCrop": "重置",
+    "logoSelected": "已选中 Logo 位",
+    "closePanel": "收起面板"
+  },
+  "batch": {
+    "title": "批量生成",
+    "back": "返回模板详情",
+    "fromEditor": "已使用你在编辑器里改好的版式和信息。",
+    "step1": "1. 导入名单",
+    "step1Desc": "每行一组，可包含这些列：{columns}。可以直接从 Excel 复制粘贴，也可以上传 CSV / Excel 文件。第一行写表头时按表头对应，不写表头时按上面的顺序对应。",
+    "importPaste": "导入粘贴内容",
+    "uploadFile": "上传 CSV / Excel",
+    "sampleCsv": "下载示例名单",
+    "importEmpty": "没有读到有效的行，请检查格式。",
+    "imported": "已导入 {count} 行（识别到的列：{columns}）。",
+    "rowLimit": "一次最多 {max} 行，超出部分未导入。",
+    "step2": "2. 共用信息",
+    "step2Desc": "名单里没有的列，所有行都用这里的值。",
+    "uploadLogo": "上传商家 Logo（所有行共用）",
+    "step3": "3. 导出设置",
+    "purposeBooth": "照相亭软件用（照片位透明）",
+    "purposeProof": "打印校样（带示例照片）",
+    "includeBleed": "包含出血（每边 3mm）",
+    "generating": "正在生成 {done} / {total}…",
+    "generate": "生成并下载 ZIP（{count} 张）",
+    "openEditor": "先在编辑器里调整版式",
+    "previewTitle": "预览",
+    "rowsCount": "共 {count} 组",
+    "addRow": "添加一行",
+    "clearRows": "清空",
+    "emptyTitle": "还没有名单",
+    "emptyDesc": "在左侧粘贴或上传名单，这里会逐个显示生成效果。",
+    "trySample": "用示例名单试一试",
+    "removeRow": "删除第 {n} 行",
+    "rendering": "生成预览中…",
+    "overflow": "有文字放不下，建议缩短。"
+  },
+  "favorites": {
+    "title": "我的收藏",
+    "linkLabelCount": "我的收藏（{count} 个）",
+    "noteLocal": "收藏保存在这台设备的浏览器里，不需要注册。换浏览器或清除浏览数据后收藏会丢失。",
+    "count": "共 {count} 个模板",
+    "emptyTitle": "还没有收藏的模板",
+    "emptyDesc": "浏览模板时点卡片右上角的心形，就会收藏到这里。",
+    "browse": "去挑模板"
+  },
+  "faq": {
+    "title": "常见问题",
+    "intro": "照相亭商家最常问的问题都在这里。没找到答案的话，可以先看看使用教程，或者在 GitHub 上提问。",
+    "more": {
+      "title": "还有问题？",
+      "desc": "使用教程从挑模板到导入照相亭软件，都有一步步的说明。",
+      "button": "查看使用教程"
+    },
+    "groups": [
+      {
+        "title": "使用与下载",
+        "items": [
+          {
+            "q": "模板要付费吗？",
+            "a": "不用，全部免费。目前共有 {total} 套模板，都可以直接在线换名、下载 300dpi 打印文件。模板和网站代码都以 MIT 协议开源。"
+          },
+          {
+            "q": "一定要注册才能用吗？",
+            "a": "不用。这个网站没有账号系统：浏览、换名、下载、批量生成都不需要登录。你上传的照片和填写的名字只在浏览器里处理，不会上传到任何服务器。"
+          },
+          {
+            "q": "下载的是什么格式？",
+            "a": "模板详情页下载的是 300dpi 原尺寸的 PNG。在编辑器里还可以导出 PDF（页面就是成品尺寸）。批量生成会把多张 PNG 打包成一个 ZIP。"
+          },
+          {
+            "q": "“照相亭软件用”和“打印校样”有什么区别？",
+            "a": "“照相亭软件用”的照片位是透明的，导入照相亭软件后，现场拍的照片放在模板下层，合成后直接打印。“打印校样”会带上当前预览里的照片，适合发给客户确认效果，不用于现场出片。"
+          }
+        ]
+      },
+      {
+        "title": "尺寸与打印",
+        "items": [
+          {
+            "q": "有哪些尺寸？",
+            "a": "打印尺寸有 2×6 条状（600×1800 像素）、4×6 竖版（1200×1800）和 6×4 横版（1800×1200），都是 300dpi；迎宾屏是 1920×1080 的屏幕尺寸，用在现场的电视或投影上。"
+          },
+          {
+            "q": "出血和安全区是什么？要勾选“包含出血”吗？",
+            "a": "出血是成品尺寸外每边多留的 3mm，裁切时不会露白边；安全区是成品边缘往里 5mm，重要的文字不要超出这个范围。交给印刷厂印刷时勾选“包含出血”；照相亭的打印机一般直接用成品尺寸，不需要勾选。"
+          },
+          {
+            "q": "打印出来尺寸或颜色不对怎么办？",
+            "a": "打印时选择“实际大小”或 100% 比例，不要选“适合页面”；纸张尺寸要和模板一致（例如 4×6 英寸）。屏幕和打印机的颜色会有差别，正式活动前建议先打印一张确认。"
+          }
+        ]
+      },
+      {
+        "title": "换名与编辑",
+        "items": [
+          {
+            "q": "名字太长放不下怎么办？",
+            "a": "字号会自动缩小来适应文字框；缩到最小仍放不下时，输入框下方会提示，建议改用简称。"
+          },
+          {
+            "q": "能改字体、颜色和照片吗？",
+            "a": "能。在编辑器里可以修改文字内容、字体、字重、颜色、对齐和字间距，给每个照片位上传自己的照片并裁切、缩放，也可以添加商家 Logo。只想统一换文字颜色的话，在模板详情页的“文字颜色”里点一下就行。"
+          },
+          {
+            "q": "一场活动要做很多份不同的名字，怎么快速生成？",
+            "a": "用“批量生成”：从 Excel 复制名单粘贴进来，或上传 CSV / Excel 文件，每行一组信息，一次最多 200 行，生成后打包成 ZIP 下载。"
+          },
+          {
+            "q": "能加上我们公司的名称和 Logo 吗？",
+            "a": "能。在“商家名称”一栏填上名称，会记在这台设备上，换模板时自动带上；Logo 可以在编辑器里上传。"
+          }
+        ]
+      },
+      {
+        "title": "授权与商用",
+        "items": [
+          {
+            "q": "模板可以用在收费的活动上吗？",
+            "a": "可以。所有模板以 MIT 协议开源：可以用于你承接的收费活动（婚礼、派对、企业活动等），可以修改设计、加上你自己的商家名称和 Logo，也可以分享或再发布，只需要保留原来的版权和授权声明。",
+            "link": {
+              "href": "/license",
+              "label": "查看授权说明"
+            }
+          },
+          {
+            "q": "模板里的字体可以商用吗？",
+            "a": "可以。模板使用的都是开源可商用字体（SIL Open Font License 1.1），例如思源宋体、思源黑体、站酷快乐体、马善政楷书等。"
+          }
+        ]
+      },
+      {
+        "title": "收藏与语言",
+        "items": [
+          {
+            "q": "收藏的模板在哪里看？",
+            "a": "点顶栏的心形图标进入“我的收藏”。收藏保存在这台设备的浏览器里，不需要注册；换浏览器或清除浏览数据后会丢失。",
+            "link": {
+              "href": "/favorites",
+              "label": "打开我的收藏"
+            }
+          },
+          {
+            "q": "支持哪些语言？",
+            "a": "网站支持中文、한국어 和 English。切换语言后，模板里的示例文字也会换成对应语言。"
+          }
+        ]
+      },
+      {
+        "title": "开源与参与",
+        "items": [
+          {
+            "q": "网站的代码在哪里？可以自己部署吗？",
+            "a": "整个网站和全部模板都在 GitHub 上开源。可以 Fork 一份，免费部署到 GitHub Pages、Vercel 或 Cloudflare Pages，换成你自己的品牌。",
+            "link": {
+              "href": "{github}",
+              "label": "打开 GitHub 仓库"
+            }
+          },
+          {
+            "q": "想要某种风格的模板，或者发现了问题怎么办？",
+            "a": "在 GitHub 上提一个 Issue，写清楚场景、尺寸和想要的风格；发现文字错位、打印问题也可以直接反馈。也欢迎设计师投稿原创模板。",
+            "link": {
+              "href": "{issues}",
+              "label": "提需求 / 反馈问题"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "guides": {
+    "title": "使用教程",
+    "intro": "从挑模板到现场出片，按步骤来就行。每篇教程都对应网站上真实的按钮和选项。",
+    "toc": "目录",
+    "tipLabel": "小提示",
+    "items": [
+      {
+        "id": "quick-start",
+        "title": "三分钟上手：挑模板、换名字、下载",
+        "steps": [
+          "在首页的搜索条里选择场合、尺寸和风格，或者点分类图标直接浏览。",
+          "打开喜欢的模板，在右侧“一键换名”里填上名字、日期和商家名称，左侧大图会实时更新。",
+          "需要的话，在“文字颜色”里换个颜色，或者切换大图下方的版式（例如 2×6 / 4×6）。",
+          "在“下载 PNG”里选择用途，点下载，得到 300dpi 原尺寸的图片。"
+        ],
+        "tip": "点大图右下角的“全屏查看”，可以放大检查细节，左右切换不同版式。"
+      },
+      {
+        "id": "booth-software",
+        "title": "导入照相亭软件",
+        "steps": [
+          "下载时选择“照相亭软件用”，得到照片位是透明的 PNG。",
+          "在照相亭软件的模板（或版面）设置里导入这张 PNG，让它盖在拍摄照片的上层。",
+          "按模板里透明区域的位置和大小，设置每张照片的摆放位置。",
+          "选择和模板一致的打印纸张（例如 4×6 英寸），先拍一张测试，确认照片和文字都对齐。"
+        ],
+        "tip": "不同照相亭软件的叫法不一样，一般在“模板”“前景图层”“覆盖层（Overlay）”这类设置里。"
+      },
+      {
+        "id": "printing",
+        "title": "打印设置要点",
+        "steps": [
+          "下载的文件已经是 300dpi 原尺寸，打印时选择“实际大小”或 100%，不要缩放。",
+          "纸张尺寸和模板保持一致：2×6、4×6 或 6×4 英寸。",
+          "交给印刷厂印刷时，下载前勾选“包含出血”（每边多 3mm），由印刷厂裁切。",
+          "重要文字放在安全区内（离成品边缘 5mm 以上）；在编辑器里，超出安全区的元素会有提示。"
+        ],
+        "tip": "屏幕和打印机的颜色会有差别，正式活动前先打印一张确认。"
+      },
+      {
+        "id": "batch",
+        "title": "批量生成一整场的名单",
+        "steps": [
+          "在模板详情页点“批量生成”。",
+          "准备名单：每行一组信息，可以包含哪些列以页面上的说明为准。可以直接从 Excel 复制粘贴，也可以上传 CSV / Excel 文件；不确定格式就先点“下载示例名单”。",
+          "名单里没有的信息（例如日期、商家名称、Logo）填在“共用信息”里，所有行都会用上。",
+          "选择要导出的版式和用途，点“生成并下载 ZIP”。一次最多 200 行。"
+        ],
+        "tip": "先在编辑器里调整好版式，再从编辑器进入批量生成，会沿用你改好的设计。"
+      },
+      {
+        "id": "editor",
+        "title": "在编辑器里精修",
+        "steps": [
+          "在模板详情页点“在编辑器中打开”。",
+          "点画布上的文字，可以修改内容、字体、字重、颜色、对齐和字间距。",
+          "在“照片”里给每个照片位上传自己的照片，调整裁切和缩放；在“Logo”里添加商家 Logo。",
+          "改好后点右上角的“导出”，可以导出 PNG（照相亭软件用 / 打印校样）或 PDF。"
+        ],
+        "tip": "修改会自动保存在这台设备的浏览器里，下次打开同一个模板会接着上次的进度。"
+      },
+      {
+        "id": "brand",
+        "title": "加上你的商家名称和 Logo",
+        "steps": [
+          "在模板详情页的“商家名称”里填写你的店名，会记在这台设备上，换模板时自动带上。",
+          "需要 Logo 时，点“在编辑器中打开”，在“Logo”里上传（支持 PNG、JPG、WebP、SVG）。",
+          "导出时 Logo 和商家名称会一起印在模板上。"
+        ],
+        "tip": "所有信息都只保存在你的浏览器里，不会上传到服务器。"
+      }
+    ]
+  },
+  "notFound": {
+    "title": "这一页找不到了",
+    "desc": "链接可能已经失效，或者模板已经下架。搜一搜，或者从下面这些地方重新开始。",
+    "browse": "浏览全部模板",
+    "home": "回到首页",
+    "scenes": "按场景看看"
+  },
+  "errorPage": {
+    "eyebrow": "出错了",
+    "title": "页面出了点问题",
+    "desc": "这次没能正常打开。可以重试一次，或者先回到首页。",
+    "retry": "重试",
+    "home": "回到首页"
+  }
+}

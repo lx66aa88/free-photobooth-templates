@@ -1,0 +1,206 @@
+{
+  "id": "398d5adb-28f0-5e6e-8724-5f1e8850bf15",
+  "slug": "lawn-green-3-151-3",
+  "name": {
+    "zh": "草地绿 · 3",
+    "ko": "잔디 그린 · 3",
+    "en": "Lawn Green · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:23:40.692Z",
+  "updatedAt": "2026-11-23T12:30:35.527Z",
+  "downloads": 0,
+  "series": "p151",
+  "layouts": [
+    {
+      "id": "p151-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/lawn-green-3-151-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 72,
+          "y": 176,
+          "w": 504,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 632,
+          "y": 176,
+          "w": 504,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 72,
+          "y": 544,
+          "w": 504,
+          "h": 328,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 632,
+          "y": 544,
+          "w": 504,
+          "h": 328,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 72,
+          "y": 904,
+          "w": 504,
+          "h": 328,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 632,
+          "y": 904,
+          "w": 504,
+          "h": 328,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 95.5,
+          "y": 1605.1,
+          "w": 414,
+          "h": 94.8,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 35.1,
+          "minSize": 15.8,
+          "color": "#74896D",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 115.5,
+          "y": 1709.4,
+          "w": 366,
+          "h": 30.6,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 20.4,
+          "minSize": 10,
+          "color": "#899980",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x3",
+          "role": "names",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 659.4,
+          "y": 1607.1,
+          "w": 415.2,
+          "h": 94.8,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 35.1,
+          "minSize": 15.8,
+          "color": "#74896C",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 680.2,
+          "y": 1710.7,
+          "w": 369.6,
+          "h": 29.3,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 19.6,
+          "minSize": 10,
+          "color": "#899980",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/lawn-green-3-151-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/lawn-green-3-151-3/4x6/sample-zh.webp",
+          "ko": "/templates/lawn-green-3-151-3/4x6/sample-ko.webp",
+          "en": "/templates/lawn-green-3-151-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/lawn-green-3-151-3/4x6/preview-zh.webp",
+          "ko": "/templates/lawn-green-3-151-3/4x6/preview-ko.webp",
+          "en": "/templates/lawn-green-3-151-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

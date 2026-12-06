@@ -1,0 +1,108 @@
+{
+  "id": "f919afd3-f137-565c-a4a9-0bad7cdc3da8",
+  "slug": "french-red-line-dancers-4-083-4",
+  "name": {
+    "zh": "法式红线舞者 · 4",
+    "ko": "프렌치 레드 라인 댄서 · 4",
+    "en": "French Red Line Dancers · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "french",
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:23.692Z",
+  "updatedAt": "2026-11-23T12:30:35.321Z",
+  "series": "p083",
+  "layouts": [
+    {
+      "id": "p083-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/french-red-line-dancers-4-083-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 528.8,
+          "y": 752.8,
+          "w": 963.6,
+          "h": 119.2,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 95.3,
+          "minSize": 47.7,
+          "color": "#7A0912",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 689.1,
+          "y": 885.2,
+          "w": 542.8,
+          "h": 55.8,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 41.2,
+          "minSize": 20.6,
+          "color": "#7A0912",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/french-red-line-dancers-4-083-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/french-red-line-dancers-4-083-4/welcome/sample-zh.webp",
+          "ko": "/templates/french-red-line-dancers-4-083-4/welcome/sample-ko.webp",
+          "en": "/templates/french-red-line-dancers-4-083-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/french-red-line-dancers-4-083-4/welcome/preview-zh.webp",
+          "ko": "/templates/french-red-line-dancers-4-083-4/welcome/preview-ko.webp",
+          "en": "/templates/french-red-line-dancers-4-083-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

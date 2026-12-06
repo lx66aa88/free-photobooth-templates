@@ -1,0 +1,126 @@
+{
+  "id": "c5a9249e-c5a2-5b90-91d8-03db6b7ac54a",
+  "slug": "black-and-gold-2-117-2",
+  "name": {
+    "zh": "黑金鎏金 · 2",
+    "ko": "블랙 골드 · 2",
+    "en": "Black & Gold · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "gold",
+    "black"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:11.692Z",
+  "updatedAt": "2026-11-23T12:30:35.396Z",
+  "downloads": 0,
+  "series": "p117",
+  "layouts": [
+    {
+      "id": "p117-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/black-and-gold-2-117-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 136,
+          "y": 152,
+          "w": 928,
+          "h": 624,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 136,
+          "y": 808,
+          "w": 928,
+          "h": 616,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 190,
+          "y": 1516.4,
+          "w": 528,
+          "h": 105.3,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 70.2,
+          "minSize": 31.6,
+          "color": "#C4BBB0",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 267.2,
+          "y": 1639.4,
+          "w": 369.6,
+          "h": 52.3,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 34.9,
+          "minSize": 15.7,
+          "color": "#C4BBAD",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/black-and-gold-2-117-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/black-and-gold-2-117-2/4x6/sample-zh.webp",
+          "ko": "/templates/black-and-gold-2-117-2/4x6/sample-ko.webp",
+          "en": "/templates/black-and-gold-2-117-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/black-and-gold-2-117-2/4x6/preview-zh.webp",
+          "ko": "/templates/black-and-gold-2-117-2/4x6/preview-ko.webp",
+          "en": "/templates/black-and-gold-2-117-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

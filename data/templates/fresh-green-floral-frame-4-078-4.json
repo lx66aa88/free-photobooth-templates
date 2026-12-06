@@ -1,0 +1,157 @@
+{
+  "id": "4816b9a0-9a0e-514d-a252-7a1d979605aa",
+  "slug": "fresh-green-floral-frame-4-078-4",
+  "name": {
+    "zh": "嫩绿花框 · 4",
+    "ko": "연두 플로럴 프레임 · 4",
+    "en": "Fresh Green Floral Frame · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:42.692Z",
+  "updatedAt": "2026-11-23T12:30:35.309Z",
+  "series": "p078",
+  "layouts": [
+    {
+      "id": "p078-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/fresh-green-floral-frame-4-078-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "WELCOME",
+          "x": 671.3,
+          "y": 505.6,
+          "w": 577.3,
+          "h": 127.6,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 102.1,
+          "minSize": 51,
+          "color": "#708550",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "TO OUR WEDDING",
+          "x": 777.1,
+          "y": 628.4,
+          "w": 368.9,
+          "h": 45.3,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 36.3,
+          "minSize": 18.1,
+          "color": "#708550",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "{{date|long}}",
+          "x": 822.8,
+          "y": 852.1,
+          "w": 274.4,
+          "h": 47.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 37.7,
+          "minSize": 18.8,
+          "color": "#708550",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-4",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 516.9,
+          "y": 719.4,
+          "w": 893.7,
+          "h": 92.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 58.6,
+          "minSize": 29.3,
+          "color": "#708550",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/fresh-green-floral-frame-4-078-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/fresh-green-floral-frame-4-078-4/welcome/sample-zh.webp",
+          "ko": "/templates/fresh-green-floral-frame-4-078-4/welcome/sample-ko.webp",
+          "en": "/templates/fresh-green-floral-frame-4-078-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/fresh-green-floral-frame-4-078-4/welcome/preview-zh.webp",
+          "ko": "/templates/fresh-green-floral-frame-4-078-4/welcome/preview-ko.webp",
+          "en": "/templates/fresh-green-floral-frame-4-078-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

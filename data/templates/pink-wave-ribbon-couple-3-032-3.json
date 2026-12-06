@@ -1,0 +1,206 @@
+{
+  "id": "6907055a-f337-529d-a838-7fc11364ec60",
+  "slug": "pink-wave-ribbon-couple-3-032-3",
+  "name": {
+    "zh": "粉色波浪蝴蝶结新人 · 3",
+    "ko": "핑크 웨이브 리본 커플 · 3",
+    "en": "Pink Wave Ribbon Couple · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:31:00.692Z",
+  "updatedAt": "2026-11-23T12:30:35.190Z",
+  "series": "p032",
+  "layouts": [
+    {
+      "id": "p032-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-wave-ribbon-couple-3-032-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 40,
+          "y": 208,
+          "w": 512,
+          "h": 320,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 640,
+          "y": 208,
+          "w": 512,
+          "h": 320,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 40,
+          "y": 576,
+          "w": 512,
+          "h": 320,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 640,
+          "y": 576,
+          "w": 512,
+          "h": 320,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 48,
+          "y": 944,
+          "w": 504,
+          "h": 320,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 640,
+          "y": 944,
+          "w": 512,
+          "h": 320,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "WELCOME",
+          "x": 84,
+          "y": 60,
+          "w": 432,
+          "h": 89.7,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 66.3,
+          "minSize": 33.2,
+          "color": "#333333",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "to our wedding",
+          "x": 159.8,
+          "y": 145,
+          "w": 276.5,
+          "h": 40,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 32,
+          "minSize": 16,
+          "color": "#861529",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "WELCOME",
+          "x": 686,
+          "y": 60,
+          "w": 432,
+          "h": 89.7,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 66.3,
+          "minSize": 33.2,
+          "color": "#333333",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-4",
+          "role": "custom",
+          "text": "to our wedding",
+          "x": 761.8,
+          "y": 145,
+          "w": 276.5,
+          "h": 40,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 32,
+          "minSize": 16,
+          "color": "#861529",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-wave-ribbon-couple-3-032-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-wave-ribbon-couple-3-032-3/4x6/sample-zh.webp",
+          "ko": "/templates/pink-wave-ribbon-couple-3-032-3/4x6/sample-ko.webp",
+          "en": "/templates/pink-wave-ribbon-couple-3-032-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-wave-ribbon-couple-3-032-3/4x6/preview-zh.webp",
+          "ko": "/templates/pink-wave-ribbon-couple-3-032-3/4x6/preview-ko.webp",
+          "en": "/templates/pink-wave-ribbon-couple-3-032-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "e90ee35f-e644-58dd-b7e6-9ed069ce287e",
+  "slug": "green-watercolor-minimal-4-080-4",
+  "name": {
+    "zh": "绿色水彩简约 · 4",
+    "ko": "그린 수채화 미니멀 · 4",
+    "en": "Green Watercolor Minimal · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:34.692Z",
+  "updatedAt": "2026-11-23T12:30:35.314Z",
+  "downloads": 0,
+  "series": "p080",
+  "layouts": [
+    {
+      "id": "p080-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/green-watercolor-minimal-4-080-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "WELCOME",
+          "x": 651.3,
+          "y": 109.7,
+          "w": 577.3,
+          "h": 127.6,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 102.1,
+          "minSize": 51,
+          "color": "#708550",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 759.7,
+          "y": 748.7,
+          "w": 354.1,
+          "h": 60.9,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 48.7,
+          "minSize": 24.4,
+          "color": "#708550",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 502.5,
+          "y": 240.3,
+          "w": 1002,
+          "h": 505.40000000000003,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 210,
+          "minSize": 108.6,
+          "color": "#839665",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/green-watercolor-minimal-4-080-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/green-watercolor-minimal-4-080-4/welcome/sample-zh.webp",
+          "ko": "/templates/green-watercolor-minimal-4-080-4/welcome/sample-ko.webp",
+          "en": "/templates/green-watercolor-minimal-4-080-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/green-watercolor-minimal-4-080-4/welcome/preview-zh.webp",
+          "ko": "/templates/green-watercolor-minimal-4-080-4/welcome/preview-ko.webp",
+          "en": "/templates/green-watercolor-minimal-4-080-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

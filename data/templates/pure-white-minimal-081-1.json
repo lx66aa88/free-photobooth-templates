@@ -1,0 +1,116 @@
+{
+  "id": "9b18b1da-651c-58b6-a7e3-866e0725ee36",
+  "slug": "pure-white-minimal-081-1",
+  "name": {
+    "zh": "纯白极简",
+    "ko": "퓨어 화이트 미니멀",
+    "en": "Pure White Minimal"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "white"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:33.692Z",
+  "updatedAt": "2026-11-23T12:30:35.315Z",
+  "series": "p081",
+  "layouts": [
+    {
+      "id": "p081-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pure-white-minimal-081-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 80,
+          "y": 128,
+          "w": 1152,
+          "h": 936,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1359.6,
+          "y": 719.1,
+          "w": 334.9,
+          "h": 59.8,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 47.8,
+          "minSize": 23.9,
+          "color": "#CF0000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1259,
+          "y": 414.8,
+          "w": 481,
+          "h": 264.5,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 64.4,
+          "minSize": 32.2,
+          "color": "#CF0000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pure-white-minimal-081-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/pure-white-minimal-081-1/6x4/sample-zh.webp",
+          "ko": "/templates/pure-white-minimal-081-1/6x4/sample-ko.webp",
+          "en": "/templates/pure-white-minimal-081-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pure-white-minimal-081-1/6x4/preview-zh.webp",
+          "ko": "/templates/pure-white-minimal-081-1/6x4/preview-ko.webp",
+          "en": "/templates/pure-white-minimal-081-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

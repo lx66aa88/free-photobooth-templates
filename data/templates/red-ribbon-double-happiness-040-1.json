@@ -1,0 +1,89 @@
+{
+  "id": "819f73ce-9689-5e5e-a4d9-a610a1ec12ba",
+  "slug": "red-ribbon-double-happiness-040-1",
+  "name": {
+    "zh": "红色蝴蝶结囍字",
+    "ko": "레드 리본 쌍희",
+    "en": "Red Ribbon Double Happiness"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:34.692Z",
+  "updatedAt": "2026-11-23T12:30:35.209Z",
+  "series": "p040",
+  "layouts": [
+    {
+      "id": "p040-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-ribbon-double-happiness-040-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 88,
+          "y": 96,
+          "w": 584,
+          "h": 416,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 1128,
+          "y": 96,
+          "w": 592,
+          "h": 416,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 88,
+          "y": 688,
+          "w": 584,
+          "h": 416,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 1128,
+          "y": 688,
+          "w": 592,
+          "h": 416,
+          "rotation": 0
+        }
+      ],
+      "texts": [],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-ribbon-double-happiness-040-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-ribbon-double-happiness-040-1/6x4/sample-zh.webp",
+          "ko": "/templates/red-ribbon-double-happiness-040-1/6x4/sample-ko.webp",
+          "en": "/templates/red-ribbon-double-happiness-040-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-ribbon-double-happiness-040-1/6x4/preview-zh.webp",
+          "ko": "/templates/red-ribbon-double-happiness-040-1/6x4/preview-ko.webp",
+          "en": "/templates/red-ribbon-double-happiness-040-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

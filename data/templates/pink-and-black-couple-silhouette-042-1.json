@@ -1,0 +1,110 @@
+{
+  "id": "92adda51-4b28-579b-954b-de42e097ab26",
+  "slug": "pink-and-black-couple-silhouette-042-1",
+  "name": {
+    "zh": "粉黑新人剪影",
+    "ko": "핑크 블랙 커플 실루엣",
+    "en": "Pink & Black Couple Silhouette"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "pink",
+    "black"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:30.692Z",
+  "updatedAt": "2026-11-23T12:30:35.212Z",
+  "downloads": 0,
+  "series": "p042",
+  "layouts": [
+    {
+      "id": "p042-1-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-and-black-couple-silhouette-042-1/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 300,
+          "y": 468,
+          "w": 920,
+          "h": 228,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 150,
+          "minSize": 60,
+          "color": "#1F1A1A",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 511.6,
+          "y": 718.5,
+          "w": 448.8,
+          "h": 79.1,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 52.7,
+          "minSize": 23.7,
+          "color": "#494848",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-and-black-couple-silhouette-042-1/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-and-black-couple-silhouette-042-1/welcome/sample-zh.webp",
+          "ko": "/templates/pink-and-black-couple-silhouette-042-1/welcome/sample-ko.webp",
+          "en": "/templates/pink-and-black-couple-silhouette-042-1/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-and-black-couple-silhouette-042-1/welcome/preview-zh.webp",
+          "ko": "/templates/pink-and-black-couple-silhouette-042-1/welcome/preview-ko.webp",
+          "en": "/templates/pink-and-black-couple-silhouette-042-1/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

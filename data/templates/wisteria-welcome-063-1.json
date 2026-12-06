@@ -1,0 +1,108 @@
+{
+  "id": "82b648d0-092e-563a-a91c-ccc0387f033b",
+  "slug": "wisteria-welcome-063-1",
+  "name": {
+    "zh": "紫藤花迎宾",
+    "ko": "등나무꽃 웰컴",
+    "en": "Wisteria Welcome"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:39.692Z",
+  "updatedAt": "2026-11-23T12:30:35.244Z",
+  "downloads": 0,
+  "series": "p063",
+  "layouts": [
+    {
+      "id": "p063-1-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/wisteria-welcome-063-1/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}}\n&\n{{bride}}",
+          "x": 96,
+          "y": 398.4,
+          "w": 905,
+          "h": 235.2,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 60.3,
+          "minSize": 27.1,
+          "color": "#3E3C37",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 425.6,
+          "y": 927.9,
+          "w": 244.8,
+          "h": 56.1,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 37.4,
+          "minSize": 16.8,
+          "color": "#413F3A",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/wisteria-welcome-063-1/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/wisteria-welcome-063-1/welcome/sample-zh.webp",
+          "ko": "/templates/wisteria-welcome-063-1/welcome/sample-ko.webp",
+          "en": "/templates/wisteria-welcome-063-1/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/wisteria-welcome-063-1/welcome/preview-zh.webp",
+          "ko": "/templates/wisteria-welcome-063-1/welcome/preview-ko.webp",
+          "en": "/templates/wisteria-welcome-063-1/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

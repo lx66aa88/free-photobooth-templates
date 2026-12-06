@@ -1,0 +1,118 @@
+{
+  "id": "c7f2d063-4a11-53cb-9b46-ac92d41ecfb4",
+  "slug": "green-watercolor-minimal-080-1",
+  "name": {
+    "zh": "绿色水彩简约",
+    "ko": "그린 수채화 미니멀",
+    "en": "Green Watercolor Minimal"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:37.692Z",
+  "updatedAt": "2026-11-23T12:30:35.313Z",
+  "downloads": 0,
+  "series": "p080",
+  "layouts": [
+    {
+      "id": "p080-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/green-watercolor-minimal-080-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 168,
+          "y": 144,
+          "w": 1096,
+          "h": 904,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 1264,
+          "y": 467.9,
+          "w": 476,
+          "h": 344.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 127.5,
+          "minSize": 57.4,
+          "color": "#829565",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 1421,
+          "y": 855.4,
+          "w": 319,
+          "h": 70.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 46.8,
+          "minSize": 21,
+          "color": "#829664",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/green-watercolor-minimal-080-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/green-watercolor-minimal-080-1/6x4/sample-zh.webp",
+          "ko": "/templates/green-watercolor-minimal-080-1/6x4/sample-ko.webp",
+          "en": "/templates/green-watercolor-minimal-080-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/green-watercolor-minimal-080-1/6x4/preview-zh.webp",
+          "ko": "/templates/green-watercolor-minimal-080-1/6x4/preview-ko.webp",
+          "en": "/templates/green-watercolor-minimal-080-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

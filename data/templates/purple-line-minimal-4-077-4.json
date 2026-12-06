@@ -1,0 +1,107 @@
+{
+  "id": "c9dbe3d9-d135-5453-9dc3-62918a00e9c1",
+  "slug": "purple-line-minimal-4-077-4",
+  "name": {
+    "zh": "紫色线条简约 · 4",
+    "ko": "퍼플 라인 미니멀 · 4",
+    "en": "Purple Line Minimal · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "purple"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:46.692Z",
+  "updatedAt": "2026-11-23T12:30:35.305Z",
+  "series": "p077",
+  "layouts": [
+    {
+      "id": "p077-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/purple-line-minimal-4-077-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 582.3,
+          "y": 763,
+          "w": 747,
+          "h": 118.8,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 32.5,
+          "minSize": 16.3,
+          "color": "#9877C7",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 760.5,
+          "y": 888.7,
+          "w": 326.2,
+          "h": 50.9,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 29.4,
+          "minSize": 14.7,
+          "color": "#9877C7",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/purple-line-minimal-4-077-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/purple-line-minimal-4-077-4/welcome/sample-zh.webp",
+          "ko": "/templates/purple-line-minimal-4-077-4/welcome/sample-ko.webp",
+          "en": "/templates/purple-line-minimal-4-077-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/purple-line-minimal-4-077-4/welcome/preview-zh.webp",
+          "ko": "/templates/purple-line-minimal-4-077-4/welcome/preview-ko.webp",
+          "en": "/templates/purple-line-minimal-4-077-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

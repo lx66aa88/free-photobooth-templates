@@ -1,0 +1,182 @@
+{
+  "id": "f78ee33a-318d-5b9e-8e85-6fd2ba035051",
+  "slug": "insta-style-calendar-3-061-3",
+  "name": {
+    "zh": "ins 风日历 · 3",
+    "ko": "인스타 감성 캘린더 · 3",
+    "en": "Insta-style Calendar · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "korean"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:44.692Z",
+  "updatedAt": "2026-11-23T12:30:35.241Z",
+  "series": "p061",
+  "layouts": [
+    {
+      "id": "p061-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/insta-style-calendar-3-061-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 0,
+          "y": 45,
+          "w": 1200,
+          "h": 415,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 0,
+          "y": 485,
+          "w": 1200,
+          "h": 415,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 0,
+          "y": 925,
+          "w": 1200,
+          "h": 415,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 263.1,
+          "y": 1358.6,
+          "w": 274.9,
+          "h": 49.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 39.3,
+          "minSize": 19.6,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "Wedding Day",
+          "x": 166.9,
+          "y": 1688.3,
+          "w": 291.6,
+          "h": 51.7,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 41.4,
+          "minSize": 20.7,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-3",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 845,
+          "y": 1358.6,
+          "w": 274.9,
+          "h": 49.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 39.3,
+          "minSize": 19.6,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-4",
+          "role": "custom",
+          "text": "Wedding Day",
+          "x": 748.8,
+          "y": 1688.3,
+          "w": 291.6,
+          "h": 51.7,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 41.4,
+          "minSize": 20.7,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/insta-style-calendar-3-061-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/insta-style-calendar-3-061-3/4x6/sample-zh.webp",
+          "ko": "/templates/insta-style-calendar-3-061-3/4x6/sample-ko.webp",
+          "en": "/templates/insta-style-calendar-3-061-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/insta-style-calendar-3-061-3/4x6/preview-zh.webp",
+          "ko": "/templates/insta-style-calendar-3-061-3/4x6/preview-ko.webp",
+          "en": "/templates/insta-style-calendar-3-061-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

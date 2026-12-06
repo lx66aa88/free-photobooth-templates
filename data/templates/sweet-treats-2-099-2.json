@@ -1,0 +1,118 @@
+{
+  "id": "97043bee-f7ed-5bbd-994e-8c6aaba5df18",
+  "slug": "sweet-treats-2-099-2",
+  "name": {
+    "zh": "请您吃糖 · 2",
+    "ko": "달콤한 사탕 · 2",
+    "en": "Sweet Treats · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:27.692Z",
+  "updatedAt": "2026-11-23T12:30:35.353Z",
+  "downloads": 0,
+  "series": "p099",
+  "layouts": [
+    {
+      "id": "p099-2-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/sweet-treats-2-099-2/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 80,
+          "y": 96,
+          "w": 1288,
+          "h": 1008,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1440.8,
+          "y": 811.3,
+          "w": 282.5,
+          "h": 151.3,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 40.4,
+          "minSize": 20.2,
+          "color": "#9B0601",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1444.8,
+          "y": 974.4,
+          "w": 270.4,
+          "h": 47.2,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 37.8,
+          "minSize": 18.9,
+          "color": "#9B0601",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/sweet-treats-2-099-2/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/sweet-treats-2-099-2/6x4/sample-zh.webp",
+          "ko": "/templates/sweet-treats-2-099-2/6x4/sample-ko.webp",
+          "en": "/templates/sweet-treats-2-099-2/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/sweet-treats-2-099-2/6x4/preview-zh.webp",
+          "ko": "/templates/sweet-treats-2-099-2/6x4/preview-ko.webp",
+          "en": "/templates/sweet-treats-2-099-2/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

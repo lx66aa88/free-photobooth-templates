@@ -1,0 +1,109 @@
+{
+  "id": "9fc45e33-910b-5c13-83e9-0dbe5a03a8b9",
+  "slug": "green-ribbon-minimal-4-143-4",
+  "name": {
+    "zh": "绿色蝴蝶结简约 · 4",
+    "ko": "그린 리본 미니멀 · 4",
+    "en": "Green Ribbon Minimal · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:08.692Z",
+  "updatedAt": "2026-11-23T12:30:35.510Z",
+  "downloads": 0,
+  "series": "p143",
+  "layouts": [
+    {
+      "id": "p143-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/green-ribbon-minimal-4-143-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 829.1,
+          "y": 931.2,
+          "w": 274.4,
+          "h": 47.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 37.7,
+          "minSize": 18.8,
+          "color": "#708550",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}}\n{{bride}}",
+          "x": 622.8,
+          "y": 642,
+          "w": 686.4,
+          "h": 280,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 103.7,
+          "minSize": 46.7,
+          "color": "#7E9260",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/green-ribbon-minimal-4-143-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/green-ribbon-minimal-4-143-4/welcome/sample-zh.webp",
+          "ko": "/templates/green-ribbon-minimal-4-143-4/welcome/sample-ko.webp",
+          "en": "/templates/green-ribbon-minimal-4-143-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/green-ribbon-minimal-4-143-4/welcome/preview-zh.webp",
+          "ko": "/templates/green-ribbon-minimal-4-143-4/welcome/preview-ko.webp",
+          "en": "/templates/green-ribbon-minimal-4-143-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

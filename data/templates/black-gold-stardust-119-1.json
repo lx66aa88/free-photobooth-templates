@@ -1,0 +1,133 @@
+{
+  "id": "64273718-80d6-5e3a-b9cb-83595fd5dc8d",
+  "slug": "black-gold-stardust-119-1",
+  "name": {
+    "zh": "黑金星光",
+    "ko": "블랙 골드 스타더스트",
+    "en": "Black Gold Stardust"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "gold",
+    "black"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:04.692Z",
+  "updatedAt": "2026-11-23T12:30:35.429Z",
+  "series": "p119",
+  "layouts": [
+    {
+      "id": "p119-1-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/black-gold-stardust-119-1/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Forever is just a second when I'm with you",
+          "x": 561.4,
+          "y": 221.5,
+          "w": 783.4,
+          "h": 225.5,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 88.7,
+          "minSize": 44.4,
+          "color": "#FFDDA7",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "{{groom}} & {{bride}}",
+          "x": 305.7,
+          "y": 463.4,
+          "w": 1310.7,
+          "h": 152.8,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 119.1,
+          "minSize": 59.6,
+          "color": "#FFDDA7",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 683.5,
+          "y": 649.2,
+          "w": 552,
+          "h": 98.6,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 78.9,
+          "minSize": 39.4,
+          "color": "#FFDB9F",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/black-gold-stardust-119-1/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/black-gold-stardust-119-1/welcome/sample-zh.webp",
+          "ko": "/templates/black-gold-stardust-119-1/welcome/sample-ko.webp",
+          "en": "/templates/black-gold-stardust-119-1/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/black-gold-stardust-119-1/welcome/preview-zh.webp",
+          "ko": "/templates/black-gold-stardust-119-1/welcome/preview-ko.webp",
+          "en": "/templates/black-gold-stardust-119-1/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

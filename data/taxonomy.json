@@ -1,0 +1,483 @@
+{
+  "$comment": "分类字典：场景 / 风格 / 颜色。label 为三语展示文案，aliases 为搜索同义词（组合搜索如“粉色 韩式 婚礼”靠它解析）。新增分类只需改这里。",
+  "categories": [
+    {
+      "id": "wedding",
+      "label": {
+        "zh": "婚礼",
+        "ko": "웨딩",
+        "en": "Wedding"
+      },
+      "aliases": [
+        "婚礼",
+        "结婚",
+        "婚宴",
+        "웨딩",
+        "결혼",
+        "결혼식",
+        "wedding",
+        "bridal"
+      ]
+    },
+    {
+      "id": "birthday",
+      "label": {
+        "zh": "生日",
+        "ko": "생일",
+        "en": "Birthday"
+      },
+      "aliases": [
+        "生日",
+        "生日派对",
+        "생일",
+        "생일파티",
+        "birthday",
+        "bday"
+      ]
+    },
+    {
+      "id": "first-birthday",
+      "label": {
+        "zh": "周岁宴",
+        "ko": "돌잔치",
+        "en": "First Birthday"
+      },
+      "aliases": [
+        "周岁",
+        "周岁宴",
+        "抓周",
+        "백일",
+        "돌",
+        "돌잔치",
+        "first birthday",
+        "1st birthday",
+        "baby"
+      ]
+    },
+    {
+      "id": "graduation",
+      "label": {
+        "zh": "毕业",
+        "ko": "졸업",
+        "en": "Graduation"
+      },
+      "aliases": [
+        "毕业",
+        "毕业典礼",
+        "졸업",
+        "졸업식",
+        "graduation",
+        "grad",
+        "class of"
+      ]
+    },
+    {
+      "id": "corporate",
+      "label": {
+        "zh": "企业活动",
+        "ko": "기업 행사",
+        "en": "Corporate"
+      },
+      "aliases": [
+        "企业",
+        "公司",
+        "年会",
+        "发布会",
+        "기업",
+        "회사",
+        "송년회",
+        "corporate",
+        "company",
+        "gala",
+        "brand"
+      ]
+    },
+    {
+      "id": "holiday",
+      "label": {
+        "zh": "节日",
+        "ko": "명절·시즌",
+        "en": "Holiday"
+      },
+      "aliases": [
+        "节日",
+        "春节",
+        "新年",
+        "圣诞",
+        "명절",
+        "설날",
+        "새해",
+        "크리스마스",
+        "holiday",
+        "new year",
+        "christmas",
+        "lunar"
+      ]
+    }
+  ],
+  "styles": [
+    {
+      "id": "minimal",
+      "label": {
+        "zh": "简约",
+        "ko": "미니멀",
+        "en": "Minimal"
+      },
+      "aliases": [
+        "简约",
+        "极简",
+        "简单",
+        "미니멀",
+        "심플",
+        "minimal",
+        "simple",
+        "clean"
+      ]
+    },
+    {
+      "id": "vintage",
+      "label": {
+        "zh": "复古",
+        "ko": "빈티지",
+        "en": "Vintage"
+      },
+      "aliases": [
+        "复古",
+        "怀旧",
+        "欧式",
+        "빈티지",
+        "레트로",
+        "vintage",
+        "retro",
+        "classic"
+      ]
+    },
+    {
+      "id": "film",
+      "label": {
+        "zh": "胶片",
+        "ko": "필름",
+        "en": "Film"
+      },
+      "aliases": [
+        "胶片",
+        "胶卷",
+        "菲林",
+        "필름",
+        "film",
+        "analog"
+      ]
+    },
+    {
+      "id": "scrapbook",
+      "label": {
+        "zh": "手账",
+        "ko": "다꾸",
+        "en": "Scrapbook"
+      },
+      "aliases": [
+        "手账",
+        "拼贴",
+        "可爱",
+        "다꾸",
+        "다이어리",
+        "스크랩북",
+        "scrapbook",
+        "journal",
+        "collage",
+        "cute"
+      ]
+    },
+    {
+      "id": "korean",
+      "label": {
+        "zh": "韩式",
+        "ko": "한국 감성",
+        "en": "Korean"
+      },
+      "aliases": [
+        "韩式",
+        "韩系",
+        "ins风",
+        "한국",
+        "감성",
+        "korean",
+        "k-style"
+      ]
+    },
+    {
+      "id": "chinese-festive",
+      "label": {
+        "zh": "中式喜庆",
+        "ko": "중국풍",
+        "en": "Chinese Festive"
+      },
+      "aliases": [
+        "中式",
+        "喜庆",
+        "国风",
+        "红色喜庆",
+        "중국풍",
+        "중식",
+        "chinese",
+        "oriental",
+        "lunar"
+      ]
+    },
+    {
+      "id": "french",
+      "label": {
+        "zh": "法式",
+        "ko": "프렌치",
+        "en": "French"
+      },
+      "aliases": [
+        "法式",
+        "法式简约",
+        "프렌치",
+        "french",
+        "parisian"
+      ]
+    },
+    {
+      "id": "cartoon",
+      "label": {
+        "zh": "卡通可爱",
+        "ko": "캐릭터·귀여움",
+        "en": "Cartoon"
+      },
+      "aliases": [
+        "卡通",
+        "可爱",
+        "萌",
+        "캐릭터",
+        "귀여운",
+        "cartoon",
+        "cute",
+        "kawaii"
+      ]
+    },
+    {
+      "id": "dopamine",
+      "label": {
+        "zh": "多巴胺",
+        "ko": "도파민",
+        "en": "Dopamine"
+      },
+      "aliases": [
+        "多巴胺",
+        "撞色",
+        "도파민",
+        "dopamine",
+        "colorful",
+        "vivid"
+      ]
+    }
+  ],
+  "colors": [
+    {
+      "id": "white",
+      "hex": "#FFFFFF",
+      "label": {
+        "zh": "白色",
+        "ko": "화이트",
+        "en": "White"
+      },
+      "aliases": [
+        "白",
+        "白色",
+        "흰색",
+        "화이트",
+        "white"
+      ]
+    },
+    {
+      "id": "cream",
+      "hex": "#F3E9D8",
+      "label": {
+        "zh": "米色",
+        "ko": "크림",
+        "en": "Cream"
+      },
+      "aliases": [
+        "米",
+        "米色",
+        "米白",
+        "象牙白",
+        "크림",
+        "아이보리",
+        "cream",
+        "ivory",
+        "beige"
+      ]
+    },
+    {
+      "id": "brown",
+      "hex": "#9A7350",
+      "label": {
+        "zh": "棕色",
+        "ko": "브라운",
+        "en": "Brown"
+      },
+      "aliases": [
+        "棕",
+        "棕色",
+        "咖啡",
+        "牛皮纸",
+        "갈색",
+        "브라운",
+        "brown",
+        "kraft"
+      ]
+    },
+    {
+      "id": "gold",
+      "hex": "#C9A25A",
+      "label": {
+        "zh": "金色",
+        "ko": "골드",
+        "en": "Gold"
+      },
+      "aliases": [
+        "金",
+        "金色",
+        "香槟",
+        "금색",
+        "골드",
+        "gold",
+        "champagne"
+      ]
+    },
+    {
+      "id": "pink",
+      "hex": "#EDB4BC",
+      "label": {
+        "zh": "粉色",
+        "ko": "핑크",
+        "en": "Pink"
+      },
+      "aliases": [
+        "粉",
+        "粉色",
+        "粉红",
+        "분홍",
+        "핑크",
+        "pink",
+        "blush",
+        "rose"
+      ]
+    },
+    {
+      "id": "red",
+      "hex": "#B8292F",
+      "label": {
+        "zh": "红色",
+        "ko": "레드",
+        "en": "Red"
+      },
+      "aliases": [
+        "红",
+        "红色",
+        "大红",
+        "酒红",
+        "빨강",
+        "레드",
+        "버건디",
+        "red",
+        "burgundy",
+        "crimson"
+      ]
+    },
+    {
+      "id": "green",
+      "hex": "#7E9B7A",
+      "label": {
+        "zh": "绿色",
+        "ko": "그린",
+        "en": "Green"
+      },
+      "aliases": [
+        "绿",
+        "绿色",
+        "墨绿",
+        "薄荷",
+        "초록",
+        "그린",
+        "민트",
+        "green",
+        "sage",
+        "mint"
+      ]
+    },
+    {
+      "id": "blue",
+      "hex": "#7FB3CC",
+      "label": {
+        "zh": "蓝色",
+        "ko": "블루",
+        "en": "Blue"
+      },
+      "aliases": [
+        "蓝",
+        "蓝色",
+        "天蓝",
+        "파랑",
+        "블루",
+        "blue",
+        "sky"
+      ]
+    },
+    {
+      "id": "purple",
+      "hex": "#A38BC2",
+      "label": {
+        "zh": "紫色",
+        "ko": "퍼플",
+        "en": "Purple"
+      },
+      "aliases": [
+        "紫",
+        "紫色",
+        "보라",
+        "퍼플",
+        "purple",
+        "lavender"
+      ]
+    },
+    {
+      "id": "gray",
+      "hex": "#9AA0A2",
+      "label": {
+        "zh": "灰色",
+        "ko": "그레이",
+        "en": "Gray"
+      },
+      "aliases": [
+        "灰",
+        "灰色",
+        "雾灰",
+        "회색",
+        "그레이",
+        "gray",
+        "grey"
+      ]
+    },
+    {
+      "id": "black",
+      "hex": "#1D1C1A",
+      "label": {
+        "zh": "黑色",
+        "ko": "블랙",
+        "en": "Black"
+      },
+      "aliases": [
+        "黑",
+        "黑色",
+        "검정",
+        "블랙",
+        "black",
+        "dark"
+      ]
+    }
+  ]
+}

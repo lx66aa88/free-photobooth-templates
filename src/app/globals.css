@@ -1,0 +1,556 @@
+@import "tailwindcss";
+
+/*
+ * ─────────────────────────────────────────────────────────────
+ *  设计系统 V2（2026-11）：暖纸 + 墨黑 + 陶土橙
+ *  完整规范见 docs/design-system.md。所有页面只用这里的变量，不再写死颜色。
+ * ─────────────────────────────────────────────────────────────
+ */
+:root {
+  /* 颜色 */
+  --background: #faf9f5; /* 全局背景（暖纸色） */
+  --sunken: #f0eee6; /* 次级背景：卡片底、页脚、分组底色 */
+  --surface: #ffffff; /* 浮层、输入框、面板 */
+  --foreground: #141413; /* 主要文字、主按钮 */
+  --muted: #5e5d59; /* 次要文字（在两种背景上对比度都 ≥ 5:1） */
+  --border: #e8e6dc; /* 边框、分隔线 */
+  --accent: #d97757; /* 品牌陶土橙：品牌标识、选中状态、少量关键操作；不承载小号文字 */
+  --accent-ink: #a8502e; /* 陶土橙的文字版：链接、强调文字（对比度 5.2:1） */
+  --accent-tint: #f6e7de; /* 选中状态的浅底 */
+
+  /* 圆角：输入框 12 / 卡片面板 16 / 弹窗 24 / 按钮和标签用胶囊 */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* 阴影：只有三级，悬停卡片用 md，浮层弹窗用 lg */
+  --shadow-sm: 0 1px 2px rgb(20 20 19 / 0.06);
+  --shadow-md: 0 14px 32px -16px rgb(20 20 19 / 0.24);
+  --shadow-lg: 0 24px 64px -24px rgb(20 20 19 / 0.32);
+
+  /* 动效：主要动效 180–350ms，只动 transform / opacity */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast: 180ms;
+  --dur-base: 240ms;
+  --dur-slow: 350ms;
+
+  /* 布局 */
+  --header-h: 68px;
+  --strip-h: 76px;
+
+  /* 字体：标题宋体（英文 Lora），正文 Inter + Noto Sans SC；按页面语言调整中日韩字体的先后 */
+  --font-display: var(--font-lora), "Noto Serif SC", "Noto Serif KR", "Songti SC", serif;
+  --font-ui: var(--font-inter), "Noto Sans SC", "Pretendard Variable", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+}
+
+/* 韩文页面：韩文字体排在中文字体前面（思源宋体 KR 自带汉字，避免一句话里混用两种字形） */
+html[lang="ko"] {
+  --font-display: var(--font-lora), "Noto Serif KR", "Noto Serif SC", "AppleMyungjo", serif;
+  --font-ui: var(--font-inter), "Pretendard Variable", "Noto Sans SC", "Malgun Gothic", system-ui, sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  /* brand = 陶土橙（装饰、选中）；brand-strong = 陶土文字色；brand-tint = 选中浅底 */
+  --color-brand: var(--accent);
+  --color-brand-strong: var(--accent-ink);
+  --color-brand-tint: var(--accent-tint);
+  --color-clay: var(--accent);
+  --font-sans: var(--font-ui);
+  --font-serif: var(--font-display);
+  --radius-panel: var(--radius-lg);
+}
+
+/* ───────────── 基础 ───────────── */
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-ui);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: 0.005em;
+}
+
+::selection {
+  background: var(--accent-tint);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* 韩文按词换行（不在一个词中间断开） */
+html[lang="ko"] body {
+  word-break: keep-all;
+}
+
+/* 打开弹窗时锁住页面滚动（所有弹窗都基于 <dialog>，见 components/ui/Dialog.tsx） */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+/* 编辑器是全屏工具：隐藏页脚，避免手机上拖动画布时整页滚动 */
+body:has([data-app-fullscreen]) .site-footer {
+  display: none;
+}
+
+/* 详情页手机端底部常驻下载栏：给页脚留出空间，不被挡住 */
+@media (width < 64rem) {
+  body:has([data-mobile-bar]) .site-footer {
+    padding-bottom: 80px;
+  }
+}
+
+/* 横向滚动区：隐藏滚动条，保留触屏滑动和键盘滚动 */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* ───────────── 排版 ───────────── */
+
+@utility t-display {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(30px, 4.2vw, 46px);
+  line-height: 1.18;
+}
+@utility t-h1 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(26px, 2.6vw, 34px);
+  line-height: 1.25;
+}
+@utility t-h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 1.35;
+}
+@utility t-h3 {
+  font-family: var(--font-ui);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.45;
+}
+@utility t-eyebrow {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--accent-ink);
+}
+
+/* ───────────── 公共组件样式 ───────────── */
+
+@layer components {
+  /* 按钮：主按钮墨黑；次按钮白底描边；幽灵按钮无底；强调按钮陶土色（只用于少量关键操作，文字用墨黑保证对比度） */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0 1.25rem;
+    border-radius: 9999px;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.2;
+    white-space: nowrap;
+    cursor: pointer;
+    transition:
+      background-color var(--dur-fast) var(--ease-out),
+      box-shadow var(--dur-fast) var(--ease-out),
+      color var(--dur-fast) var(--ease-out),
+      opacity var(--dur-fast) var(--ease-out),
+      transform var(--dur-fast) var(--ease-out);
+    -webkit-tap-highlight-color: transparent;
+  }
+  .btn:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+  .btn:disabled,
+  .btn[aria-disabled="true"] {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+  .btn-primary {
+    background: var(--foreground);
+    color: var(--background);
+  }
+  .btn-primary:hover:not(:disabled) {
+    background: #2e2d2a;
+  }
+  .btn-secondary {
+    background: var(--surface);
+    color: var(--foreground);
+    box-shadow: inset 0 0 0 1px var(--border);
+  }
+  .btn-secondary:hover:not(:disabled) {
+    box-shadow: inset 0 0 0 1px rgb(20 20 19 / 0.45);
+  }
+  .btn-ghost {
+    background: transparent;
+    color: var(--foreground);
+  }
+  .btn-ghost:hover:not(:disabled) {
+    background: rgb(20 20 19 / 0.05);
+  }
+  .btn-accent {
+    background: var(--accent);
+    color: var(--foreground);
+  }
+  .btn-accent:hover:not(:disabled) {
+    background: #e08868;
+  }
+  .btn-sm {
+    min-height: 36px;
+    padding: 0 0.9rem;
+    font-size: 14px;
+  }
+  .btn-lg {
+    min-height: 52px;
+    padding: 0 1.75rem;
+    font-size: 16px;
+  }
+  .btn-block {
+    width: 100%;
+  }
+  .btn-icon {
+    width: 44px;
+    padding: 0;
+  }
+
+  /* 标签 / 筛选胶囊：选中时陶土描边 + 浅底 */
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.375rem;
+    min-height: 36px;
+    padding: 0 0.875rem;
+    border-radius: 9999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--foreground);
+    font-size: 14px;
+    line-height: 1.2;
+    white-space: nowrap;
+    cursor: pointer;
+    transition:
+      border-color var(--dur-fast) var(--ease-out),
+      background-color var(--dur-fast) var(--ease-out),
+      color var(--dur-fast) var(--ease-out);
+  }
+  .chip:hover {
+    border-color: rgb(20 20 19 / 0.4);
+  }
+  .chip[aria-pressed="true"],
+  .chip[aria-checked="true"],
+  .chip[aria-selected="true"],
+  .chip[aria-current="page"] {
+    border-color: var(--accent);
+    background: var(--accent-tint);
+    font-weight: 600;
+  }
+  .chip:disabled {
+    opacity: 0.4;
+    cursor: default;
+  }
+
+  /* 输入框 */
+  .field {
+    width: 100%;
+    min-height: 44px;
+    padding: 0 0.875rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--foreground);
+    font-size: 15px;
+    transition:
+      border-color var(--dur-fast) var(--ease-out),
+      box-shadow var(--dur-fast) var(--ease-out);
+  }
+  .field::placeholder {
+    color: rgb(94 93 89 / 0.75);
+  }
+  .field:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgb(217 119 87 / 0.18);
+  }
+
+  /* 面板：白底圆角，不加边框（减少重复边框和嵌套容器） */
+  .panel {
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    padding: 1.25rem;
+  }
+
+  /* 浮层菜单（语言、账号下拉） */
+  .popover {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg);
+    padding: 0.25rem;
+  }
+  .popover-item {
+    display: block;
+    width: 100%;
+    border-radius: var(--radius-sm);
+    padding: 0.5rem 0.75rem;
+    text-align: left;
+    font-size: 14px;
+    transition: background-color var(--dur-fast) var(--ease-out);
+  }
+  .popover-item:hover {
+    background: var(--sunken);
+  }
+
+  /* 文字链接 */
+  .link {
+    color: var(--accent-ink);
+    font-weight: 600;
+    text-underline-offset: 3px;
+  }
+  .link:hover {
+    text-decoration: underline;
+  }
+
+  /* 骨架屏：图片加载前的占位 */
+  .skeleton {
+    background: linear-gradient(100deg, var(--sunken) 30%, #f7f5ef 50%, var(--sunken) 70%);
+    background-size: 300% 100%;
+    animation: skeleton-shimmer 1.4s linear infinite;
+  }
+
+  /* ───── 模板卡片：Normal / Hover / Active / Saved / Loading ───── */
+  .tcard {
+    position: relative;
+    transition: transform var(--dur-slow) var(--ease-out);
+  }
+  .tcard-media {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    background: var(--sunken);
+    transition: box-shadow var(--dur-slow) var(--ease-out);
+  }
+  /* 图片：挂载后发现还没加载完才先隐藏（显示骨架屏），加载完淡入；服务端输出的 HTML 默认可见 */
+  .tcard-img {
+    transition:
+      opacity var(--dur-base) var(--ease-out),
+      transform var(--dur-slow) var(--ease-out);
+  }
+  .tcard-img[data-loaded="false"] {
+    opacity: 0;
+  }
+  .tcard-actions {
+    opacity: 0;
+    transform: translateY(6px);
+    transition:
+      opacity var(--dur-base) var(--ease-out),
+      transform var(--dur-base) var(--ease-out);
+  }
+  .tcard:focus-within .tcard-actions {
+    opacity: 1;
+    transform: none;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .tcard:hover {
+      transform: translateY(-4px);
+    }
+    .tcard:hover .tcard-media {
+      box-shadow: var(--shadow-md);
+    }
+    .tcard:hover .tcard-img {
+      transform: scale(1.04);
+    }
+    .tcard:hover .tcard-actions {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  /* 触屏设备没有悬停：平板上操作按钮常驻；手机卡片太小，按钮会挡住模板，直接点卡片进详情 */
+  @media (hover: none) {
+    .tcard-actions {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  .tcard:active {
+    transform: translateY(-2px) scale(0.99);
+  }
+  /* 收藏：点一下时弹一下 */
+  .fav-pop {
+    animation: fav-pop var(--dur-slow) var(--ease-spring);
+  }
+
+  /* 列表更新时的结果区淡入（筛选、排序切换后） */
+  .fade-in {
+    animation: fade-in-up var(--dur-base) var(--ease-out) both;
+  }
+}
+
+/* 手机触屏：卡片上的操作按钮隐藏（放在层外，才能盖过按钮容器自身的 grid 布局类） */
+@media (hover: none) and (width < 40rem) {
+  .tcard-actions {
+    display: none;
+  }
+}
+
+@keyframes skeleton-shimmer {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: 0 0;
+  }
+}
+@keyframes fav-pop {
+  0% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(1.28);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ───────────── 弹窗（<dialog>） ───────────── */
+
+dialog.ui-dialog {
+  /* Tailwind 的基础重置会把 margin 清零，原生弹窗靠 margin: auto 居中 */
+  margin: auto;
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--foreground);
+  overflow: visible;
+}
+dialog.ui-dialog::backdrop {
+  background: rgb(20 20 19 / 0.4);
+  animation: fade-in var(--dur-base) var(--ease-out);
+}
+dialog.ui-dialog[open] > .ui-dialog-panel {
+  animation: dialog-in var(--dur-slow) var(--ease-out);
+}
+dialog.ui-dialog[data-variant="sheet"][open] > .ui-dialog-panel {
+  animation-name: sheet-in;
+}
+dialog.ui-dialog[data-variant="drawer"][open] > .ui-dialog-panel {
+  animation-name: drawer-in;
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+}
+@keyframes sheet-in {
+  from {
+    transform: translateY(100%);
+  }
+}
+@keyframes drawer-in {
+  from {
+    transform: translateX(-100%);
+  }
+}
+
+/* ───────────── 页面过渡（View Transitions） ───────────── */
+
+/* 列表 → 详情：模板图片从卡片位置平滑放大到详情大图（见 components/ui/morph.ts） */
+.hero-vt {
+  view-transition-name: tpl-hero;
+}
+::view-transition-group(tpl-hero) {
+  animation-duration: var(--dur-slow);
+  animation-timing-function: var(--ease-out);
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: var(--dur-base);
+}
+/* 筛选、排序切换：旧结果快速淡出，新结果稍慢淡入 */
+::view-transition-old(.results) {
+  animation: 140ms var(--ease-out) both vt-out;
+}
+::view-transition-new(.results) {
+  animation: 260ms var(--ease-out) 80ms both vt-in;
+}
+@keyframes vt-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes vt-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+/* ───────────── 减少动态效果 ───────────── */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+  .tcard:hover,
+  .tcard:active {
+    transform: none;
+  }
+}

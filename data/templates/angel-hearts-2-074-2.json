@@ -1,0 +1,181 @@
+{
+  "id": "2a7be980-41b3-59fe-ad74-a78849ac921a",
+  "slug": "angel-hearts-2-074-2",
+  "name": {
+    "zh": "天使红心 · 2",
+    "ko": "천사 하트 · 2",
+    "en": "Angel Hearts · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:58.692Z",
+  "updatedAt": "2026-11-23T12:30:35.298Z",
+  "series": "p074",
+  "layouts": [
+    {
+      "id": "p074-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/angel-hearts-2-074-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 32,
+          "y": 176,
+          "w": 536,
+          "h": 400,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 632,
+          "y": 184,
+          "w": 544,
+          "h": 392,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 32,
+          "y": 600,
+          "w": 536,
+          "h": 392,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 632,
+          "y": 600,
+          "w": 544,
+          "h": 392,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 32,
+          "y": 1024,
+          "w": 536,
+          "h": 392,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 632,
+          "y": 1024,
+          "w": 552,
+          "h": 392,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 60,
+          "y": 1468.4,
+          "w": 1080,
+          "h": 209.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 78.2,
+          "minSize": 39.1,
+          "color": "#8B172E",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 60,
+          "y": 1705.9,
+          "w": 288.6,
+          "h": 32.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 23.8,
+          "minSize": 11.9,
+          "color": "#8B172E",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 653,
+          "y": 1705.9,
+          "w": 286,
+          "h": 32.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 23.8,
+          "minSize": 11.9,
+          "color": "#8B172E",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/angel-hearts-2-074-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/angel-hearts-2-074-2/4x6/sample-zh.webp",
+          "ko": "/templates/angel-hearts-2-074-2/4x6/sample-ko.webp",
+          "en": "/templates/angel-hearts-2-074-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/angel-hearts-2-074-2/4x6/preview-zh.webp",
+          "ko": "/templates/angel-hearts-2-074-2/4x6/preview-ko.webp",
+          "en": "/templates/angel-hearts-2-074-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

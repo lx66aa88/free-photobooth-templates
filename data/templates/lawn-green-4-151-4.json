@@ -1,0 +1,133 @@
+{
+  "id": "f528817a-557b-5b24-95bc-f4364ea0e141",
+  "slug": "lawn-green-4-151-4",
+  "name": {
+    "zh": "草地绿 · 4",
+    "ko": "잔디 그린 · 4",
+    "en": "Lawn Green · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:23:39.692Z",
+  "updatedAt": "2026-11-23T12:30:35.528Z",
+  "downloads": 0,
+  "series": "p151",
+  "layouts": [
+    {
+      "id": "p151-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/lawn-green-4-151-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Gathered together by love",
+          "x": 96,
+          "y": 96,
+          "w": 732.2,
+          "h": 98.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 65,
+          "minSize": 32.5,
+          "color": "#40603B",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 785.4,
+          "y": 936.8,
+          "w": 475.6,
+          "h": 40,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 32,
+          "minSize": 16,
+          "color": "#40603B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-4",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 814.8,
+          "y": 809.1,
+          "w": 431.8,
+          "h": 59.3,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 47.4,
+          "minSize": 23.7,
+          "color": "#40603B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/lawn-green-4-151-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/lawn-green-4-151-4/welcome/sample-zh.webp",
+          "ko": "/templates/lawn-green-4-151-4/welcome/sample-ko.webp",
+          "en": "/templates/lawn-green-4-151-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/lawn-green-4-151-4/welcome/preview-zh.webp",
+          "ko": "/templates/lawn-green-4-151-4/welcome/preview-ko.webp",
+          "en": "/templates/lawn-green-4-151-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

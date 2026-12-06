@@ -1,0 +1,93 @@
+{
+  "id": "597329fa-b61c-51a7-9bfa-0fc155ee92e9",
+  "slug": "red-couple-minimal-7-122-7",
+  "name": {
+    "zh": "红色新人简约 · 7",
+    "ko": "레드 커플 미니멀 · 7",
+    "en": "Red Couple Minimal · 7"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:47.692Z",
+  "updatedAt": "2026-11-23T12:30:35.457Z",
+  "downloads": 0,
+  "series": "p122",
+  "layouts": [
+    {
+      "id": "p122-7-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-couple-minimal-7-122-7/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 40,
+          "y": 288,
+          "w": 1128,
+          "h": 880,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 73,
+          "y": 93.6,
+          "w": 1067,
+          "h": 170.8,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 113.9,
+          "minSize": 51.3,
+          "color": "#180D10",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-couple-minimal-7-122-7/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-couple-minimal-7-122-7/4x6/sample-zh.webp",
+          "ko": "/templates/red-couple-minimal-7-122-7/4x6/sample-ko.webp",
+          "en": "/templates/red-couple-minimal-7-122-7/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-couple-minimal-7-122-7/4x6/preview-zh.webp",
+          "ko": "/templates/red-couple-minimal-7-122-7/4x6/preview-ko.webp",
+          "en": "/templates/red-couple-minimal-7-122-7/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

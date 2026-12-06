@@ -1,0 +1,117 @@
+{
+  "id": "91b5e4f9-6d48-55e0-af42-8eb4020e0634",
+  "slug": "french-red-line-dancers-3-083-3",
+  "name": {
+    "zh": "法式红线舞者 · 3",
+    "ko": "프렌치 레드 라인 댄서 · 3",
+    "en": "French Red Line Dancers · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "french",
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:24.692Z",
+  "updatedAt": "2026-11-23T12:30:35.320Z",
+  "series": "p083",
+  "layouts": [
+    {
+      "id": "p083-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/french-red-line-dancers-3-083-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 88,
+          "y": 96,
+          "w": 1008,
+          "h": 1248,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 352.2,
+          "y": 1556.8,
+          "w": 787.8,
+          "h": 100.5,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 80.4,
+          "minSize": 40.2,
+          "color": "#7A0912",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 653.3,
+          "y": 1675.3,
+          "w": 387.4,
+          "h": 41.4,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 30.6,
+          "minSize": 15.3,
+          "color": "#7A0912",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/french-red-line-dancers-3-083-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/french-red-line-dancers-3-083-3/4x6/sample-zh.webp",
+          "ko": "/templates/french-red-line-dancers-3-083-3/4x6/sample-ko.webp",
+          "en": "/templates/french-red-line-dancers-3-083-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/french-red-line-dancers-3-083-3/4x6/preview-zh.webp",
+          "ko": "/templates/french-red-line-dancers-3-083-3/4x6/preview-ko.webp",
+          "en": "/templates/french-red-line-dancers-3-083-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

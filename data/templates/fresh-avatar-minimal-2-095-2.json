@@ -1,0 +1,206 @@
+{
+  "id": "abd59e0c-4974-5f23-a15f-f258538f40da",
+  "slug": "fresh-avatar-minimal-2-095-2",
+  "name": {
+    "zh": "清新头像简约 · 2",
+    "ko": "산뜻한 아바타 미니멀 · 2",
+    "en": "Fresh Avatar Minimal · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:42.692Z",
+  "updatedAt": "2026-11-23T12:30:35.345Z",
+  "series": "p095",
+  "layouts": [
+    {
+      "id": "p095-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/fresh-avatar-minimal-2-095-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 72,
+          "y": 176,
+          "w": 504,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 632,
+          "y": 176,
+          "w": 504,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 72,
+          "y": 544,
+          "w": 504,
+          "h": 328,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 632,
+          "y": 544,
+          "w": 504,
+          "h": 328,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 72,
+          "y": 904,
+          "w": 504,
+          "h": 328,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 632,
+          "y": 904,
+          "w": 504,
+          "h": 328,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 757.4,
+          "y": 1639.9,
+          "w": 337.2,
+          "h": 60.2,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 48.2,
+          "minSize": 24.1,
+          "color": "#782200",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{bride}}",
+          "x": 552.4,
+          "y": 1354,
+          "w": 587.6,
+          "h": 276,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 72.8,
+          "minSize": 36.4,
+          "color": "#6F2900",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 149.4,
+          "y": 1635.9,
+          "w": 337.2,
+          "h": 60.2,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 48.2,
+          "minSize": 24.1,
+          "color": "#782200",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-4",
+          "role": "names",
+          "text": "{{groom}}",
+          "x": 60,
+          "y": 1347.9,
+          "w": 590.2,
+          "h": 278.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 72.8,
+          "minSize": 36.4,
+          "color": "#6F2900",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/fresh-avatar-minimal-2-095-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/fresh-avatar-minimal-2-095-2/4x6/sample-zh.webp",
+          "ko": "/templates/fresh-avatar-minimal-2-095-2/4x6/sample-ko.webp",
+          "en": "/templates/fresh-avatar-minimal-2-095-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/fresh-avatar-minimal-2-095-2/4x6/preview-zh.webp",
+          "ko": "/templates/fresh-avatar-minimal-2-095-2/4x6/preview-ko.webp",
+          "en": "/templates/fresh-avatar-minimal-2-095-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

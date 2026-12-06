@@ -1,0 +1,106 @@
+{
+  "id": "eb162c1c-67cd-5666-95e0-3370cd61a5b7",
+  "slug": "fresh-avatar-minimal-4-095-4",
+  "name": {
+    "zh": "清新头像简约 · 4",
+    "ko": "산뜻한 아바타 미니멀 · 4",
+    "en": "Fresh Avatar Minimal · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:40.692Z",
+  "updatedAt": "2026-11-23T12:30:35.346Z",
+  "series": "p095",
+  "layouts": [
+    {
+      "id": "p095-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/fresh-avatar-minimal-4-095-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 546.3,
+          "y": 867.3,
+          "w": 336,
+          "h": 60,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 48,
+          "minSize": 24,
+          "color": "#5D701E",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 463.4,
+          "y": 773.9,
+          "w": 495.5,
+          "h": 88.5,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 70.8,
+          "minSize": 35.4,
+          "color": "#5D701E",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/fresh-avatar-minimal-4-095-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/fresh-avatar-minimal-4-095-4/welcome/sample-zh.webp",
+          "ko": "/templates/fresh-avatar-minimal-4-095-4/welcome/sample-ko.webp",
+          "en": "/templates/fresh-avatar-minimal-4-095-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/fresh-avatar-minimal-4-095-4/welcome/preview-zh.webp",
+          "ko": "/templates/fresh-avatar-minimal-4-095-4/welcome/preview-ko.webp",
+          "en": "/templates/fresh-avatar-minimal-4-095-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

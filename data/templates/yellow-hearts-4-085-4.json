@@ -1,0 +1,109 @@
+{
+  "id": "fd16bd82-aed9-5549-b595-60ef3176abe8",
+  "slug": "yellow-hearts-4-085-4",
+  "name": {
+    "zh": "黄色爱心 · 4",
+    "ko": "옐로 하트 · 4",
+    "en": "Yellow Hearts · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "gold"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:16.692Z",
+  "updatedAt": "2026-11-23T12:30:35.325Z",
+  "downloads": 0,
+  "series": "p085",
+  "layouts": [
+    {
+      "id": "p085-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/yellow-hearts-4-085-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 749.6,
+          "y": 904.1,
+          "w": 366,
+          "h": 57,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 33,
+          "minSize": 16.5,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 415.7,
+          "y": 781.6,
+          "w": 1083.6,
+          "h": 119.5,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 89.3,
+          "minSize": 40.2,
+          "color": "#2D2D2C",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/yellow-hearts-4-085-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/yellow-hearts-4-085-4/welcome/sample-zh.webp",
+          "ko": "/templates/yellow-hearts-4-085-4/welcome/sample-ko.webp",
+          "en": "/templates/yellow-hearts-4-085-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/yellow-hearts-4-085-4/welcome/preview-zh.webp",
+          "ko": "/templates/yellow-hearts-4-085-4/welcome/preview-ko.webp",
+          "en": "/templates/yellow-hearts-4-085-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "53010f4f-178a-5219-abb0-f3826e7a720b",
+  "slug": "black-and-gold-3-117-3",
+  "name": {
+    "zh": "黑金鎏金 · 3",
+    "ko": "블랙 골드 · 3",
+    "en": "Black & Gold · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "gold",
+    "black"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:10.692Z",
+  "updatedAt": "2026-11-23T12:30:35.397Z",
+  "downloads": 0,
+  "series": "p117",
+  "layouts": [
+    {
+      "id": "p117-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/black-and-gold-3-117-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 72,
+          "y": 176,
+          "w": 504,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 632,
+          "y": 176,
+          "w": 504,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 72,
+          "y": 544,
+          "w": 504,
+          "h": 328,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 632,
+          "y": 544,
+          "w": 504,
+          "h": 328,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 72,
+          "y": 904,
+          "w": 504,
+          "h": 328,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 632,
+          "y": 904,
+          "w": 504,
+          "h": 328,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 152.8,
+          "y": 1259.8,
+          "w": 326.4,
+          "h": 63.5,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 42.3,
+          "minSize": 19,
+          "color": "#C4C4C3",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 197,
+          "y": 1335.4,
+          "w": 228,
+          "h": 33.1,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 22.1,
+          "minSize": 10,
+          "color": "#C3C3C3",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x3",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 704.9,
+          "y": 1260.3,
+          "w": 325.2,
+          "h": 59.4,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 39.6,
+          "minSize": 17.8,
+          "color": "#C9C5C1",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 751.2,
+          "y": 1332.2,
+          "w": 225.6,
+          "h": 35.7,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 23.8,
+          "minSize": 10.7,
+          "color": "#C9C8C6",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/black-and-gold-3-117-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/black-and-gold-3-117-3/4x6/sample-zh.webp",
+          "ko": "/templates/black-and-gold-3-117-3/4x6/sample-ko.webp",
+          "en": "/templates/black-and-gold-3-117-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/black-and-gold-3-117-3/4x6/preview-zh.webp",
+          "ko": "/templates/black-and-gold-3-117-3/4x6/preview-ko.webp",
+          "en": "/templates/black-and-gold-3-117-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

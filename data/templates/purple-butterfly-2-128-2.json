@@ -1,0 +1,208 @@
+{
+  "id": "158f6864-0961-5412-9e9b-13159528b3b7",
+  "slug": "purple-butterfly-2-128-2",
+  "name": {
+    "zh": "紫色蝴蝶 · 2",
+    "ko": "퍼플 나비 · 2",
+    "en": "Purple Butterfly · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "purple"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:12.692Z",
+  "updatedAt": "2026-11-23T12:30:35.473Z",
+  "downloads": 0,
+  "series": "p128",
+  "layouts": [
+    {
+      "id": "p128-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/purple-butterfly-2-128-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 75,
+          "y": 135,
+          "w": 485,
+          "h": 385,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 645,
+          "y": 135,
+          "w": 485,
+          "h": 385,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 75,
+          "y": 550,
+          "w": 485,
+          "h": 385,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 645,
+          "y": 550,
+          "w": 485,
+          "h": 385,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 75,
+          "y": 965,
+          "w": 485,
+          "h": 385,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 645,
+          "y": 965,
+          "w": 485,
+          "h": 385,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-x1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 188.9,
+          "y": 1613.6,
+          "w": 241.2,
+          "h": 49.7,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 33.2,
+          "minSize": 14.9,
+          "color": "#9643A4",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x2",
+          "role": "names",
+          "text": "{{groom|initial}} & {{bride|initial}}",
+          "x": 661.3,
+          "y": 1513.4,
+          "w": 465.4,
+          "h": 105.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 70.2,
+          "minSize": 31.6,
+          "color": "#9747A6",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 763.9,
+          "y": 1621.9,
+          "w": 241.2,
+          "h": 47.2,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 31.5,
+          "minSize": 14.2,
+          "color": "#9542A4",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x4",
+          "role": "names",
+          "text": "{{groom|initial}} & {{bride|initial}}",
+          "x": 60,
+          "y": 1486.8,
+          "w": 469,
+          "h": 123.79999999999995,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 99,
+          "minSize": 47.8,
+          "color": "#9848A7",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/purple-butterfly-2-128-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/purple-butterfly-2-128-2/4x6/sample-zh.webp",
+          "ko": "/templates/purple-butterfly-2-128-2/4x6/sample-ko.webp",
+          "en": "/templates/purple-butterfly-2-128-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/purple-butterfly-2-128-2/4x6/preview-zh.webp",
+          "ko": "/templates/purple-butterfly-2-128-2/4x6/preview-ko.webp",
+          "en": "/templates/purple-butterfly-2-128-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

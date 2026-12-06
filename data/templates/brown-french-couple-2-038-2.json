@@ -1,0 +1,206 @@
+{
+  "id": "06d330a2-2311-5751-8167-f793cd186ebf",
+  "slug": "brown-french-couple-2-038-2",
+  "name": {
+    "zh": "法式棕底新人 · 2",
+    "ko": "브라운 프렌치 커플 · 2",
+    "en": "Brown French Couple · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "french"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:40.692Z",
+  "updatedAt": "2026-11-23T12:30:35.206Z",
+  "series": "p038",
+  "layouts": [
+    {
+      "id": "p038-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/brown-french-couple-2-038-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 632,
+          "y": 48,
+          "w": 512,
+          "h": 368,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 48,
+          "y": 56,
+          "w": 512,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 56,
+          "y": 456,
+          "w": 512,
+          "h": 368,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 640,
+          "y": 456,
+          "w": 512,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 640,
+          "y": 856,
+          "w": 512,
+          "h": 368,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 56,
+          "y": 864,
+          "w": 512,
+          "h": 360,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{bride}}",
+          "x": 604.4,
+          "y": 1425,
+          "w": 535.6,
+          "h": 200.1,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 72.1,
+          "minSize": 36.1,
+          "color": "#F5E8D0",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 735.7,
+          "y": 1657.9,
+          "w": 314.6,
+          "h": 32.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 23.8,
+          "minSize": 11.9,
+          "color": "#F5E7D0",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-3",
+          "role": "names",
+          "text": "{{groom}}",
+          "x": 310.5,
+          "y": 1399.5,
+          "w": 430.9,
+          "h": 77,
+          "rotation": 5.6,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 61.6,
+          "minSize": 30.8,
+          "color": "#6B2F25",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-4",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 63.3,
+          "y": 1264.5,
+          "w": 430.9,
+          "h": 77,
+          "rotation": -8,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 61.6,
+          "minSize": 30.8,
+          "color": "#6B2F25",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/brown-french-couple-2-038-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/brown-french-couple-2-038-2/4x6/sample-zh.webp",
+          "ko": "/templates/brown-french-couple-2-038-2/4x6/sample-ko.webp",
+          "en": "/templates/brown-french-couple-2-038-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/brown-french-couple-2-038-2/4x6/preview-zh.webp",
+          "ko": "/templates/brown-french-couple-2-038-2/4x6/preview-ko.webp",
+          "en": "/templates/brown-french-couple-2-038-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

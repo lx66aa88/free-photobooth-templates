@@ -1,0 +1,107 @@
+{
+  "id": "768a3898-d031-5640-abc6-c4a015350fc6",
+  "slug": "pink-and-white-lace-minimal-2-008-2",
+  "name": {
+    "zh": "粉白花边简约 · 2",
+    "ko": "핑크 화이트 레이스 미니멀 · 2",
+    "en": "Pink & White Lace Minimal · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "pink",
+    "red",
+    "white"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:31:10.692Z",
+  "updatedAt": "2026-11-23T12:30:35.183Z",
+  "series": "p008",
+  "layouts": [
+    {
+      "id": "p008-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-and-white-lace-minimal-2-008-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 64,
+          "y": 184,
+          "w": 488,
+          "h": 312,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 648,
+          "y": 184,
+          "w": 488,
+          "h": 312,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 64,
+          "y": 560,
+          "w": 488,
+          "h": 312,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 648,
+          "y": 560,
+          "w": 488,
+          "h": 312,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 64,
+          "y": 928,
+          "w": 488,
+          "h": 304,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 648,
+          "y": 928,
+          "w": 488,
+          "h": 304,
+          "rotation": 0
+        }
+      ],
+      "texts": [],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-and-white-lace-minimal-2-008-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-and-white-lace-minimal-2-008-2/4x6/sample-zh.webp",
+          "ko": "/templates/pink-and-white-lace-minimal-2-008-2/4x6/sample-ko.webp",
+          "en": "/templates/pink-and-white-lace-minimal-2-008-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-and-white-lace-minimal-2-008-2/4x6/preview-zh.webp",
+          "ko": "/templates/pink-and-white-lace-minimal-2-008-2/4x6/preview-ko.webp",
+          "en": "/templates/pink-and-white-lace-minimal-2-008-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

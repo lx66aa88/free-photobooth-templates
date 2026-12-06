@@ -1,0 +1,124 @@
+{
+  "id": "e41ba370-b5da-5a59-9214-88a3462adfc0",
+  "slug": "brown-line-minimal-3-149-3",
+  "name": {
+    "zh": "棕色线条简约 · 3",
+    "ko": "브라운 라인 미니멀 · 3",
+    "en": "Brown Line Minimal · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:23:46.692Z",
+  "updatedAt": "2026-11-23T12:30:35.523Z",
+  "series": "p149",
+  "layouts": [
+    {
+      "id": "p149-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/brown-line-minimal-3-149-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 95,
+          "y": 85,
+          "w": 1010,
+          "h": 600,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 95,
+          "y": 740,
+          "w": 1010,
+          "h": 600,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 227.6,
+          "y": 1378.4,
+          "w": 703.6,
+          "h": 100.6,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 27.9,
+          "minSize": 14,
+          "color": "#603216",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 673.3,
+          "y": 1494.7,
+          "w": 177.1,
+          "h": 24.4,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 15.7,
+          "minSize": 8,
+          "color": "#6F2900",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/brown-line-minimal-3-149-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/brown-line-minimal-3-149-3/4x6/sample-zh.webp",
+          "ko": "/templates/brown-line-minimal-3-149-3/4x6/sample-ko.webp",
+          "en": "/templates/brown-line-minimal-3-149-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/brown-line-minimal-3-149-3/4x6/preview-zh.webp",
+          "ko": "/templates/brown-line-minimal-3-149-3/4x6/preview-ko.webp",
+          "en": "/templates/brown-line-minimal-3-149-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

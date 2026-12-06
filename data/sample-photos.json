@@ -1,0 +1,27 @@
+{
+  "wedding": [
+    "/samples/photos/wedding-1.svg",
+    "/samples/photos/wedding-2.svg",
+    "/samples/photos/wedding-3.svg"
+  ],
+  "birthday": [
+    "/samples/photos/party-1.svg",
+    "/samples/photos/party-2.svg"
+  ],
+  "first-birthday": [
+    "/samples/photos/baby-1.svg",
+    "/samples/photos/baby-2.svg"
+  ],
+  "graduation": [
+    "/samples/photos/grad-1.svg",
+    "/samples/photos/grad-2.svg"
+  ],
+  "corporate": [
+    "/samples/photos/group-1.svg",
+    "/samples/photos/group-2.svg"
+  ],
+  "holiday": [
+    "/samples/photos/group-1.svg",
+    "/samples/photos/group-2.svg"
+  ]
+}

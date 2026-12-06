@@ -1,0 +1,190 @@
+{
+  "id": "9b9a0306-dd58-590b-99a0-9ac97711ab0b",
+  "slug": "burgundy-rose-2-121-2",
+  "name": {
+    "zh": "酒红玫瑰 · 2",
+    "ko": "와인 레드 로즈 · 2",
+    "en": "Burgundy Rose · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "chinese-festive"
+  ],
+  "colors": [
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:56.692Z",
+  "updatedAt": "2026-11-23T12:30:35.450Z",
+  "series": "p121",
+  "layouts": [
+    {
+      "id": "p121-2-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/burgundy-rose-2-121-2/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 80,
+          "y": 80,
+          "w": 656,
+          "h": 440,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 1072,
+          "y": 80,
+          "w": 656,
+          "h": 440,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 80,
+          "y": 672,
+          "w": 656,
+          "h": 440,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 1072,
+          "y": 672,
+          "w": 656,
+          "h": 440,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 692.7,
+          "y": 979.9,
+          "w": 438.7,
+          "h": 94.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 62.7,
+          "minSize": 31.3,
+          "color": "#F2E1CF",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 792,
+          "y": 1079.6,
+          "w": 206.1,
+          "h": 36.8,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 29.4,
+          "minSize": 14.7,
+          "color": "#F2E1CF",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-3",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 692.7,
+          "y": 393.9,
+          "w": 438.7,
+          "h": 94.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 62.7,
+          "minSize": 31.3,
+          "color": "#F2E1CF",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 792,
+          "y": 491.6,
+          "w": 206.1,
+          "h": 36.8,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 29.4,
+          "minSize": 14.7,
+          "color": "#F2E1CF",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/burgundy-rose-2-121-2/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/burgundy-rose-2-121-2/6x4/sample-zh.webp",
+          "ko": "/templates/burgundy-rose-2-121-2/6x4/sample-ko.webp",
+          "en": "/templates/burgundy-rose-2-121-2/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/burgundy-rose-2-121-2/6x4/preview-zh.webp",
+          "ko": "/templates/burgundy-rose-2-121-2/6x4/preview-ko.webp",
+          "en": "/templates/burgundy-rose-2-121-2/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

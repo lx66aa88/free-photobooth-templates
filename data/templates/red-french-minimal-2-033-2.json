@@ -1,0 +1,125 @@
+{
+  "id": "43d871a1-3239-5339-8829-b9a6defc90f2",
+  "slug": "red-french-minimal-2-033-2",
+  "name": {
+    "zh": "红色法式简约 · 2",
+    "ko": "레드 프렌치 미니멀 · 2",
+    "en": "Red French Minimal · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "french",
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:57.692Z",
+  "updatedAt": "2026-11-23T12:30:35.194Z",
+  "series": "p033",
+  "layouts": [
+    {
+      "id": "p033-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-french-minimal-2-033-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 88,
+          "y": 120,
+          "w": 1024,
+          "h": 656,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 88,
+          "y": 808,
+          "w": 1024,
+          "h": 656,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{groom}} & {{bride}}\n{{date|dot}}",
+          "x": 354.3,
+          "y": 1592.8,
+          "w": 491.4,
+          "h": 147.2,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 54.4,
+          "minSize": 27.2,
+          "color": "#800202",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "WELCOME TO OUR WEDDING",
+          "x": 269.5,
+          "y": 1537.2,
+          "w": 661,
+          "h": 89.7,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 37,
+          "minSize": 18.5,
+          "color": "#8D001A",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-french-minimal-2-033-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-french-minimal-2-033-2/4x6/sample-zh.webp",
+          "ko": "/templates/red-french-minimal-2-033-2/4x6/sample-ko.webp",
+          "en": "/templates/red-french-minimal-2-033-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-french-minimal-2-033-2/4x6/preview-zh.webp",
+          "ko": "/templates/red-french-minimal-2-033-2/4x6/preview-ko.webp",
+          "en": "/templates/red-french-minimal-2-033-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

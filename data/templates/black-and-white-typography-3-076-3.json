@@ -1,0 +1,231 @@
+{
+  "id": "d5e51f19-d593-567e-8470-5e4cc528c8a3",
+  "slug": "black-and-white-typography-3-076-3",
+  "name": {
+    "zh": "黑白大字极简 · 3",
+    "ko": "블랙 화이트 타이포 · 3",
+    "en": "Black & White Typography · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "white"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:51.692Z",
+  "updatedAt": "2026-11-23T12:30:35.302Z",
+  "series": "p076",
+  "layouts": [
+    {
+      "id": "p076-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/black-and-white-typography-3-076-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 645,
+          "y": 40,
+          "w": 510,
+          "h": 390,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 45,
+          "y": 45,
+          "w": 510,
+          "h": 390,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 45,
+          "y": 450,
+          "w": 510,
+          "h": 385,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 645,
+          "y": 450,
+          "w": 510,
+          "h": 390,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 645,
+          "y": 855,
+          "w": 510,
+          "h": 390,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 45,
+          "y": 860,
+          "w": 510,
+          "h": 385,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 106.8,
+          "y": 1429.8,
+          "w": 1033.2,
+          "h": 165.3,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 122.2,
+          "minSize": 61.1,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "WELCOME TO OUR WEDDING",
+          "x": 60.6,
+          "y": 1337.9,
+          "w": 518.4,
+          "h": 43,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 34.4,
+          "minSize": 17.2,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-4",
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 154.4,
+          "y": 1693.1,
+          "w": 381.9,
+          "h": 46.9,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 37.5,
+          "minSize": 18.8,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-5",
+          "role": "custom",
+          "text": "WELCOME TO OUR WEDDING",
+          "x": 621.6,
+          "y": 1337.3,
+          "w": 518.4,
+          "h": 43,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 34.4,
+          "minSize": 17.2,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-8",
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 754.4,
+          "y": 1693.1,
+          "w": 381.9,
+          "h": 46.9,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 37.5,
+          "minSize": 18.8,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/black-and-white-typography-3-076-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/black-and-white-typography-3-076-3/4x6/sample-zh.webp",
+          "ko": "/templates/black-and-white-typography-3-076-3/4x6/sample-ko.webp",
+          "en": "/templates/black-and-white-typography-3-076-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/black-and-white-typography-3-076-3/4x6/preview-zh.webp",
+          "ko": "/templates/black-and-white-typography-3-076-3/4x6/preview-ko.webp",
+          "en": "/templates/black-and-white-typography-3-076-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

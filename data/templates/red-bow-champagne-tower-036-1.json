@@ -1,0 +1,183 @@
+{
+  "id": "14d611d3-115c-5c00-80a8-a163f5d7ff47",
+  "slug": "red-bow-champagne-tower-036-1",
+  "name": {
+    "zh": "红色蝴蝶结香槟塔",
+    "ko": "레드 리본 샴페인 타워",
+    "en": "Red Bow Champagne Tower"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:48.692Z",
+  "updatedAt": "2026-11-23T12:30:35.200Z",
+  "downloads": 0,
+  "series": "p036",
+  "layouts": [
+    {
+      "id": "p036-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-bow-champagne-tower-036-1/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 72,
+          "y": 56,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 72,
+          "y": 432,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 648,
+          "y": 480,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 72,
+          "y": 800,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 648,
+          "y": 848,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 648,
+          "y": 1224,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-x1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 640.5,
+          "y": 1675.5,
+          "w": 258,
+          "h": 64.5,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 56.1,
+          "minSize": 25.2,
+          "color": "#A84E4E",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x2",
+          "role": "names",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 620,
+          "y": 1560,
+          "w": 520,
+          "h": 112.5,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 47,
+          "minSize": 34.4,
+          "color": "#AD4E51",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x3",
+          "role": "names",
+          "text": "{{groom|initial}}{{bride|initial}}",
+          "x": 436,
+          "y": 696.4,
+          "w": 154,
+          "h": 182.2,
+          "rotation": 0,
+          "font": {
+            "family": "Playfair Display",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 700
+          },
+          "size": 121.5,
+          "minSize": 54.7,
+          "color": "#BD7A74",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-bow-champagne-tower-036-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-bow-champagne-tower-036-1/4x6/sample-zh.webp",
+          "ko": "/templates/red-bow-champagne-tower-036-1/4x6/sample-ko.webp",
+          "en": "/templates/red-bow-champagne-tower-036-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-bow-champagne-tower-036-1/4x6/preview-zh.webp",
+          "ko": "/templates/red-bow-champagne-tower-036-1/4x6/preview-ko.webp",
+          "en": "/templates/red-bow-champagne-tower-036-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

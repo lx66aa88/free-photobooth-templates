@@ -1,0 +1,107 @@
+{
+  "id": "9db6ba41-e7f5-5bf3-927e-a771585c688d",
+  "slug": "pink-floral-098-1",
+  "name": {
+    "zh": "粉色花影",
+    "ko": "핑크 플라워",
+    "en": "Pink Floral"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:32.692Z",
+  "updatedAt": "2026-11-23T12:30:35.351Z",
+  "series": "p098",
+  "layouts": [
+    {
+      "id": "p098-1-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-floral-098-1/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 765.5,
+          "y": 899.5,
+          "w": 383.8,
+          "h": 30.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 22.4,
+          "minSize": 11.2,
+          "color": "#AE4048",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 345.3,
+          "y": 765.4,
+          "w": 1219.9,
+          "h": 99.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 79.4,
+          "minSize": 39.7,
+          "color": "#AE4048",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-floral-098-1/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-floral-098-1/welcome/sample-zh.webp",
+          "ko": "/templates/pink-floral-098-1/welcome/sample-ko.webp",
+          "en": "/templates/pink-floral-098-1/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-floral-098-1/welcome/preview-zh.webp",
+          "ko": "/templates/pink-floral-098-1/welcome/preview-ko.webp",
+          "en": "/templates/pink-floral-098-1/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

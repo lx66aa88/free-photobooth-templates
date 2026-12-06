@@ -1,0 +1,119 @@
+{
+  "id": "739bbee8-b122-5297-bbb5-29555d9b51eb",
+  "slug": "black-gold-marble-118-1",
+  "name": {
+    "zh": "黑金大理石",
+    "ko": "블랙 골드 마블",
+    "en": "Black Gold Marble"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "gold",
+    "black"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:08.692Z",
+  "updatedAt": "2026-11-23T12:30:35.408Z",
+  "downloads": 0,
+  "series": "p118",
+  "layouts": [
+    {
+      "id": "p118-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/black-gold-marble-118-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 56,
+          "y": 88,
+          "w": 1304,
+          "h": 1024,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-x1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1419,
+          "y": 891.1,
+          "w": 321,
+          "h": 45.9,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 30.6,
+          "minSize": 13.8,
+          "color": "#FFFFFF",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x2",
+          "role": "names",
+          "text": "{{groom}}\n&\n{{bride}}",
+          "x": 1360,
+          "y": 469.5,
+          "w": 380,
+          "h": 389,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 99.7,
+          "minSize": 44.9,
+          "color": "#FFFFFF",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/black-gold-marble-118-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/black-gold-marble-118-1/6x4/sample-zh.webp",
+          "ko": "/templates/black-gold-marble-118-1/6x4/sample-ko.webp",
+          "en": "/templates/black-gold-marble-118-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/black-gold-marble-118-1/6x4/preview-zh.webp",
+          "ko": "/templates/black-gold-marble-118-1/6x4/preview-ko.webp",
+          "en": "/templates/black-gold-marble-118-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "5f794ffb-19d6-53fb-b5a5-8449c1dbd5ed",
+  "slug": "yellow-hearts-3-085-3",
+  "name": {
+    "zh": "黄色爱心 · 3",
+    "ko": "옐로 하트 · 3",
+    "en": "Yellow Hearts · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "gold"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:17.692Z",
+  "updatedAt": "2026-11-23T12:30:35.324Z",
+  "downloads": 0,
+  "series": "p085",
+  "layouts": [
+    {
+      "id": "p085-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/yellow-hearts-3-085-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 72,
+          "y": 216,
+          "w": 480,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 640,
+          "y": 224,
+          "w": 488,
+          "h": 352,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 72,
+          "y": 608,
+          "w": 480,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 648,
+          "y": 608,
+          "w": 480,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 72,
+          "y": 1000,
+          "w": 480,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 648,
+          "y": 1000,
+          "w": 480,
+          "h": 360,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-x1",
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 352.5,
+          "y": 1377.4,
+          "w": 222,
+          "h": 33.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 22.1,
+          "minSize": 10,
+          "color": "#5C5D5B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 927,
+          "y": 1374.4,
+          "w": 213,
+          "h": 33.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 22.1,
+          "minSize": 10,
+          "color": "#5C5D5B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/yellow-hearts-3-085-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/yellow-hearts-3-085-3/4x6/sample-zh.webp",
+          "ko": "/templates/yellow-hearts-3-085-3/4x6/sample-ko.webp",
+          "en": "/templates/yellow-hearts-3-085-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/yellow-hearts-3-085-3/4x6/preview-zh.webp",
+          "ko": "/templates/yellow-hearts-3-085-3/4x6/preview-ko.webp",
+          "en": "/templates/yellow-hearts-3-085-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

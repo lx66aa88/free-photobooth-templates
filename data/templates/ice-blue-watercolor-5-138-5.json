@@ -1,0 +1,340 @@
+{
+  "id": "f70ec193-791e-5f0c-8bbd-d2fc1e944f22",
+  "slug": "ice-blue-watercolor-5-138-5",
+  "name": {
+    "zh": "冰蓝水彩 · 5",
+    "ko": "아이스 블루 수채화 · 5",
+    "en": "Ice Blue Watercolor · 5"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:29.692Z",
+  "updatedAt": "2026-11-23T12:30:35.498Z",
+  "series": "p138",
+  "layouts": [
+    {
+      "id": "p138-5-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/ice-blue-watercolor-5-138-5/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 28,
+          "y": 25,
+          "w": 700,
+          "h": 550,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 1076,
+          "y": 25,
+          "w": 700,
+          "h": 550,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 28,
+          "y": 625,
+          "w": 700,
+          "h": 550,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 1076,
+          "y": 625,
+          "w": 700,
+          "h": 550,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome to my \nwedding",
+          "x": 750.1,
+          "y": 60,
+          "w": 307.8,
+          "h": 156.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 62.5,
+          "minSize": 31.3,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "{{groom|initial}}",
+          "x": 795,
+          "y": 228.8,
+          "w": 81,
+          "h": 103.5,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 76.5,
+          "minSize": 38.3,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "&",
+          "x": 867.2,
+          "y": 267,
+          "w": 74.5,
+          "h": 69,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 51,
+          "minSize": 25.5,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-4",
+          "role": "custom",
+          "text": "{{bride|initial}}",
+          "x": 916.8,
+          "y": 244.3,
+          "w": 127.4,
+          "h": 187.5,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 150,
+          "minSize": 75,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-5",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 762.5,
+          "y": 544.3,
+          "w": 282.1,
+          "h": 34.5,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 25.5,
+          "minSize": 12.8,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-6",
+          "role": "custom",
+          "text": "Welcome to my \nwedding",
+          "x": 751.6,
+          "y": 602.4,
+          "w": 307.8,
+          "h": 156.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 62.5,
+          "minSize": 31.3,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-7",
+          "role": "custom",
+          "text": "{{groom|initial}}",
+          "x": 796.5,
+          "y": 828.8,
+          "w": 81,
+          "h": 103.5,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 76.5,
+          "minSize": 38.3,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-8",
+          "role": "custom",
+          "text": "&",
+          "x": 868.7,
+          "y": 867,
+          "w": 74.5,
+          "h": 69,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 51,
+          "minSize": 25.5,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-9",
+          "role": "custom",
+          "text": "{{bride|initial}}",
+          "x": 918.3,
+          "y": 844.3,
+          "w": 127.4,
+          "h": 187.5,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 150,
+          "minSize": 75,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-10",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 764,
+          "y": 1105.5,
+          "w": 282.1,
+          "h": 34.5,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 25.5,
+          "minSize": 12.8,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/ice-blue-watercolor-5-138-5/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/ice-blue-watercolor-5-138-5/6x4/sample-zh.webp",
+          "ko": "/templates/ice-blue-watercolor-5-138-5/6x4/sample-ko.webp",
+          "en": "/templates/ice-blue-watercolor-5-138-5/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/ice-blue-watercolor-5-138-5/6x4/preview-zh.webp",
+          "ko": "/templates/ice-blue-watercolor-5-138-5/6x4/preview-ko.webp",
+          "en": "/templates/ice-blue-watercolor-5-138-5/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "f99c61ac-0a8c-53be-848b-f6f9a4ec3db9",
+  "slug": "retro-chinese-2-088-2",
+  "name": {
+    "zh": "复古中式 · 2",
+    "ko": "레트로 중국풍 · 2",
+    "en": "Retro Chinese · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "chinese-festive",
+    "vintage"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:06.692Z",
+  "updatedAt": "2026-11-23T12:30:35.331Z",
+  "downloads": 0,
+  "series": "p088",
+  "layouts": [
+    {
+      "id": "p088-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/retro-chinese-2-088-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 96,
+          "y": 112,
+          "w": 1008,
+          "h": 600,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 96,
+          "y": 752,
+          "w": 1008,
+          "h": 608,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-x1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 785.4,
+          "y": 1384.4,
+          "w": 175.2,
+          "h": 33.1,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 22.1,
+          "minSize": 10,
+          "color": "#83504A",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 106.7,
+          "y": 1420.5,
+          "w": 996.6,
+          "h": 319.5,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 255,
+          "minSize": 128.1,
+          "color": "#692D2A",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/retro-chinese-2-088-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/retro-chinese-2-088-2/4x6/sample-zh.webp",
+          "ko": "/templates/retro-chinese-2-088-2/4x6/sample-ko.webp",
+          "en": "/templates/retro-chinese-2-088-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/retro-chinese-2-088-2/4x6/preview-zh.webp",
+          "ko": "/templates/retro-chinese-2-088-2/4x6/preview-ko.webp",
+          "en": "/templates/retro-chinese-2-088-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

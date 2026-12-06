@@ -1,0 +1,118 @@
+{
+  "id": "2bd5e08d-d80b-5dbc-9d96-56f79c99a051",
+  "slug": "couple-with-cat-and-dog-3-124-3",
+  "name": {
+    "zh": "新人与猫狗 · 3",
+    "ko": "커플과 고양이 강아지 · 3",
+    "en": "Couple with Cat & Dog · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:35.692Z",
+  "updatedAt": "2026-11-23T12:30:35.462Z",
+  "downloads": 0,
+  "series": "p124",
+  "layouts": [
+    {
+      "id": "p124-3-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/couple-with-cat-and-dog-3-124-3/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 56,
+          "y": 40,
+          "w": 1688,
+          "h": 944,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 819.3,
+          "y": 1060.2,
+          "w": 140.4,
+          "h": 38.5,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 25.7,
+          "minSize": 11.5,
+          "color": "#765758",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 797.3,
+          "y": 1101.7,
+          "w": 188.4,
+          "h": 38.3,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 25.5,
+          "minSize": 11.5,
+          "color": "#765758",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/couple-with-cat-and-dog-3-124-3/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/couple-with-cat-and-dog-3-124-3/6x4/sample-zh.webp",
+          "ko": "/templates/couple-with-cat-and-dog-3-124-3/6x4/sample-ko.webp",
+          "en": "/templates/couple-with-cat-and-dog-3-124-3/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/couple-with-cat-and-dog-3-124-3/6x4/preview-zh.webp",
+          "ko": "/templates/couple-with-cat-and-dog-3-124-3/6x4/preview-ko.webp",
+          "en": "/templates/couple-with-cat-and-dog-3-124-3/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

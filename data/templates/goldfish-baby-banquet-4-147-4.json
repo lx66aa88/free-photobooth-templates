@@ -1,0 +1,107 @@
+{
+  "id": "a648964c-043d-549c-83d4-b4edfc508cec",
+  "slug": "goldfish-baby-banquet-4-147-4",
+  "name": {
+    "zh": "小金鱼宝宝宴 · 4",
+    "ko": "금붕어 아기 잔치 · 4",
+    "en": "Goldfish Baby Banquet · 4"
+  },
+  "category": "first-birthday",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "gold"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:23:53.692Z",
+  "updatedAt": "2026-11-23T12:30:35.519Z",
+  "series": "p147",
+  "layouts": [
+    {
+      "id": "p147-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/goldfish-baby-banquet-4-147-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1181.1,
+          "y": 944,
+          "w": 290.6,
+          "h": 40,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 32,
+          "minSize": 16,
+          "color": "#7B2B42",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-3",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 941.1,
+          "y": 797,
+          "w": 774.7,
+          "h": 138.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 110.7,
+          "minSize": 55.3,
+          "color": "#7B2B42",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/goldfish-baby-banquet-4-147-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/goldfish-baby-banquet-4-147-4/welcome/sample-zh.webp",
+          "ko": "/templates/goldfish-baby-banquet-4-147-4/welcome/sample-ko.webp",
+          "en": "/templates/goldfish-baby-banquet-4-147-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/goldfish-baby-banquet-4-147-4/welcome/preview-zh.webp",
+          "ko": "/templates/goldfish-baby-banquet-4-147-4/welcome/preview-ko.webp",
+          "en": "/templates/goldfish-baby-banquet-4-147-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

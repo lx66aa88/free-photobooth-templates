@@ -1,0 +1,107 @@
+{
+  "id": "98448e57-6867-55ca-8699-4b9dc16b4943",
+  "slug": "soft-floral-border-129-1",
+  "name": {
+    "zh": "淡雅花边",
+    "ko": "은은한 플라워",
+    "en": "Soft Floral Border"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:10.692Z",
+  "updatedAt": "2026-11-23T12:30:35.474Z",
+  "series": "p129",
+  "layouts": [
+    {
+      "id": "p129-1-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/soft-floral-border-129-1/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 517,
+          "y": 362.8,
+          "w": 1243.6,
+          "h": 240.4,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 177.7,
+          "minSize": 88.8,
+          "color": "#000000",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 780.5,
+          "y": 620.9,
+          "w": 466.7,
+          "h": 86.3,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 39.6,
+          "minSize": 19.8,
+          "color": "#000000",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/soft-floral-border-129-1/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/soft-floral-border-129-1/welcome/sample-zh.webp",
+          "ko": "/templates/soft-floral-border-129-1/welcome/sample-ko.webp",
+          "en": "/templates/soft-floral-border-129-1/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/soft-floral-border-129-1/welcome/preview-zh.webp",
+          "ko": "/templates/soft-floral-border-129-1/welcome/preview-ko.webp",
+          "en": "/templates/soft-floral-border-129-1/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

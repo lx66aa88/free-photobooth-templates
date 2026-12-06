@@ -1,0 +1,209 @@
+{
+  "id": "4ec8bf1d-f37b-525c-aa96-59243e29a93a",
+  "slug": "vintage-gold-line-3-101-3",
+  "name": {
+    "zh": "复古金线 · 3",
+    "ko": "빈티지 골드 라인 · 3",
+    "en": "Vintage Gold Line · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "vintage",
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:18.692Z",
+  "updatedAt": "2026-11-23T12:30:35.358Z",
+  "downloads": 0,
+  "series": "p101",
+  "layouts": [
+    {
+      "id": "p101-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/vintage-gold-line-3-101-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 72,
+          "y": 168,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 632,
+          "y": 168,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 72,
+          "y": 536,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 632,
+          "y": 536,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 72,
+          "y": 904,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 632,
+          "y": 904,
+          "w": 496,
+          "h": 336,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 172.3,
+          "y": 1594.7,
+          "w": 284.4,
+          "h": 113.5,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 75.6,
+          "minSize": 34,
+          "color": "#83847F",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 223.1,
+          "y": 1717,
+          "w": 202.8,
+          "h": 23,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 15.3,
+          "minSize": 10,
+          "color": "#9C9488",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x3",
+          "role": "names",
+          "text": "{{groom|initial}}{{bride|initial}}",
+          "x": 748.9,
+          "y": 1588.4,
+          "w": 278.2,
+          "h": 120.2,
+          "rotation": 0,
+          "font": {
+            "family": "Playfair Display",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 700
+          },
+          "size": 80.1,
+          "minSize": 36,
+          "color": "#7E8176",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 787.8,
+          "y": 1713.2,
+          "w": 206.4,
+          "h": 26.8,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 17.8,
+          "minSize": 10,
+          "color": "#9F9688",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/vintage-gold-line-3-101-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/vintage-gold-line-3-101-3/4x6/sample-zh.webp",
+          "ko": "/templates/vintage-gold-line-3-101-3/4x6/sample-ko.webp",
+          "en": "/templates/vintage-gold-line-3-101-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/vintage-gold-line-3-101-3/4x6/preview-zh.webp",
+          "ko": "/templates/vintage-gold-line-3-101-3/4x6/preview-ko.webp",
+          "en": "/templates/vintage-gold-line-3-101-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

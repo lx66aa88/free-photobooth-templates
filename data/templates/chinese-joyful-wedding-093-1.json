@@ -1,0 +1,65 @@
+{
+  "id": "8ea55042-749c-5b92-873c-04f2e4c2fcd6",
+  "slug": "chinese-joyful-wedding-093-1",
+  "name": {
+    "zh": "中式吾家有喜",
+    "ko": "중국풍 경사",
+    "en": "Chinese Joyful Wedding"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "chinese-festive"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:50.692Z",
+  "updatedAt": "2026-11-23T12:30:35.340Z",
+  "series": "p093",
+  "layouts": [
+    {
+      "id": "p093-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/chinese-joyful-wedding-093-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 136,
+          "y": 120,
+          "w": 1328,
+          "h": 960,
+          "rotation": 0
+        }
+      ],
+      "texts": [],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/chinese-joyful-wedding-093-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/chinese-joyful-wedding-093-1/6x4/sample-zh.webp",
+          "ko": "/templates/chinese-joyful-wedding-093-1/6x4/sample-ko.webp",
+          "en": "/templates/chinese-joyful-wedding-093-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/chinese-joyful-wedding-093-1/6x4/preview-zh.webp",
+          "ko": "/templates/chinese-joyful-wedding-093-1/6x4/preview-ko.webp",
+          "en": "/templates/chinese-joyful-wedding-093-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

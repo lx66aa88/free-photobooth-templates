@@ -1,0 +1,147 @@
+{
+  "id": "b69a025d-7601-5a42-b56b-49e7fa0918c2",
+  "slug": "red-french-minimal-4-033-4",
+  "name": {
+    "zh": "红色法式简约 · 4",
+    "ko": "레드 프렌치 미니멀 · 4",
+    "en": "Red French Minimal · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "french",
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:55.692Z",
+  "updatedAt": "2026-11-23T12:30:35.195Z",
+  "series": "p033",
+  "layouts": [
+    {
+      "id": "p033-4-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-french-minimal-4-033-4/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 774,
+          "y": 87,
+          "w": 924,
+          "h": 616,
+          "rotation": 0,
+          "frame": {
+            "color": "#FFFFFF",
+            "width": 14,
+            "radius": 6
+          }
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "WELCOME",
+          "x": 1114,
+          "y": 754,
+          "w": 244,
+          "h": 44,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 33,
+          "minSize": 16,
+          "color": "#861B20",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "to our wedding",
+          "x": 1152,
+          "y": 811,
+          "w": 166,
+          "h": 21,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 17,
+          "minSize": 8,
+          "color": "#861B20",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-3",
+          "role": "date",
+          "text": "{{groom}} & {{bride}}\n{{date|dot}}",
+          "x": 1089,
+          "y": 1052,
+          "w": 294,
+          "h": 88,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 32,
+          "minSize": 16,
+          "color": "#7A171C",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-french-minimal-4-033-4/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-french-minimal-4-033-4/6x4/sample-zh.webp",
+          "ko": "/templates/red-french-minimal-4-033-4/6x4/sample-ko.webp",
+          "en": "/templates/red-french-minimal-4-033-4/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-french-minimal-4-033-4/6x4/preview-zh.webp",
+          "ko": "/templates/red-french-minimal-4-033-4/6x4/preview-ko.webp",
+          "en": "/templates/red-french-minimal-4-033-4/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

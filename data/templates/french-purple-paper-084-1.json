@@ -1,0 +1,144 @@
+{
+  "id": "e9ce7033-ede4-53ef-a02c-d2cd940e10f1",
+  "slug": "french-purple-paper-084-1",
+  "name": {
+    "zh": "法式紫色纸纹",
+    "ko": "프렌치 퍼플 페이퍼",
+    "en": "French Purple Paper"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "french",
+    "minimal"
+  ],
+  "colors": [
+    "purple"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:22.692Z",
+  "updatedAt": "2026-11-23T12:30:35.321Z",
+  "downloads": 0,
+  "series": "p084",
+  "layouts": [
+    {
+      "id": "p084-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/french-purple-paper-084-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 88,
+          "y": 136,
+          "w": 1232,
+          "h": 896,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome to our wedding",
+          "x": 310,
+          "y": 60,
+          "w": 840.2,
+          "h": 116,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 92.8,
+          "minSize": 46.4,
+          "color": "#A677D4",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1458.2,
+          "y": 448,
+          "w": 201.7,
+          "h": 36,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 28.8,
+          "minSize": 14.4,
+          "color": "#A677D4",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}}\n&\n{{bride}}",
+          "x": 1391,
+          "y": 253.3,
+          "w": 349,
+          "h": 133.4,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 34.2,
+          "minSize": 15.4,
+          "color": "#B289D9",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/french-purple-paper-084-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/french-purple-paper-084-1/6x4/sample-zh.webp",
+          "ko": "/templates/french-purple-paper-084-1/6x4/sample-ko.webp",
+          "en": "/templates/french-purple-paper-084-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/french-purple-paper-084-1/6x4/preview-zh.webp",
+          "ko": "/templates/french-purple-paper-084-1/6x4/preview-ko.webp",
+          "en": "/templates/french-purple-paper-084-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "1aaf1cd7-3734-5105-a183-ea755e89d9b1",
+  "slug": "santa-christmas-048-1",
+  "name": {
+    "zh": "红绿圣诞老人",
+    "ko": "산타 크리스마스",
+    "en": "Santa Christmas"
+  },
+  "category": "holiday",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:17.692Z",
+  "updatedAt": "2026-11-23T12:30:35.220Z",
+  "series": "p048",
+  "layouts": [
+    {
+      "id": "p048-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/santa-christmas-048-1/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 632,
+          "y": 48,
+          "w": 512,
+          "h": 368,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 48,
+          "y": 56,
+          "w": 512,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 56,
+          "y": 456,
+          "w": 512,
+          "h": 368,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 640,
+          "y": 456,
+          "w": 512,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 640,
+          "y": 856,
+          "w": 512,
+          "h": 368,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 56,
+          "y": 864,
+          "w": 512,
+          "h": 360,
+          "rotation": 0
+        }
+      ],
+      "texts": [],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/santa-christmas-048-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/santa-christmas-048-1/4x6/sample-zh.webp",
+          "ko": "/templates/santa-christmas-048-1/4x6/sample-ko.webp",
+          "en": "/templates/santa-christmas-048-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/santa-christmas-048-1/4x6/preview-zh.webp",
+          "ko": "/templates/santa-christmas-048-1/4x6/preview-ko.webp",
+          "en": "/templates/santa-christmas-048-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

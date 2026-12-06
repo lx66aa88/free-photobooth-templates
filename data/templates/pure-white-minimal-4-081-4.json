@@ -1,0 +1,107 @@
+{
+  "id": "cd640043-aa0a-5625-9b3c-b5feb8293c75",
+  "slug": "pure-white-minimal-4-081-4",
+  "name": {
+    "zh": "纯白极简 · 4",
+    "ko": "퓨어 화이트 미니멀 · 4",
+    "en": "Pure White Minimal · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "white"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:30.692Z",
+  "updatedAt": "2026-11-23T12:30:35.317Z",
+  "series": "p081",
+  "layouts": [
+    {
+      "id": "p081-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pure-white-minimal-4-081-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 818.1,
+          "y": 653.8,
+          "w": 393.4,
+          "h": 30.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 22.4,
+          "minSize": 11.2,
+          "color": "#CF0000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 318.7,
+          "y": 428.6,
+          "w": 1404.9,
+          "h": 114.9,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 91.9,
+          "minSize": 46,
+          "color": "#CF0000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pure-white-minimal-4-081-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/pure-white-minimal-4-081-4/welcome/sample-zh.webp",
+          "ko": "/templates/pure-white-minimal-4-081-4/welcome/sample-ko.webp",
+          "en": "/templates/pure-white-minimal-4-081-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pure-white-minimal-4-081-4/welcome/preview-zh.webp",
+          "ko": "/templates/pure-white-minimal-4-081-4/welcome/preview-ko.webp",
+          "en": "/templates/pure-white-minimal-4-081-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

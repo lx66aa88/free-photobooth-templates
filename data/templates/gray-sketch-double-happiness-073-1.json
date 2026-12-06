@@ -1,0 +1,118 @@
+{
+  "id": "7cff9c1e-fb6c-5e0b-86d5-0385b850f825",
+  "slug": "gray-sketch-double-happiness-073-1",
+  "name": {
+    "zh": "灰色手绘囍字",
+    "ko": "그레이 손그림 쌍희",
+    "en": "Gray Sketch Double Happiness"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "chinese-festive"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:02.692Z",
+  "updatedAt": "2026-11-23T12:30:35.296Z",
+  "downloads": 0,
+  "series": "p073",
+  "layouts": [
+    {
+      "id": "p073-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/gray-sketch-double-happiness-073-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 96,
+          "y": 120,
+          "w": 1344,
+          "h": 864,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1440,
+          "y": 379.4,
+          "w": 300,
+          "h": 91.2,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 60.8,
+          "minSize": 27.4,
+          "color": "#191817",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1481,
+          "y": 477.6,
+          "w": 259,
+          "h": 49.7,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 33.2,
+          "minSize": 14.9,
+          "color": "#3E3B38",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/gray-sketch-double-happiness-073-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/gray-sketch-double-happiness-073-1/6x4/sample-zh.webp",
+          "ko": "/templates/gray-sketch-double-happiness-073-1/6x4/sample-ko.webp",
+          "en": "/templates/gray-sketch-double-happiness-073-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/gray-sketch-double-happiness-073-1/6x4/preview-zh.webp",
+          "ko": "/templates/gray-sketch-double-happiness-073-1/6x4/preview-ko.webp",
+          "en": "/templates/gray-sketch-double-happiness-073-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

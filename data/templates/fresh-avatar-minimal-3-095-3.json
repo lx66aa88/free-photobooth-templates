@@ -1,0 +1,116 @@
+{
+  "id": "7bf83636-8c67-5fe2-ae81-cbce835b9e84",
+  "slug": "fresh-avatar-minimal-3-095-3",
+  "name": {
+    "zh": "清新头像简约 · 3",
+    "ko": "산뜻한 아바타 미니멀 · 3",
+    "en": "Fresh Avatar Minimal · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:41.692Z",
+  "updatedAt": "2026-11-23T12:30:35.346Z",
+  "series": "p095",
+  "layouts": [
+    {
+      "id": "p095-3-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/fresh-avatar-minimal-3-095-3/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 64,
+          "y": 56,
+          "w": 1288,
+          "h": 1072,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "{{groom}}\n&\n{{bride}}",
+          "x": 1305.8,
+          "y": 921.8,
+          "w": 434.2,
+          "h": 64.4,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 15.9,
+          "minSize": 8,
+          "color": "#603216",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1469,
+          "y": 1007.9,
+          "w": 234,
+          "h": 32.2,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 7.9,
+          "minSize": 7.9,
+          "color": "#603216",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/fresh-avatar-minimal-3-095-3/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/fresh-avatar-minimal-3-095-3/6x4/sample-zh.webp",
+          "ko": "/templates/fresh-avatar-minimal-3-095-3/6x4/sample-ko.webp",
+          "en": "/templates/fresh-avatar-minimal-3-095-3/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/fresh-avatar-minimal-3-095-3/6x4/preview-zh.webp",
+          "ko": "/templates/fresh-avatar-minimal-3-095-3/6x4/preview-ko.webp",
+          "en": "/templates/fresh-avatar-minimal-3-095-3/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "71cf5c5c-30e3-55d4-b879-ef69eafecf07",
+  "slug": "white-minimal-sports-car-082-1",
+  "name": {
+    "zh": "白色简约跑车",
+    "ko": "화이트 미니멀 스포츠카",
+    "en": "White Minimal Sports Car"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "white"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:29.692Z",
+  "updatedAt": "2026-11-23T12:30:35.317Z",
+  "series": "p082",
+  "layouts": [
+    {
+      "id": "p082-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/white-minimal-sports-car-082-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 76,
+          "y": 136,
+          "w": 1163,
+          "h": 937,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "{{date|year}}",
+          "x": 1478.5,
+          "y": 431.8,
+          "w": 47.6,
+          "h": 18.8,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 13.9,
+          "minSize": 8,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1320,
+          "y": 364.7,
+          "w": 363.4,
+          "h": 64.9,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 51.9,
+          "minSize": 26,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "{{groom|initial}} & {{bride|initial}}",
+          "x": 1331.4,
+          "y": 208.1,
+          "w": 314,
+          "h": 136.3,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 109,
+          "minSize": 40,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/white-minimal-sports-car-082-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/white-minimal-sports-car-082-1/6x4/sample-zh.webp",
+          "ko": "/templates/white-minimal-sports-car-082-1/6x4/sample-ko.webp",
+          "en": "/templates/white-minimal-sports-car-082-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/white-minimal-sports-car-082-1/6x4/preview-zh.webp",
+          "ko": "/templates/white-minimal-sports-car-082-1/6x4/preview-ko.webp",
+          "en": "/templates/white-minimal-sports-car-082-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

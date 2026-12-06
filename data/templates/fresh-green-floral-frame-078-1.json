@@ -1,0 +1,118 @@
+{
+  "id": "3faeb747-327b-5f9a-8d81-7a786d51cacb",
+  "slug": "fresh-green-floral-frame-078-1",
+  "name": {
+    "zh": "嫩绿花框",
+    "ko": "연두 플로럴 프레임",
+    "en": "Fresh Green Floral Frame"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "green"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:45.692Z",
+  "updatedAt": "2026-11-23T12:30:35.306Z",
+  "downloads": 0,
+  "series": "p078",
+  "layouts": [
+    {
+      "id": "p078-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/fresh-green-floral-frame-078-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 136,
+          "y": 136,
+          "w": 1096,
+          "h": 920,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} &\n{{bride}}",
+          "x": 1240,
+          "y": 455.5,
+          "w": 473,
+          "h": 218,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 80.8,
+          "minSize": 36.3,
+          "color": "#819563",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 1279.9,
+          "y": 690,
+          "w": 361.2,
+          "h": 65,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 43.4,
+          "minSize": 19.5,
+          "color": "#7C905D",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/fresh-green-floral-frame-078-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/fresh-green-floral-frame-078-1/6x4/sample-zh.webp",
+          "ko": "/templates/fresh-green-floral-frame-078-1/6x4/sample-ko.webp",
+          "en": "/templates/fresh-green-floral-frame-078-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/fresh-green-floral-frame-078-1/6x4/preview-zh.webp",
+          "ko": "/templates/fresh-green-floral-frame-078-1/6x4/preview-ko.webp",
+          "en": "/templates/fresh-green-floral-frame-078-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

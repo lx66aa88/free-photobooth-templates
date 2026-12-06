@@ -1,0 +1,346 @@
+{
+  "id": "6b1c44dd-215c-5aea-be1f-b2f0b62656a1",
+  "slug": "scrapbook-graduation-mint",
+  "name": {
+    "zh": "薄荷手账 · 毕业",
+    "ko": "민트 다꾸 · 졸업",
+    "en": "Mint Scrapbook · Graduation"
+  },
+  "category": "graduation",
+  "styleTags": [
+    "scrapbook"
+  ],
+  "colors": [
+    "green",
+    "blue"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "sample-generator",
+  "status": "published",
+  "createdAt": "2026-10-26T21:00:00.000Z",
+  "updatedAt": "2026-10-26T21:00:00.000Z",
+  "layouts": [
+    {
+      "id": "scrapbook-graduation-mint-2x6",
+      "size": "2x6",
+      "canvas": {
+        "width": 600,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/scrapbook-graduation-mint/2x6/background.svg"
+      },
+      "overlay": {
+        "src": "/templates/scrapbook-graduation-mint/2x6/overlay.svg"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 80,
+          "y": 80,
+          "w": 440,
+          "h": 320,
+          "rotation": -3,
+          "frame": {
+            "color": "#FFFFFF",
+            "width": 16,
+            "radius": 2
+          }
+        },
+        {
+          "id": "photo-2",
+          "x": 80,
+          "y": 470,
+          "w": 440,
+          "h": 320,
+          "rotation": 2.5,
+          "frame": {
+            "color": "#FFFFFF",
+            "width": 16,
+            "radius": 2
+          }
+        },
+        {
+          "id": "photo-3",
+          "x": 80,
+          "y": 860,
+          "w": 440,
+          "h": 320,
+          "rotation": -2,
+          "frame": {
+            "color": "#FFFFFF",
+            "width": 16,
+            "radius": 2
+          }
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 53,
+          "role": "names",
+          "text": "{{name}}",
+          "x": 70,
+          "y": 1270,
+          "w": 460,
+          "h": 140,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "Ma Shan Zheng"
+            ],
+            "weight": 600
+          },
+          "size": 96,
+          "color": "#2E4752",
+          "maxLines": 2,
+          "lineHeight": 0.95
+        },
+        {
+          "id": "message-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 28,
+          "role": "message",
+          "text": "{{message}}",
+          "x": 70,
+          "y": 1420,
+          "w": 460,
+          "h": 110,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "Ma Shan Zheng"
+            ],
+            "weight": 600
+          },
+          "size": 50,
+          "color": "#5E9FB3",
+          "maxLines": 2,
+          "lineHeight": 1
+        },
+        {
+          "id": "date-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 22,
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 70,
+          "y": 1540,
+          "w": 460,
+          "h": 56,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "Ma Shan Zheng"
+            ],
+            "weight": 600
+          },
+          "size": 40,
+          "color": "#6E8790"
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/scrapbook-graduation-mint/2x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/scrapbook-graduation-mint/2x6/sample-zh.webp",
+          "ko": "/templates/scrapbook-graduation-mint/2x6/sample-ko.webp",
+          "en": "/templates/scrapbook-graduation-mint/2x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/scrapbook-graduation-mint/2x6/preview-zh.webp",
+          "ko": "/templates/scrapbook-graduation-mint/2x6/preview-ko.webp",
+          "en": "/templates/scrapbook-graduation-mint/2x6/preview-en.webp"
+        }
+      }
+    },
+    {
+      "id": "scrapbook-graduation-mint-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/scrapbook-graduation-mint/4x6/background.svg"
+      },
+      "overlay": {
+        "src": "/templates/scrapbook-graduation-mint/4x6/overlay.svg"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 100,
+          "y": 90,
+          "w": 1000,
+          "h": 600,
+          "rotation": -1.5,
+          "frame": {
+            "color": "#FFFFFF",
+            "width": 16,
+            "radius": 2
+          }
+        },
+        {
+          "id": "photo-2",
+          "x": 100,
+          "y": 770,
+          "w": 480,
+          "h": 360,
+          "rotation": 2.5,
+          "frame": {
+            "color": "#FFFFFF",
+            "width": 16,
+            "radius": 2
+          }
+        },
+        {
+          "id": "photo-3",
+          "x": 620,
+          "y": 790,
+          "w": 480,
+          "h": 360,
+          "rotation": -2,
+          "frame": {
+            "color": "#FFFFFF",
+            "width": 16,
+            "radius": 2
+          }
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 72,
+          "role": "names",
+          "text": "{{name}}",
+          "x": 200,
+          "y": 1200,
+          "w": 800,
+          "h": 160,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "Ma Shan Zheng"
+            ],
+            "weight": 600
+          },
+          "size": 130,
+          "color": "#2E4752",
+          "maxLines": 2,
+          "lineHeight": 0.95
+        },
+        {
+          "id": "message-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 35,
+          "role": "message",
+          "text": "{{message}}",
+          "x": 100,
+          "y": 1370,
+          "w": 1000,
+          "h": 120,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "Ma Shan Zheng"
+            ],
+            "weight": 600
+          },
+          "size": 64,
+          "color": "#5E9FB3",
+          "maxLines": 2,
+          "lineHeight": 1
+        },
+        {
+          "id": "date-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 26,
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 100,
+          "y": 1500,
+          "w": 1000,
+          "h": 60,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "Ma Shan Zheng"
+            ],
+            "weight": 600
+          },
+          "size": 48,
+          "color": "#6E8790"
+        },
+        {
+          "id": "studio-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 12,
+          "role": "studio",
+          "text": "{{studio}}",
+          "x": 100,
+          "y": 1680,
+          "w": 1000,
+          "h": 40,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 300
+          },
+          "size": 22,
+          "color": "#6E8790",
+          "letterSpacing": 150,
+          "uppercase": true
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/scrapbook-graduation-mint/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/scrapbook-graduation-mint/4x6/sample-zh.webp",
+          "ko": "/templates/scrapbook-graduation-mint/4x6/sample-ko.webp",
+          "en": "/templates/scrapbook-graduation-mint/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/scrapbook-graduation-mint/4x6/preview-zh.webp",
+          "ko": "/templates/scrapbook-graduation-mint/4x6/preview-ko.webp",
+          "en": "/templates/scrapbook-graduation-mint/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

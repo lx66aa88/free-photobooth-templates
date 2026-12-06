@@ -1,0 +1,278 @@
+{
+  "id": "ff4d34a3-969e-5206-95f2-47744dcb6879",
+  "slug": "vintage-wedding-forest",
+  "name": {
+    "zh": "墨绿典藏 · 婚礼",
+    "ko": "포레스트 골드 · 웨딩",
+    "en": "Forest Gold · Wedding"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "vintage"
+  ],
+  "colors": [
+    "green",
+    "gold"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "sample-generator",
+  "status": "published",
+  "createdAt": "2026-11-09T09:00:00.000Z",
+  "updatedAt": "2026-11-09T09:00:00.000Z",
+  "layouts": [
+    {
+      "id": "vintage-wedding-forest-2x6",
+      "size": "2x6",
+      "canvas": {
+        "width": 600,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/vintage-wedding-forest/2x6/background.svg"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 80,
+          "y": 100,
+          "w": 440,
+          "h": 330,
+          "rotation": 0,
+          "frame": {
+            "color": "#C8A55A",
+            "width": 6,
+            "radius": 0
+          }
+        },
+        {
+          "id": "photo-2",
+          "x": 80,
+          "y": 460,
+          "w": 440,
+          "h": 330,
+          "rotation": 0,
+          "frame": {
+            "color": "#C8A55A",
+            "width": 6,
+            "radius": 0
+          }
+        },
+        {
+          "id": "photo-3",
+          "x": 80,
+          "y": 820,
+          "w": 440,
+          "h": 330,
+          "rotation": 0,
+          "frame": {
+            "color": "#C8A55A",
+            "width": 6,
+            "radius": 0
+          }
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 51,
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 70,
+          "y": 1210,
+          "w": 460,
+          "h": 200,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 92,
+          "color": "#F1E6D2",
+          "maxLines": 2,
+          "lineHeight": 1
+        },
+        {
+          "id": "date-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 15,
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 70,
+          "y": 1470,
+          "w": 460,
+          "h": 50,
+          "font": {
+            "family": "Playfair Display",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 28,
+          "color": "#F1E6D2",
+          "letterSpacing": 250
+        },
+        {
+          "id": "message-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 17,
+          "role": "message",
+          "text": "{{message}}",
+          "x": 70,
+          "y": 1540,
+          "w": 460,
+          "h": 90,
+          "font": {
+            "family": "Playfair Display",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 30,
+          "color": "#BFAF8E",
+          "maxLines": 2
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/vintage-wedding-forest/2x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/vintage-wedding-forest/2x6/sample-zh.webp",
+          "ko": "/templates/vintage-wedding-forest/2x6/sample-ko.webp",
+          "en": "/templates/vintage-wedding-forest/2x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/vintage-wedding-forest/2x6/preview-zh.webp",
+          "ko": "/templates/vintage-wedding-forest/2x6/preview-ko.webp",
+          "en": "/templates/vintage-wedding-forest/2x6/preview-en.webp"
+        }
+      }
+    },
+    {
+      "id": "vintage-wedding-forest-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/vintage-wedding-forest/4x6/background.svg"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 110,
+          "y": 110,
+          "w": 980,
+          "h": 600,
+          "rotation": 0,
+          "frame": {
+            "color": "#C8A55A",
+            "width": 6,
+            "radius": 0
+          }
+        },
+        {
+          "id": "photo-2",
+          "x": 110,
+          "y": 760,
+          "w": 980,
+          "h": 600,
+          "rotation": 0,
+          "frame": {
+            "color": "#C8A55A",
+            "width": 6,
+            "radius": 0
+          }
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 72,
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 110,
+          "y": 1400,
+          "w": 980,
+          "h": 180,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 130,
+          "color": "#F1E6D2",
+          "maxLines": 2,
+          "lineHeight": 1
+        },
+        {
+          "id": "date-1",
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "minSize": 18,
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 110,
+          "y": 1630,
+          "w": 980,
+          "h": 50,
+          "font": {
+            "family": "Playfair Display",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 32,
+          "color": "#F1E6D2",
+          "letterSpacing": 250
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/vintage-wedding-forest/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/vintage-wedding-forest/4x6/sample-zh.webp",
+          "ko": "/templates/vintage-wedding-forest/4x6/sample-ko.webp",
+          "en": "/templates/vintage-wedding-forest/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/vintage-wedding-forest/4x6/preview-zh.webp",
+          "ko": "/templates/vintage-wedding-forest/4x6/preview-ko.webp",
+          "en": "/templates/vintage-wedding-forest/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

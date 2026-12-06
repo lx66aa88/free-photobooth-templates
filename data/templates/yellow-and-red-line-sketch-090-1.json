@@ -1,0 +1,141 @@
+{
+  "id": "d7202311-aa68-534c-bfde-335c325cc820",
+  "slug": "yellow-and-red-line-sketch-090-1",
+  "name": {
+    "zh": "黄底红线手绘",
+    "ko": "옐로 레드 라인 손그림",
+    "en": "Yellow & Red Line Sketch"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "red",
+    "gold"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:00.692Z",
+  "updatedAt": "2026-11-23T12:30:35.334Z",
+  "series": "p090",
+  "layouts": [
+    {
+      "id": "p090-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/yellow-and-red-line-sketch-090-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 80,
+          "y": 88,
+          "w": 648,
+          "h": 424,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 1072,
+          "y": 88,
+          "w": 648,
+          "h": 424,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 80,
+          "y": 688,
+          "w": 648,
+          "h": 416,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 1072,
+          "y": 688,
+          "w": 648,
+          "h": 416,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 691.1,
+          "y": 85.8,
+          "w": 415.7,
+          "h": 148.5,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 59.4,
+          "minSize": 29.7,
+          "color": "#841214",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 762.5,
+          "y": 1063.3,
+          "w": 273,
+          "h": 29.3,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 23.5,
+          "minSize": 11.7,
+          "color": "#841214",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/yellow-and-red-line-sketch-090-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/yellow-and-red-line-sketch-090-1/6x4/sample-zh.webp",
+          "ko": "/templates/yellow-and-red-line-sketch-090-1/6x4/sample-ko.webp",
+          "en": "/templates/yellow-and-red-line-sketch-090-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/yellow-and-red-line-sketch-090-1/6x4/preview-zh.webp",
+          "ko": "/templates/yellow-and-red-line-sketch-090-1/6x4/preview-ko.webp",
+          "en": "/templates/yellow-and-red-line-sketch-090-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

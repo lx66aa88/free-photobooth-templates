@@ -1,0 +1,121 @@
+{
+  "id": "865c3abd-3e09-5bcc-9ee6-66f88985fb36",
+  "slug": "monochrome-line-couple-107-1",
+  "name": {
+    "zh": "黑白线稿新人",
+    "ko": "흑백 라인 커플",
+    "en": "Monochrome Line Couple"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:02.692Z",
+  "updatedAt": "2026-11-23T12:30:35.367Z",
+  "series": "p107",
+  "layouts": [
+    {
+      "id": "p107-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/monochrome-line-couple-107-1/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 199,
+          "y": 103,
+          "w": 802,
+          "h": 1204,
+          "rotation": 0,
+          "frame": {
+            "color": "#FFFFFF",
+            "width": 14,
+            "radius": 6
+          }
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 231.4,
+          "y": 1622.8,
+          "w": 349.1,
+          "h": 62.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 49.9,
+          "minSize": 24.9,
+          "color": "#FFFFFF",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}}\n{{bride}}",
+          "x": 178.7,
+          "y": 1455.4,
+          "w": 548.6,
+          "h": 163.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 45.4,
+          "minSize": 22.7,
+          "color": "#FFFFFF",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/monochrome-line-couple-107-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/monochrome-line-couple-107-1/4x6/sample-zh.webp",
+          "ko": "/templates/monochrome-line-couple-107-1/4x6/sample-ko.webp",
+          "en": "/templates/monochrome-line-couple-107-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/monochrome-line-couple-107-1/4x6/preview-zh.webp",
+          "ko": "/templates/monochrome-line-couple-107-1/4x6/preview-ko.webp",
+          "en": "/templates/monochrome-line-couple-107-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

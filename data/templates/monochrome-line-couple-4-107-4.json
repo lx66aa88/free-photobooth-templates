@@ -1,0 +1,109 @@
+{
+  "id": "16f62fe2-db48-5850-97e3-83934d0885fd",
+  "slug": "monochrome-line-couple-4-107-4",
+  "name": {
+    "zh": "黑白线稿新人 · 4",
+    "ko": "흑백 라인 커플 · 4",
+    "en": "Monochrome Line Couple · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:59.692Z",
+  "updatedAt": "2026-11-23T12:30:35.369Z",
+  "downloads": 0,
+  "series": "p107",
+  "layouts": [
+    {
+      "id": "p107-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/monochrome-line-couple-4-107-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "names",
+          "text": "{{groom}}    {{bride}}",
+          "x": 572.7,
+          "y": 785.6,
+          "w": 707.1,
+          "h": 78.8,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 46.1,
+          "minSize": 23,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 756.6,
+          "y": 736.3,
+          "w": 184.8,
+          "h": 34.4,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 23,
+          "minSize": 10.3,
+          "color": "#42525A",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/monochrome-line-couple-4-107-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/monochrome-line-couple-4-107-4/welcome/sample-zh.webp",
+          "ko": "/templates/monochrome-line-couple-4-107-4/welcome/sample-ko.webp",
+          "en": "/templates/monochrome-line-couple-4-107-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/monochrome-line-couple-4-107-4/welcome/preview-zh.webp",
+          "ko": "/templates/monochrome-line-couple-4-107-4/welcome/preview-ko.webp",
+          "en": "/templates/monochrome-line-couple-4-107-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

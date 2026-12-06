@@ -1,0 +1,126 @@
+{
+  "id": "7889c844-ebf2-5c1e-bd56-cb7901699efc",
+  "slug": "blue-watercolor-double-happiness-2-113-2",
+  "name": {
+    "zh": "蓝色水彩囍字 · 2",
+    "ko": "블루 수채화 쌍희 · 2",
+    "en": "Blue Watercolor Double Happiness · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:27.692Z",
+  "updatedAt": "2026-11-23T12:30:35.388Z",
+  "downloads": 0,
+  "series": "p113",
+  "layouts": [
+    {
+      "id": "p113-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/blue-watercolor-double-happiness-2-113-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 128,
+          "y": 144,
+          "w": 944,
+          "h": 560,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 128,
+          "y": 736,
+          "w": 944,
+          "h": 568,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 158.4,
+          "y": 1635.6,
+          "w": 447.2,
+          "h": 36.7,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 29.4,
+          "minSize": 14.7,
+          "color": "#194E5F",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 60,
+          "y": 1537.2,
+          "w": 660,
+          "h": 72.7,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 48.4,
+          "minSize": 21.8,
+          "color": "#50707D",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/blue-watercolor-double-happiness-2-113-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/blue-watercolor-double-happiness-2-113-2/4x6/sample-zh.webp",
+          "ko": "/templates/blue-watercolor-double-happiness-2-113-2/4x6/sample-ko.webp",
+          "en": "/templates/blue-watercolor-double-happiness-2-113-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/blue-watercolor-double-happiness-2-113-2/4x6/preview-zh.webp",
+          "ko": "/templates/blue-watercolor-double-happiness-2-113-2/4x6/preview-ko.webp",
+          "en": "/templates/blue-watercolor-double-happiness-2-113-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

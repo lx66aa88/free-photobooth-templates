@@ -1,0 +1,181 @@
+{
+  "id": "eae1182f-a48d-5ee6-987f-75ef03b0a0c0",
+  "slug": "thank-you-card-sketch-2-108-2",
+  "name": {
+    "zh": "感谢卡手绘 · 2",
+    "ko": "땡큐 카드 손그림 · 2",
+    "en": "Thank-You Card Sketch · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:54.692Z",
+  "updatedAt": "2026-11-23T12:30:35.372Z",
+  "series": "p108",
+  "layouts": [
+    {
+      "id": "p108-2-2x6",
+      "size": "2x6",
+      "canvas": {
+        "width": 600,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/thank-you-card-sketch-2-108-2/2x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 38,
+          "y": 44,
+          "w": 524,
+          "h": 351,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 38,
+          "y": 406,
+          "w": 524,
+          "h": 351,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 39,
+          "y": 767,
+          "w": 524,
+          "h": 351,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome",
+          "x": 187.9,
+          "y": 326,
+          "w": 352.1,
+          "h": 108.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 50,
+          "minSize": 25,
+          "color": "#020202",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "to our wedding",
+          "x": 187.9,
+          "y": 455.6,
+          "w": 352.1,
+          "h": 98.9,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 41.7,
+          "minSize": 20.8,
+          "color": "#020202",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-3",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 85,
+          "y": 1700.9,
+          "w": 455,
+          "h": 39.1,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 28.9,
+          "minSize": 14.5,
+          "color": "#010101",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 231,
+          "y": 1712.4,
+          "w": 179.4,
+          "h": 27.6,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 20.8,
+          "minSize": 10.4,
+          "color": "#000000",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/thank-you-card-sketch-2-108-2/2x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/thank-you-card-sketch-2-108-2/2x6/sample-zh.webp",
+          "ko": "/templates/thank-you-card-sketch-2-108-2/2x6/sample-ko.webp",
+          "en": "/templates/thank-you-card-sketch-2-108-2/2x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/thank-you-card-sketch-2-108-2/2x6/preview-zh.webp",
+          "ko": "/templates/thank-you-card-sketch-2-108-2/2x6/preview-ko.webp",
+          "en": "/templates/thank-you-card-sketch-2-108-2/2x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

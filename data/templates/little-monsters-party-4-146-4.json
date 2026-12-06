@@ -1,0 +1,108 @@
+{
+  "id": "f2484517-fe50-525c-a5b6-a08a00de2a60",
+  "slug": "little-monsters-party-4-146-4",
+  "name": {
+    "zh": "小怪兽派对 · 4",
+    "ko": "꼬마 몬스터 파티 · 4",
+    "en": "Little Monsters Party · 4"
+  },
+  "category": "birthday",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:23:57.692Z",
+  "updatedAt": "2026-11-23T12:30:35.517Z",
+  "downloads": 0,
+  "series": "p146",
+  "layouts": [
+    {
+      "id": "p146-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/little-monsters-party-4-146-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-x1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1076.2,
+          "y": 391.9,
+          "w": 273.6,
+          "h": 38.3,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 25.5,
+          "minSize": 11.5,
+          "color": "#507BB8",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x2",
+          "role": "names",
+          "text": "{{name}}'s party",
+          "x": 471.6,
+          "y": 433.2,
+          "w": 1072.8,
+          "h": 166.50000000000006,
+          "rotation": 0,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Nanum Pen Script"
+            ],
+            "weight": 400
+          },
+          "size": 133,
+          "minSize": 70.9,
+          "color": "#4A85C5",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/little-monsters-party-4-146-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/little-monsters-party-4-146-4/welcome/sample-zh.webp",
+          "ko": "/templates/little-monsters-party-4-146-4/welcome/sample-ko.webp",
+          "en": "/templates/little-monsters-party-4-146-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/little-monsters-party-4-146-4/welcome/preview-zh.webp",
+          "ko": "/templates/little-monsters-party-4-146-4/welcome/preview-ko.webp",
+          "en": "/templates/little-monsters-party-4-146-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

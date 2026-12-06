@@ -1,0 +1,192 @@
+{
+  "id": "eea7f7c9-53de-5679-98df-74d88ba7fb0d",
+  "slug": "pink-bold-welcome-109-1",
+  "name": {
+    "zh": "粉色大字欢迎",
+    "ko": "핑크 타이포 웰컴",
+    "en": "Pink Bold Welcome"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "white"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:51.692Z",
+  "updatedAt": "2026-11-23T12:30:35.374Z",
+  "downloads": 0,
+  "series": "p109",
+  "layouts": [
+    {
+      "id": "p109-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-bold-welcome-109-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 1167,
+          "y": 619,
+          "w": 604,
+          "h": 553,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 29,
+          "y": 29,
+          "w": 603,
+          "h": 553,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 1168,
+          "y": 29,
+          "w": 603,
+          "h": 553,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 28,
+          "y": 619,
+          "w": 604,
+          "h": 553,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-x1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 799.3,
+          "y": 490.5,
+          "w": 200.4,
+          "h": 42.1,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 28.1,
+          "minSize": 12.6,
+          "color": "#E82F84",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 799.3,
+          "y": 1073.9,
+          "w": 200.4,
+          "h": 38.3,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 25.5,
+          "minSize": 11.5,
+          "color": "#E82F84",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x3",
+          "role": "names",
+          "text": "{{groom}}\n&\n{{bride}}",
+          "x": 666,
+          "y": 748,
+          "w": 470,
+          "h": 293.9,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 75.4,
+          "minSize": 33.9,
+          "color": "#E03F86",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x4",
+          "role": "names",
+          "text": "{{groom}}\n&\n{{bride}}",
+          "x": 666,
+          "y": 166,
+          "w": 470,
+          "h": 293.9,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 75.4,
+          "minSize": 33.9,
+          "color": "#E03F86",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-bold-welcome-109-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-bold-welcome-109-1/6x4/sample-zh.webp",
+          "ko": "/templates/pink-bold-welcome-109-1/6x4/sample-ko.webp",
+          "en": "/templates/pink-bold-welcome-109-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-bold-welcome-109-1/6x4/preview-zh.webp",
+          "ko": "/templates/pink-bold-welcome-109-1/6x4/preview-ko.webp",
+          "en": "/templates/pink-bold-welcome-109-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "d35777f3-422e-560d-9a8e-d47bb6ddb6cb",
+  "slug": "vintage-clock-garden-115-1",
+  "name": {
+    "zh": "复古时钟花园",
+    "ko": "빈티지 시계 가든",
+    "en": "Vintage Clock Garden"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "vintage"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:20.692Z",
+  "updatedAt": "2026-11-23T12:30:35.391Z",
+  "downloads": 0,
+  "series": "p115",
+  "layouts": [
+    {
+      "id": "p115-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/vintage-clock-garden-115-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 112,
+          "y": 128,
+          "w": 1576,
+          "h": 936,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "I have promised to give my whole life's generosity to the one I love",
+          "x": 63.9,
+          "y": 1017.5,
+          "w": 1352.2,
+          "h": 69,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 45.6,
+          "minSize": 22.8,
+          "color": "#45642C",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "welcome to our wedding",
+          "x": 802.6,
+          "y": 77.3,
+          "w": 937.4,
+          "h": 121.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 89.7,
+          "minSize": 44.9,
+          "color": "#45642C",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1261.4,
+          "y": 60,
+          "w": 295.2,
+          "h": 40.1,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 34.9,
+          "minSize": 15.7,
+          "color": "#66784E",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/vintage-clock-garden-115-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/vintage-clock-garden-115-1/6x4/sample-zh.webp",
+          "ko": "/templates/vintage-clock-garden-115-1/6x4/sample-ko.webp",
+          "en": "/templates/vintage-clock-garden-115-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/vintage-clock-garden-115-1/6x4/preview-zh.webp",
+          "ko": "/templates/vintage-clock-garden-115-1/6x4/preview-ko.webp",
+          "en": "/templates/vintage-clock-garden-115-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

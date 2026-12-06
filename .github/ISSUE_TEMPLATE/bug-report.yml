@@ -1,0 +1,24 @@
+name: "🐞 Bug report · 问题反馈 · 버그 신고"
+description: "Something doesn't work or looks wrong · 有功能不能用或显示不对 · 기능이 안 되거나 화면이 이상해요"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: "Page link · 页面链接 · 페이지 주소"
+      placeholder: "https://lx66aa88.github.io/free-photobooth-templates/…"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened? · 发生了什么？ · 무슨 일이 있었나요?"
+      description: "What you did, what you expected, what you saw. Screenshots help a lot. · 做了什么、期望什么、实际看到什么，最好附截图。 · 어떻게 했고, 무엇을 기대했고, 실제로 무엇이 보였는지 적어 주세요. 스크린샷이 있으면 큰 도움이 돼요."
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: "Device and browser · 设备和浏览器 · 기기와 브라우저"
+      placeholder: "iPhone 15 Safari / Windows 11 Chrome / Galaxy S24 Samsung Internet…"

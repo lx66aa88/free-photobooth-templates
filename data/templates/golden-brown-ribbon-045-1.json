@@ -1,0 +1,149 @@
+{
+  "id": "f679d969-5aee-5a3b-8bb8-4662e544cd52",
+  "slug": "golden-brown-ribbon-045-1",
+  "name": {
+    "zh": "金棕蝴蝶结",
+    "ko": "골드 브라운 리본",
+    "en": "Golden Brown Ribbon"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "gold"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:23.692Z",
+  "updatedAt": "2026-11-23T12:30:35.216Z",
+  "series": "p045",
+  "layouts": [
+    {
+      "id": "p045-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/golden-brown-ribbon-045-1/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 96,
+          "y": 112,
+          "w": 1008,
+          "h": 520,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 96,
+          "y": 672,
+          "w": 1008,
+          "h": 512,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome to our wedding",
+          "x": 292.8,
+          "y": 60,
+          "w": 626.4,
+          "h": 65.3,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 52.2,
+          "minSize": 26.1,
+          "color": "#FFFFFF",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-4",
+          "role": "custom",
+          "text": "{{date|long}}",
+          "x": 470.4,
+          "y": 1690.6,
+          "w": 259.2,
+          "h": 49.4,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 39.6,
+          "minSize": 19.8,
+          "color": "#FFFFFF",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-5",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 277.3,
+          "y": 1632.4,
+          "w": 647.4,
+          "h": 65.2,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 52.1,
+          "minSize": 26.1,
+          "color": "#FFFFFF",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/golden-brown-ribbon-045-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/golden-brown-ribbon-045-1/4x6/sample-zh.webp",
+          "ko": "/templates/golden-brown-ribbon-045-1/4x6/sample-ko.webp",
+          "en": "/templates/golden-brown-ribbon-045-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/golden-brown-ribbon-045-1/4x6/preview-zh.webp",
+          "ko": "/templates/golden-brown-ribbon-045-1/4x6/preview-ko.webp",
+          "en": "/templates/golden-brown-ribbon-045-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

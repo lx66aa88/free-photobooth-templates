@@ -1,0 +1,149 @@
+{
+  "id": "2865efea-4644-5231-a599-f4d8ad338aa9",
+  "slug": "green-vintage-floral-2-152-2",
+  "name": {
+    "zh": "绿色复古小花 · 2",
+    "ko": "그린 빈티지 플라워 · 2",
+    "en": "Green Vintage Floral · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "vintage"
+  ],
+  "colors": [
+    "green"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:23:37.692Z",
+  "updatedAt": "2026-11-23T12:30:35.529Z",
+  "series": "p152",
+  "layouts": [
+    {
+      "id": "p152-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/green-vintage-floral-2-152-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 96,
+          "y": 72,
+          "w": 1000,
+          "h": 624,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 96,
+          "y": 736,
+          "w": 1000,
+          "h": 616,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "WEDDING DAY",
+          "x": 364.5,
+          "y": 1376.8,
+          "w": 473,
+          "h": 80.5,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 64.4,
+          "minSize": 32.2,
+          "color": "#FFFFFF",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "{{groom}} & {{bride}}",
+          "x": 264.5,
+          "y": 1440.7,
+          "w": 689,
+          "h": 188.5,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 150.8,
+          "minSize": 75.4,
+          "color": "#5F8A66",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 469,
+          "y": 1621.2,
+          "w": 226.1,
+          "h": 43.7,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 32.3,
+          "minSize": 16.2,
+          "color": "#5F8A66",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/green-vintage-floral-2-152-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/green-vintage-floral-2-152-2/4x6/sample-zh.webp",
+          "ko": "/templates/green-vintage-floral-2-152-2/4x6/sample-ko.webp",
+          "en": "/templates/green-vintage-floral-2-152-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/green-vintage-floral-2-152-2/4x6/preview-zh.webp",
+          "ko": "/templates/green-vintage-floral-2-152-2/4x6/preview-ko.webp",
+          "en": "/templates/green-vintage-floral-2-152-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

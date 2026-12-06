@@ -1,0 +1,206 @@
+{
+  "id": "9da3d0d9-d42e-543b-8f96-1a19db6d9982",
+  "slug": "pink-floral-2-098-2",
+  "name": {
+    "zh": "粉色花影 · 2",
+    "ko": "핑크 플라워 · 2",
+    "en": "Pink Floral · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:31.692Z",
+  "updatedAt": "2026-11-23T12:30:35.351Z",
+  "series": "p098",
+  "layouts": [
+    {
+      "id": "p098-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-floral-2-098-2/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 74,
+          "y": 208,
+          "w": 483,
+          "h": 358,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 643,
+          "y": 211,
+          "w": 486,
+          "h": 358,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 74,
+          "y": 595,
+          "w": 483,
+          "h": 362,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 650,
+          "y": 598,
+          "w": 480,
+          "h": 362,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 74,
+          "y": 989,
+          "w": 483,
+          "h": 358,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 650,
+          "y": 992,
+          "w": 480,
+          "h": 358,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 60,
+          "y": 1382,
+          "w": 327.6,
+          "h": 177.6,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 43.4,
+          "minSize": 21.7,
+          "color": "#A1474B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 104.8,
+          "y": 1565.2,
+          "w": 179.9,
+          "h": 18.4,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 13.6,
+          "minSize": 8,
+          "color": "#A1474B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-3",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 611.7,
+          "y": 1381.2,
+          "w": 328.6,
+          "h": 177.6,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 43.4,
+          "minSize": 21.7,
+          "color": "#A1474B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 3,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 684.8,
+          "y": 1564.3,
+          "w": 179.9,
+          "h": 19.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 14.3,
+          "minSize": 8,
+          "color": "#A1474B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-floral-2-098-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-floral-2-098-2/4x6/sample-zh.webp",
+          "ko": "/templates/pink-floral-2-098-2/4x6/sample-ko.webp",
+          "en": "/templates/pink-floral-2-098-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-floral-2-098-2/4x6/preview-zh.webp",
+          "ko": "/templates/pink-floral-2-098-2/4x6/preview-ko.webp",
+          "en": "/templates/pink-floral-2-098-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

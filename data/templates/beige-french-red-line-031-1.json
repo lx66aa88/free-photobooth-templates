@@ -1,0 +1,101 @@
+{
+  "id": "56d9f7fc-7178-5fe0-8add-f32486e1ac8c",
+  "slug": "beige-french-red-line-031-1",
+  "name": {
+    "zh": "米色底纹红线法式",
+    "ko": "베이지 레드 라인 프렌치",
+    "en": "Beige French Red Line"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "french",
+    "minimal"
+  ],
+  "colors": [
+    "red",
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:31:05.692Z",
+  "updatedAt": "2026-11-23T12:30:35.187Z",
+  "series": "p031",
+  "layouts": [
+    {
+      "id": "p031-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/beige-french-red-line-031-1/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 88,
+          "y": 120,
+          "w": 1024,
+          "h": 656,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 88,
+          "y": 808,
+          "w": 1024,
+          "h": 656,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "Happy Wedding\n{{date|dot}}",
+          "x": 83,
+          "y": 1507.9,
+          "w": 650,
+          "h": 140.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 51,
+          "minSize": 25.5,
+          "color": "#800202",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/beige-french-red-line-031-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/beige-french-red-line-031-1/4x6/sample-zh.webp",
+          "ko": "/templates/beige-french-red-line-031-1/4x6/sample-ko.webp",
+          "en": "/templates/beige-french-red-line-031-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/beige-french-red-line-031-1/4x6/preview-zh.webp",
+          "ko": "/templates/beige-french-red-line-031-1/4x6/preview-ko.webp",
+          "en": "/templates/beige-french-red-line-031-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

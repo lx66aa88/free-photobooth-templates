@@ -1,0 +1,140 @@
+{
+  "id": "ab029f1f-f4d8-5ce9-9e74-58e2fdebb762",
+  "slug": "red-ribbon-line-2-123-2",
+  "name": {
+    "zh": "红丝带简约 · 2",
+    "ko": "레드 리본 라인 · 2",
+    "en": "Red Ribbon Line · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "red"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:25:40.692Z",
+  "updatedAt": "2026-11-23T12:30:35.459Z",
+  "series": "p123",
+  "layouts": [
+    {
+      "id": "p123-2-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/red-ribbon-line-2-123-2/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 80,
+          "y": 88,
+          "w": 648,
+          "h": 424,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 1072,
+          "y": 88,
+          "w": 648,
+          "h": 424,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 80,
+          "y": 688,
+          "w": 648,
+          "h": 416,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 1072,
+          "y": 688,
+          "w": 648,
+          "h": 416,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 696.3,
+          "y": 502.5,
+          "w": 413.4,
+          "h": 43.1,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 34.4,
+          "minSize": 17.2,
+          "color": "#7D2831",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 694.3,
+          "y": 1096.9,
+          "w": 413.4,
+          "h": 43.1,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 34.4,
+          "minSize": 17.2,
+          "color": "#7D2831",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/red-ribbon-line-2-123-2/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/red-ribbon-line-2-123-2/6x4/sample-zh.webp",
+          "ko": "/templates/red-ribbon-line-2-123-2/6x4/sample-ko.webp",
+          "en": "/templates/red-ribbon-line-2-123-2/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/red-ribbon-line-2-123-2/6x4/preview-zh.webp",
+          "ko": "/templates/red-ribbon-line-2-123-2/6x4/preview-ko.webp",
+          "en": "/templates/red-ribbon-line-2-123-2/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "78faa4c5-64fb-50d0-b353-18a545b7df39",
+  "slug": "starry-night-baby-banquet-068-1",
+  "name": {
+    "zh": "梵高星空宝宝宴",
+    "ko": "별이 빛나는 밤 아기 잔치",
+    "en": "Starry Night Baby Banquet"
+  },
+  "category": "first-birthday",
+  "styleTags": [
+    "vintage"
+  ],
+  "colors": [
+    "blue"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:23.692Z",
+  "updatedAt": "2026-11-23T12:30:35.255Z",
+  "series": "p068",
+  "layouts": [
+    {
+      "id": "p068-1-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/starry-night-baby-banquet-068-1/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome to the baby banquet",
+          "x": 374.3,
+          "y": 413.4,
+          "w": 1252.6,
+          "h": 115.7,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 92.6,
+          "minSize": 46.3,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 521.8,
+          "y": 510.3,
+          "w": 874.4,
+          "h": 156.1,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 124.9,
+          "minSize": 62.5,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 732.7,
+          "y": 650.5,
+          "w": 460.8,
+          "h": 82.3,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 65.8,
+          "minSize": 32.9,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/starry-night-baby-banquet-068-1/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/starry-night-baby-banquet-068-1/welcome/sample-zh.webp",
+          "ko": "/templates/starry-night-baby-banquet-068-1/welcome/sample-ko.webp",
+          "en": "/templates/starry-night-baby-banquet-068-1/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/starry-night-baby-banquet-068-1/welcome/preview-zh.webp",
+          "ko": "/templates/starry-night-baby-banquet-068-1/welcome/preview-ko.webp",
+          "en": "/templates/starry-night-baby-banquet-068-1/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

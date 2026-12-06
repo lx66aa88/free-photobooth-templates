@@ -1,0 +1,119 @@
+{
+  "id": "49cf4284-64af-55a9-959c-c901adf3ce99",
+  "slug": "retro-chinese-088-1",
+  "name": {
+    "zh": "复古中式",
+    "ko": "레트로 중국풍",
+    "en": "Retro Chinese"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "chinese-festive",
+    "vintage"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:07.692Z",
+  "updatedAt": "2026-11-23T12:30:35.330Z",
+  "downloads": 0,
+  "series": "p088",
+  "layouts": [
+    {
+      "id": "p088-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/retro-chinese-088-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 88,
+          "y": 96,
+          "w": 1232,
+          "h": 1016,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1415.3,
+          "y": 899.9,
+          "w": 283.4,
+          "h": 32.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 23.8,
+          "minSize": 11.9,
+          "color": "#520D0D",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1320,
+          "y": 661.1,
+          "w": 420,
+          "h": 193.8,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 129.2,
+          "minSize": 58.1,
+          "color": "#976C64",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/retro-chinese-088-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/retro-chinese-088-1/6x4/sample-zh.webp",
+          "ko": "/templates/retro-chinese-088-1/6x4/sample-ko.webp",
+          "en": "/templates/retro-chinese-088-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/retro-chinese-088-1/6x4/preview-zh.webp",
+          "ko": "/templates/retro-chinese-088-1/6x4/preview-ko.webp",
+          "en": "/templates/retro-chinese-088-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

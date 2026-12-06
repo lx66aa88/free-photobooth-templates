@@ -1,0 +1,206 @@
+{
+  "id": "708d2acb-f5b2-5992-b7ab-b71079e72077",
+  "slug": "dopamine-orange-4-100-4",
+  "name": {
+    "zh": "多巴胺橙色 · 4",
+    "ko": "도파민 오렌지 · 4",
+    "en": "Dopamine Orange · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "dopamine"
+  ],
+  "colors": [
+    "gold"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:21.692Z",
+  "updatedAt": "2026-11-23T12:30:35.357Z",
+  "downloads": 0,
+  "series": "p100",
+  "layouts": [
+    {
+      "id": "p100-4-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/dopamine-orange-4-100-4/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 96,
+          "y": 56,
+          "w": 464,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 640,
+          "y": 56,
+          "w": 464,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 96,
+          "y": 464,
+          "w": 464,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 648,
+          "y": 464,
+          "w": 464,
+          "h": 368,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 96,
+          "y": 880,
+          "w": 456,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 640,
+          "y": 888,
+          "w": 464,
+          "h": 352,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 159.1,
+          "y": 1384.6,
+          "w": 310.8,
+          "h": 64,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 48.6,
+          "minSize": 21.9,
+          "color": "#5A2F1B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 242.2,
+          "y": 1451.6,
+          "w": 165.6,
+          "h": 40.8,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 27.2,
+          "minSize": 12.2,
+          "color": "#65331C",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x3",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 704.8,
+          "y": 1384.1,
+          "w": 314.4,
+          "h": 59.100000000000136,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 45.9,
+          "minSize": 20.7,
+          "color": "#5A2F1B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 787.9,
+          "y": 1446.2,
+          "w": 169.2,
+          "h": 44.6,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 29.8,
+          "minSize": 13.4,
+          "color": "#65331C",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/dopamine-orange-4-100-4/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/dopamine-orange-4-100-4/4x6/sample-zh.webp",
+          "ko": "/templates/dopamine-orange-4-100-4/4x6/sample-ko.webp",
+          "en": "/templates/dopamine-orange-4-100-4/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/dopamine-orange-4-100-4/4x6/preview-zh.webp",
+          "ko": "/templates/dopamine-orange-4-100-4/4x6/preview-ko.webp",
+          "en": "/templates/dopamine-orange-4-100-4/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

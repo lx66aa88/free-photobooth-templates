@@ -1,0 +1,125 @@
+{
+  "id": "dddcd8d4-80cc-5836-af5c-5ab1111c5e4e",
+  "slug": "animal-friends-party-066-1",
+  "name": {
+    "zh": "萌宠动物园派对",
+    "ko": "동물 친구 파티",
+    "en": "Animal Friends Party"
+  },
+  "category": "corporate",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:30.692Z",
+  "updatedAt": "2026-11-23T12:30:35.250Z",
+  "downloads": 0,
+  "series": "p066",
+  "layouts": [
+    {
+      "id": "p066-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/animal-friends-party-066-1/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 136,
+          "y": 88,
+          "w": 944,
+          "h": 624,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 120,
+          "y": 752,
+          "w": 952,
+          "h": 632,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome to the garden party",
+          "x": 414.1,
+          "y": 60,
+          "w": 483.8,
+          "h": 48.1,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 38.5,
+          "minSize": 19.2,
+          "color": "#73B34B",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{title}}",
+          "x": 295.5,
+          "y": 1406,
+          "w": 618,
+          "h": 116.1,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 77.4,
+          "minSize": 34.8,
+          "color": "#C12B30",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/animal-friends-party-066-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/animal-friends-party-066-1/4x6/sample-zh.webp",
+          "ko": "/templates/animal-friends-party-066-1/4x6/sample-ko.webp",
+          "en": "/templates/animal-friends-party-066-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/animal-friends-party-066-1/4x6/preview-zh.webp",
+          "ko": "/templates/animal-friends-party-066-1/4x6/preview-ko.webp",
+          "en": "/templates/animal-friends-party-066-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

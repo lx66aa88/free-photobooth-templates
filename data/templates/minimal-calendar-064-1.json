@@ -1,0 +1,290 @@
+{
+  "id": "f000acc3-7dd4-5bdb-b37c-02c49d22d5da",
+  "slug": "minimal-calendar-064-1",
+  "name": {
+    "zh": "简约日历",
+    "ko": "미니멀 캘린더",
+    "en": "Minimal Calendar"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:38.692Z",
+  "updatedAt": "2026-11-23T12:30:35.245Z",
+  "series": "p064",
+  "layouts": [
+    {
+      "id": "p064-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/minimal-calendar-064-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 50,
+          "y": 50,
+          "w": 680,
+          "h": 509,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 750,
+          "y": 50,
+          "w": 680,
+          "h": 509,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 55,
+          "y": 655,
+          "w": 675,
+          "h": 509,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 755,
+          "y": 655,
+          "w": 675,
+          "h": 509,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1505,
+          "y": 479.4,
+          "w": 235,
+          "h": 42,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 33.6,
+          "minSize": 16.8,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "{{date|long}}",
+          "x": 1519.8,
+          "y": 526.6,
+          "w": 220.2,
+          "h": 42,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 33.6,
+          "minSize": 16.8,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "{{groom|initial}}",
+          "x": 1465.8,
+          "y": 60,
+          "w": 134.6,
+          "h": 287,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 229.6,
+          "minSize": 114.8,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-4",
+          "role": "custom",
+          "text": "{{bride|initial}}",
+          "x": 1610,
+          "y": 217.2,
+          "w": 130,
+          "h": 146.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 108.1,
+          "minSize": 54,
+          "color": "#030303",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-5",
+          "role": "custom",
+          "text": "{{groom|initial}}",
+          "x": 1465.8,
+          "y": 587.9,
+          "w": 134.6,
+          "h": 287,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 229.6,
+          "minSize": 114.8,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-6",
+          "role": "custom",
+          "text": "{{bride|initial}}",
+          "x": 1610,
+          "y": 823.3,
+          "w": 130,
+          "h": 146.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 108.1,
+          "minSize": 54,
+          "color": "#030303",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-7",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1505,
+          "y": 1083.6,
+          "w": 235,
+          "h": 42,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 33.6,
+          "minSize": 16.8,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-8",
+          "role": "custom",
+          "text": "{{date|long}}",
+          "x": 1519.8,
+          "y": 1098,
+          "w": 220.2,
+          "h": 42,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 33.6,
+          "minSize": 16.8,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/minimal-calendar-064-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/minimal-calendar-064-1/6x4/sample-zh.webp",
+          "ko": "/templates/minimal-calendar-064-1/6x4/sample-ko.webp",
+          "en": "/templates/minimal-calendar-064-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/minimal-calendar-064-1/6x4/preview-zh.webp",
+          "ko": "/templates/minimal-calendar-064-1/6x4/preview-ko.webp",
+          "en": "/templates/minimal-calendar-064-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

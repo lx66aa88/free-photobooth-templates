@@ -1,0 +1,141 @@
+{
+  "id": "bd907113-9e68-59f8-b739-c112d0f5b818",
+  "slug": "cartoon-couple-welcome-4-112-4",
+  "name": {
+    "zh": "卡通新人欢迎 · 4",
+    "ko": "카툰 커플 웰컴 · 4",
+    "en": "Cartoon Couple Welcome · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:29.692Z",
+  "updatedAt": "2026-11-23T12:30:35.387Z",
+  "series": "p112",
+  "layouts": [
+    {
+      "id": "p112-4-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/cartoon-couple-welcome-4-112-4/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 29,
+          "y": 199,
+          "w": 1203,
+          "h": 803,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 588,
+          "y": 988.2,
+          "w": 598,
+          "h": 151.8,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 41.7,
+          "minSize": 20.8,
+          "color": "#000000",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1156.7,
+          "y": 993.9,
+          "w": 583.3,
+          "h": 104.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 83.3,
+          "minSize": 41.7,
+          "color": "#333333",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "HAPPY WEDDING",
+          "x": 409,
+          "y": 60,
+          "w": 1067,
+          "h": 138,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 58.3,
+          "minSize": 29.2,
+          "color": "#333333",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/cartoon-couple-welcome-4-112-4/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/cartoon-couple-welcome-4-112-4/6x4/sample-zh.webp",
+          "ko": "/templates/cartoon-couple-welcome-4-112-4/6x4/sample-ko.webp",
+          "en": "/templates/cartoon-couple-welcome-4-112-4/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/cartoon-couple-welcome-4-112-4/6x4/preview-zh.webp",
+          "ko": "/templates/cartoon-couple-welcome-4-112-4/6x4/preview-ko.webp",
+          "en": "/templates/cartoon-couple-welcome-4-112-4/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

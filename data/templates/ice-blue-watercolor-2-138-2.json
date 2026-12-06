@@ -1,0 +1,191 @@
+{
+  "id": "c01e7ac7-f941-5e6c-b2ab-db74e138a013",
+  "slug": "ice-blue-watercolor-2-138-2",
+  "name": {
+    "zh": "冰蓝水彩 · 2",
+    "ko": "아이스 블루 수채화 · 2",
+    "en": "Ice Blue Watercolor · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:32.692Z",
+  "updatedAt": "2026-11-23T12:30:35.497Z",
+  "series": "p138",
+  "layouts": [
+    {
+      "id": "p138-2-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/ice-blue-watercolor-2-138-2/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 40,
+          "y": 48,
+          "w": 1712,
+          "h": 1010,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome to my wedding~",
+          "x": 60,
+          "y": 1055.9,
+          "w": 612.7,
+          "h": 84.1,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 67.3,
+          "minSize": 33.7,
+          "color": "#333333",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "{{groom|initial}}",
+          "x": 817.2,
+          "y": 1051.8,
+          "w": 69.8,
+          "h": 88.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 65.2,
+          "minSize": 32.6,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "&",
+          "x": 875.3,
+          "y": 1055.9,
+          "w": 52.3,
+          "h": 84.1,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 67.3,
+          "minSize": 33.7,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1414.5,
+          "y": 1100.5,
+          "w": 325.5,
+          "h": 39.5,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 29.2,
+          "minSize": 14.6,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-5",
+          "role": "custom",
+          "text": "{{bride|initial}}",
+          "x": 907.4,
+          "y": 1013.8,
+          "w": 87.2,
+          "h": 126.2,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 101,
+          "minSize": 50.5,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/ice-blue-watercolor-2-138-2/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/ice-blue-watercolor-2-138-2/6x4/sample-zh.webp",
+          "ko": "/templates/ice-blue-watercolor-2-138-2/6x4/sample-ko.webp",
+          "en": "/templates/ice-blue-watercolor-2-138-2/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/ice-blue-watercolor-2-138-2/6x4/preview-zh.webp",
+          "ko": "/templates/ice-blue-watercolor-2-138-2/6x4/preview-ko.webp",
+          "en": "/templates/ice-blue-watercolor-2-138-2/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

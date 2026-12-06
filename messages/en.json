@@ -1,0 +1,562 @@
+{
+  "site": {
+    "name": "Photo Booth Templates",
+    "tagline": "Free, open-source photo booth templates: swap names, batch-generate and print"
+  },
+  "nav": {
+    "brand": "Booth Templates",
+    "main": "Main navigation",
+    "browse": "Templates",
+    "guides": "Guides",
+    "language": "Language",
+    "byScene": "By occasion",
+    "byLayout": "By layout",
+    "byStyle": "By style",
+    "byColor": "By color",
+    "viewAll": "View all",
+    "menu": "Menu",
+    "close": "Close",
+    "allTemplates": "All templates",
+    "favorites": "Favorites",
+    "faq": "FAQ",
+    "github": "GitHub repository"
+  },
+  "search": {
+    "placeholder": "Try \"pink korean wedding\"",
+    "label": "Search templates",
+    "submit": "Search"
+  },
+  "sizes": {
+    "2x6": "2×6 strip",
+    "4x6": "4×6 portrait",
+    "6x4": "6×4 landscape",
+    "5x5": "5×5 square",
+    "welcome": "Welcome screen"
+  },
+  "common": {
+    "free": "Free",
+    "photoCount": "{count, plural, one {# photo} other {# photos}}",
+    "templateCount": "{count, plural, one {# template} other {# templates}}"
+  },
+  "card": {
+    "favorite": "Save",
+    "unfavorite": "Remove from saved",
+    "quickPreview": "Quick look",
+    "useTemplate": "Use template"
+  },
+  "preview": {
+    "close": "Close",
+    "specs": "{size} specs",
+    "finished": "Finished size",
+    "screen": "Screen display",
+    "pixels": "Pixels",
+    "dpi": "Resolution",
+    "bleed": "Bleed (each side)",
+    "none": "None",
+    "safe": "Safe area (from trim)",
+    "photos": "Photo slots",
+    "photoCount": "{count, plural, one {# photo} other {# photos}}",
+    "useTemplate": "Use this template"
+  },
+  "filters": {
+    "title": "Filters",
+    "all": "All",
+    "category": "Occasion",
+    "size": "Layout size",
+    "photos": "Photo slots",
+    "style": "Style",
+    "color": "Color",
+    "keyword": "Keyword: {q}",
+    "active": "Active filters",
+    "remove": "Remove",
+    "clearAll": "Clear all",
+    "close": "Close",
+    "updating": "Updating…",
+    "showResults": "Show {count, plural, one {# result} other {# results}}",
+    "results": "{count, plural, one {# template} other {# templates}}",
+    "sort": "Sort",
+    "sort_recommended": "Recommended",
+    "sort_newest": "Newest",
+    "emptyTitle": "No templates match these filters",
+    "emptyDesc": "Try different filters, or clear them all.",
+    "loadingMore": "Loading…",
+    "end": "That's everything",
+    "view": "View",
+    "view_grid": "Grid",
+    "view_masonry": "Masonry"
+  },
+  "list": {
+    "title": "Templates",
+    "subtitle": "Filter by occasion, layout, style and color. Every template is free — swap names and download without signing up."
+  },
+  "detail": {
+    "breadcrumb": "All templates",
+    "breadcrumbLabel": "Breadcrumb",
+    "related": "More {category} templates",
+    "series": "More from this series",
+    "seriesHint": "The same design in other sizes and uses — they work well together",
+    "layouts": "Layouts",
+    "photoCount": "{count, plural, one {# photo} other {# photos}}",
+    "showPhotos": "Sample photos",
+    "guides": "Bleed / safe area",
+    "guidesLegend": "The red band is bleed (trimmed off after printing), the red line is the trim line, and everything important (text, logo) must stay inside the blue dashed safe area.",
+    "renameTitle": "Swap the names",
+    "renameDesc": "Edit here and the preview on the left updates instantly. Long names shrink to fit.",
+    "reset": "Restore sample",
+    "clear": "Clear",
+    "logoUpload": "Upload logo",
+    "logoReplace": "Replace logo",
+    "logoRemove": "Remove",
+    "logoHint": "A transparent PNG or an SVG works best",
+    "tooLong": "Too long to fit even at the smallest size. Try shortening it.",
+    "studioRemembered": "Your business name is saved on this device and filled in on other templates.",
+    "downloadTitle": "Download PNG",
+    "purposeBooth": "For booth software",
+    "purposeBoothDesc": "Photo areas are transparent. In your booth software, place the live photos underneath the template.",
+    "purposeProof": "Print proof",
+    "purposeProofDesc": "Includes the photos shown in the preview, for client approval.",
+    "includeBleed": "Include bleed (3 mm each side)",
+    "includeBleedDesc": "Tick this for a print shop. Booth software usually expects the finished size.",
+    "downloadPng": "Download PNG (300 dpi, full size)",
+    "downloading": "Generating…",
+    "downloaded": "Download started.",
+    "downloadError": "Something went wrong. Please try again.",
+    "openEditor": "Open in editor",
+    "batch": "Batch generate",
+    "specsTitle": "Specifications",
+    "specFinished": "Finished size",
+    "specScreen": "Screen display",
+    "specPixels": "Finished pixels",
+    "specPixelsBleed": "Pixels incl. bleed",
+    "specDpi": "Resolution",
+    "specBleed": "Bleed (each side)",
+    "specSafe": "Safe area (from trim)",
+    "specPhotos": "Photo slots",
+    "specFormat": "Export format",
+    "specFormatValue": "PNG (optional transparent photo areas)",
+    "none": "None",
+    "licenseTitle": "License",
+    "licenseMore": "Read the full license",
+    "metaDescription": "{name}: a free {category} photo booth template in {sizes}, print-ready at 300 dpi. Swap names and batch-generate in your browser, then print — no sign-up needed.",
+    "fullscreen": "Full screen",
+    "closeFullscreen": "Exit full screen",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "zoomReset": "Reset zoom",
+    "prevLayout": "Previous layout",
+    "nextLayout": "Next layout",
+    "textColor": "Text color",
+    "textColorDesc": "Changes the color of all text on the template. Downloads use the same color.",
+    "colorDefault": "Original",
+    "color_ink": "Ink",
+    "color_white": "White",
+    "color_gold": "Champagne gold",
+    "color_clay": "Terracotta",
+    "color_wine": "Wine",
+    "color_forest": "Forest green",
+    "color_mist": "Mist blue",
+    "share": "Share",
+    "shareCopied": "Link copied",
+    "shareText": "{name} · free photo booth template: swap the names and download it print-ready"
+  },
+  "home": {
+    "heroTitle": "Free photo booth templates, ready to print once the names are in",
+    "heroSubtitle": "Templates for booth rentals, weddings, events and studios — all free, open source, no sign-up. Swap names in the browser, batch-generate sets and export 300 dpi print files. Your photos never leave your browser.",
+    "try": "Try:",
+    "examples": [
+      "pink korean wedding",
+      "film birthday",
+      "first birthday",
+      "2x6 strip"
+    ],
+    "feature0Title": "Swap names in one step",
+    "feature0Desc": "Type the couple’s names and date and the preview updates live. Long names shrink to fit, so there is no need for Photoshop.",
+    "feature1Title": "Batch generation",
+    "feature1Desc": "Paste or upload a guest list to create a version for every couple at once, then download them as a ZIP.",
+    "feature2Title": "Print-ready export",
+    "feature2Desc": "Export PNG or PDF at full size and 300 dpi, with bleed and safe areas clearly marked, ready for the printer.",
+    "byLayout": "Shop by layout",
+    "collections": "Collections",
+    "newest": "New arrivals",
+    "viewAll": "View all",
+    "byColor": "Browse by color",
+    "segScene": "Occasion",
+    "segSize": "Size",
+    "segStyle": "Style",
+    "any": "Any",
+    "pickScene": "Choose an occasion",
+    "pickSize": "Choose a size",
+    "pickStyle": "Choose a style",
+    "all": "All",
+    "rowWedding": "Popular wedding templates",
+    "rowParty": "Birthdays, first birthdays & holidays",
+    "viewAllCount": "View all {count}",
+    "ctaTitle": "Find it useful? Give it a star on GitHub",
+    "ctaDesc": "All templates and the site code are open source under the MIT License — free for commercial use, editing and sharing. Want a new style or found a bug? Tell us on GitHub.",
+    "ctaButton": "Star on GitHub",
+    "eyebrow": "{count} free photo booth templates · open source · no sign-up",
+    "ctaRequest": "Request a template"
+  },
+  "footer": {
+    "tagline": "A free, open-source photo booth template library.",
+    "resources": "Resources",
+    "faq": "FAQ",
+    "license": "License",
+    "copyright": "© {year} Photo Booth Templates · Templates and code released under the MIT License",
+    "source": "Source code on GitHub",
+    "request": "Request a template"
+  },
+  "license": {
+    "title": "License",
+    "intro": "All templates and the site code are open source under the MIT License. Here is what you can and cannot do, in plain words.",
+    "can": "You can",
+    "cannot": "You cannot",
+    "attributionYes": "Attribution required",
+    "attributionNo": "No attribution required",
+    "fullText": "Read the full MIT License"
+  },
+  "dev": {
+    "previewTitle": "Template render preview (dev only)",
+    "locale": "Sample language",
+    "photos": "Sample photos",
+    "guides": "Guides (bleed / trim / safe area)",
+    "longNames": "Long-name test",
+    "rendering": "Rendering…",
+    "overflow": "Text overflow"
+  },
+  "editor": {
+    "title": "Editor",
+    "backToDetail": "Back to template",
+    "undo": "Undo",
+    "redo": "Redo",
+    "size": "Size",
+    "export": "Export",
+    "exporting": "Generating…",
+    "exportBooth": "PNG · for booth software",
+    "exportBoothDesc": "Transparent photo areas, 300 dpi full size",
+    "exportProof": "PNG · print proof",
+    "exportProofDesc": "Includes current photos, for client approval",
+    "exportPdf": "PDF · print file",
+    "exportPdfDesc": "Page = finished size, image at 300 dpi",
+    "includeBleed": "Include bleed (3 mm each side)",
+    "tools": "Tools",
+    "canvas": "Canvas",
+    "rail_template": "Template",
+    "rail_rename": "Names",
+    "rail_text": "Text",
+    "rail_photos": "Photos",
+    "rail_logo": "Logo",
+    "rail_batch": "Batch",
+    "panel_template": "Template & layout",
+    "panel_text": "Text",
+    "panel_photos": "Upload photos",
+    "panel_logo": "Logo",
+    "panel_batch": "Batch generate",
+    "guides": "Show bleed / safe-area guides",
+    "restored": "Restored your last edits on this device.",
+    "autosave": "Edits are saved automatically in this browser on this device.",
+    "resetTemplate": "Reset to the original template",
+    "newTextPlaceholder": "Type text to add",
+    "addText": "Add",
+    "variablesHint": "Use variables like '{{groom}}', '{{bride}}' or '{{date}}' in text and they are filled in automatically.",
+    "role_names": "Names",
+    "role_date": "Date",
+    "role_venue": "Venue",
+    "role_message": "Message",
+    "role_studio": "Business name",
+    "role_title": "Title",
+    "role_deco": "Decoration",
+    "role_custom": "Custom text",
+    "uploadMany": "Pick several photos to fill slots in order",
+    "useSamples": "Show sample photos in empty slots",
+    "slotN": "Photo {n}",
+    "slotEmpty": "Not uploaded",
+    "replacePhoto": "Replace",
+    "uploadPhoto": "Upload",
+    "photosHint": "Photos stay in your browser and are never uploaded. In the “booth software” PNG, photo areas are transparent.",
+    "uploadLogo": "Upload logo",
+    "replaceLogo": "Replace logo",
+    "removeLogo": "Remove",
+    "addLogoSlot": "Add a logo area to the template",
+    "logoSlotHint": "Drag the logo box on the canvas to move and resize it.",
+    "logoHint": "A transparent PNG or an SVG works best.",
+    "batchDesc": "Import a list (groom, bride, date…) to generate many versions at once and download them as a ZIP.",
+    "openBatch": "Open batch generator",
+    "batchUsesEdits": "Batch generation uses the layout you edited here.",
+    "overflowBar": "Some text does not fit even at the smallest size and was squeezed. Shorten it or widen the text box.",
+    "hintSelect": "Click text, a photo area or the logo on the canvas to edit it. Arrow keys nudge, ⌘Z undoes.",
+    "font": "Font",
+    "weight": "Weight",
+    "color": "Color",
+    "customColor": "Custom color",
+    "align": "Alignment",
+    "align_left": "Align left",
+    "align_center": "Center",
+    "align_right": "Align right",
+    "spacing": "Spacing",
+    "delete": "Delete",
+    "outsideSafe": "Outside the safe area — it may be trimmed off.",
+    "removePhoto": "Remove photo",
+    "crop": "Crop",
+    "zoom": "Zoom",
+    "panX": "Horizontal",
+    "panY": "Vertical",
+    "resetCrop": "Reset",
+    "logoSelected": "Logo area selected",
+    "closePanel": "Close panel"
+  },
+  "batch": {
+    "title": "Batch generate",
+    "back": "Back to template",
+    "fromEditor": "Using the layout and details you edited in the editor.",
+    "step1": "1. Import your list",
+    "step1Desc": "One couple per row, with any of these columns: {columns}. Paste straight from Excel or upload a CSV / Excel file. With a header row, columns are matched by name; without one, they follow the order above.",
+    "importPaste": "Import pasted rows",
+    "uploadFile": "Upload CSV / Excel",
+    "sampleCsv": "Download a sample list",
+    "importEmpty": "No usable rows were found. Please check the format.",
+    "imported": "Imported {count, plural, one {# row} other {# rows}} (columns found: {columns}).",
+    "rowLimit": "Up to {max} rows at a time; the rest were skipped.",
+    "step2": "2. Shared details",
+    "step2Desc": "Columns missing from your list use these values for every row.",
+    "uploadLogo": "Upload business logo (used on every row)",
+    "step3": "3. Export settings",
+    "purposeBooth": "For booth software (transparent photo areas)",
+    "purposeProof": "Print proof (with sample photos)",
+    "includeBleed": "Include bleed (3 mm each side)",
+    "generating": "Generating {done} / {total}…",
+    "generate": "Generate & download ZIP ({count, plural, one {# file} other {# files}})",
+    "openEditor": "Adjust the layout in the editor first",
+    "previewTitle": "Preview",
+    "rowsCount": "{count, plural, one {# row} other {# rows}}",
+    "addRow": "Add row",
+    "clearRows": "Clear",
+    "emptyTitle": "No list yet",
+    "emptyDesc": "Paste or upload a list on the left and each result appears here.",
+    "trySample": "Try it with a sample list",
+    "removeRow": "Remove row {n}",
+    "rendering": "Rendering preview…",
+    "overflow": "Some text does not fit. Try shortening it."
+  },
+  "favorites": {
+    "title": "Favorites",
+    "linkLabelCount": "Favorites ({count})",
+    "noteLocal": "Favorites are saved in this browser on this device — no account needed. They are lost if you switch browsers or clear your browsing data.",
+    "count": "{count} templates",
+    "emptyTitle": "No favorites yet",
+    "emptyDesc": "Tap the heart on any template card and it will show up here.",
+    "browse": "Browse templates"
+  },
+  "faq": {
+    "title": "FAQ",
+    "intro": "Answers to the questions booth operators ask most. Can’t find yours? Check the guides or ask on GitHub.",
+    "more": {
+      "title": "Still have questions?",
+      "desc": "The guides walk you through everything from picking a template to loading it into your booth software.",
+      "button": "Read the guides"
+    },
+    "groups": [
+      {
+        "title": "Using & downloading",
+        "items": [
+          {
+            "q": "Do the templates cost anything?",
+            "a": "No, they are all free. There are {total} templates right now, and every one can be personalized online and downloaded as a 300 dpi print file. The templates and the site code are open source under the MIT License."
+          },
+          {
+            "q": "Do I need to sign up?",
+            "a": "No. This site has no accounts: browsing, renaming, downloading and batch generation all work without logging in. The photos you add and the names you type are processed in your browser and never uploaded to any server."
+          },
+          {
+            "q": "What file formats do I get?",
+            "a": "The template page gives you a full-size 300 dpi PNG. The editor can also export a PDF (the page is the finished size). Batch generate packs multiple PNGs into one ZIP."
+          },
+          {
+            "q": "What’s the difference between “For booth software” and “Print proof”?",
+            "a": "“For booth software” leaves the photo areas transparent. Load it into your booth software, the guests’ photos sit underneath the template, and the combined print comes out ready. “Print proof” includes the photos currently in the preview, so you can send it to a client for approval; it isn’t meant for printing at the event."
+          }
+        ]
+      },
+      {
+        "title": "Sizes & printing",
+        "items": [
+          {
+            "q": "Which sizes are available?",
+            "a": "Print sizes are 2×6 strip (600×1800 px), 4×6 portrait (1200×1800) and 6×4 landscape (1800×1200), all at 300 dpi. Welcome screens are 1920×1080 for a TV or projector at the venue."
+          },
+          {
+            "q": "What are bleed and the safe area? Should I tick “Include bleed”?",
+            "a": "Bleed is an extra 3 mm on each side beyond the finished size, so no white edge shows after trimming. The safe area runs 5 mm in from the edge; keep important text inside it. Tick “Include bleed” when sending files to a print shop. Photo booth printers usually take the finished size, so leave it unticked there."
+          },
+          {
+            "q": "The printed size or colors look off. What should I do?",
+            "a": "Print at “Actual size” or 100%, not “Fit to page”, and use paper that matches the template (for example 4×6 in). Screens and printers show color differently, so print a test copy before the event."
+          }
+        ]
+      },
+      {
+        "title": "Renaming & editing",
+        "items": [
+          {
+            "q": "What if a name is too long?",
+            "a": "The text shrinks automatically to fit its box. If it still doesn’t fit at the smallest size, a note appears under the field; try a shorter version of the name."
+          },
+          {
+            "q": "Can I change fonts, colors and photos?",
+            "a": "Yes. In the editor you can change the text, font, weight, color, alignment and letter spacing, upload your own photo into each photo area and crop or zoom it, and add your business logo. To recolor all the text at once, just pick a color under “Text color” on the template page."
+          },
+          {
+            "q": "I need many versions with different names for one event. How do I make them quickly?",
+            "a": "Use “Batch generate”: paste a list copied from Excel or upload a CSV / Excel file, one set of details per row, up to 200 rows at a time. Everything downloads as a single ZIP."
+          },
+          {
+            "q": "Can I add my business name and logo?",
+            "a": "Yes. Type it in the “Business name” field and it is remembered on this device for other templates. You can upload a logo in the editor."
+          }
+        ]
+      },
+      {
+        "title": "License & commercial use",
+        "items": [
+          {
+            "q": "Can I use the templates at paid events?",
+            "a": "Yes. All templates are released under the MIT License: use them at paid events you run (weddings, parties, corporate events, etc.), change the design, add your own business name and logo, and even share or redistribute them — just keep the original copyright and license notice.",
+            "link": {
+              "href": "/license",
+              "label": "Read the license"
+            }
+          },
+          {
+            "q": "Are the fonts licensed for commercial use?",
+            "a": "Yes. Every template uses open-source fonts under the SIL Open Font License 1.1, such as Noto Serif SC, Noto Sans SC, ZCOOL KuaiLe and Ma Shan Zheng."
+          }
+        ]
+      },
+      {
+        "title": "Favorites & languages",
+        "items": [
+          {
+            "q": "Where are my favorites?",
+            "a": "Click the heart icon in the header to open “My favorites”. Favorites are saved in this browser on this device, no account needed; they are lost if you switch browsers or clear your browsing data.",
+            "link": {
+              "href": "/favorites",
+              "label": "Open my favorites"
+            }
+          },
+          {
+            "q": "Which languages are supported?",
+            "a": "The site is available in 中文, 한국어 and English. Switching languages also switches the sample text on the templates."
+          }
+        ]
+      },
+      {
+        "title": "Open source & contributing",
+        "items": [
+          {
+            "q": "Where is the code? Can I host my own copy?",
+            "a": "The whole site and every template are open source on GitHub. Fork it and deploy for free to GitHub Pages, Vercel or Cloudflare Pages under your own brand.",
+            "link": {
+              "href": "{github}",
+              "label": "Open the GitHub repository"
+            }
+          },
+          {
+            "q": "I want a certain style, or I found a problem. What should I do?",
+            "a": "Open an Issue on GitHub with the occasion, size and style you need; text overlaps and print problems are welcome too. Designers are welcome to contribute original templates.",
+            "link": {
+              "href": "{issues}",
+              "label": "Request / report an issue"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "guides": {
+    "title": "Guides",
+    "intro": "Follow along from picking a template to printing at the event. Every guide refers to the real buttons and options on the site.",
+    "toc": "Contents",
+    "tipLabel": "Tip",
+    "items": [
+      {
+        "id": "quick-start",
+        "title": "Get started in three minutes: pick, rename, download",
+        "steps": [
+          "Choose an occasion, size and style in the search bar on the home page, or tap a category icon to browse.",
+          "Open a template you like and fill in names, date and studio name under “Swap the names” on the right. The large preview updates as you type.",
+          "If you like, pick a new color under “Text color”, or switch layouts (such as 2×6 / 4×6) below the preview.",
+          "Choose what the file is for under “Download PNG” and download it. You get a full-size 300 dpi image."
+        ],
+        "tip": "Use “Full screen” at the bottom right of the preview to zoom in on details and flip between layouts."
+      },
+      {
+        "id": "booth-software",
+        "title": "Load it into your booth software",
+        "steps": [
+          "Choose “For booth software” when downloading to get a PNG with transparent photo areas.",
+          "Import the PNG in your booth software’s template (or layout) settings so it sits on top of the captured photos.",
+          "Position each photo to match the size and position of the transparent areas.",
+          "Pick paper that matches the template (for example 4×6 in) and take a test shot to check that photos and text line up."
+        ],
+        "tip": "Each booth app names this differently; look for settings such as “template”, “foreground layer” or “overlay”."
+      },
+      {
+        "id": "printing",
+        "title": "Printing essentials",
+        "steps": [
+          "Downloaded files are already full size at 300 dpi. Print at “Actual size” or 100% without scaling.",
+          "Match the paper size to the template: 2×6, 4×6 or 6×4 in.",
+          "When sending files to a print shop, tick “Include bleed” (an extra 3 mm per side) before downloading and let the shop trim.",
+          "Keep important text inside the safe area, at least 5 mm in from the finished edge. The editor flags anything that goes outside it."
+        ],
+        "tip": "Screens and printers show color differently, so print a test copy before the event."
+      },
+      {
+        "id": "batch",
+        "title": "Generate a whole guest list at once",
+        "steps": [
+          "Open the template page and tap “Batch generate”.",
+          "Prepare your list with one set of details per row; the page shows which columns you can include. Paste it from Excel or upload a CSV / Excel file. Not sure about the format? Start with “Download a sample list”.",
+          "Anything not in the list (date, studio name, logo and so on) goes under “Shared details” and applies to every row.",
+          "Choose the layouts and purpose, then tap “Generate & download ZIP”. You can do up to 200 rows at a time."
+        ],
+        "tip": "Fine-tune the layout in the editor first, then open batch generate from the editor to reuse your changes."
+      },
+      {
+        "id": "editor",
+        "title": "Fine-tune in the editor",
+        "steps": [
+          "On the template page, tap “Open in editor”.",
+          "Click any text on the canvas to change the wording, font, weight, color, alignment and letter spacing.",
+          "Under “Photos”, upload your own photo into each photo area and adjust the crop and zoom. Add your business logo under “Logo”.",
+          "When you’re done, use “Export” at the top right to export a PNG (for booth software or as a print proof) or a PDF."
+        ],
+        "tip": "Edits are saved automatically in this browser, so opening the same template again picks up where you left off."
+      },
+      {
+        "id": "brand",
+        "title": "Add your business name and logo",
+        "steps": [
+          "Type your business name in “Business name” on any template page — it is remembered on this device and filled in on other templates.",
+          "For a logo, click “Open in editor” and upload it under “Logo” (PNG, JPG, WebP and SVG supported).",
+          "Your logo and business name are included when you export."
+        ],
+        "tip": "Everything stays in your browser — nothing is uploaded to a server."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "We couldn’t find that page",
+    "desc": "The link may be out of date, or the template may have been removed. Try a search or start again from one of these.",
+    "browse": "Browse all templates",
+    "home": "Back to home",
+    "scenes": "Browse by occasion"
+  },
+  "errorPage": {
+    "eyebrow": "Error",
+    "title": "Something went wrong",
+    "desc": "This page didn’t load properly. Try again, or head back to the home page.",
+    "retry": "Try again",
+    "home": "Back to home"
+  }
+}

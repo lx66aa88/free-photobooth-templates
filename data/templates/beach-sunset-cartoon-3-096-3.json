@@ -1,0 +1,157 @@
+{
+  "id": "bbba713c-ade7-58bd-822a-64f9e56601e5",
+  "slug": "beach-sunset-cartoon-3-096-3",
+  "name": {
+    "zh": "海边日落卡通 · 3",
+    "ko": "해변 노을 카툰 · 3",
+    "en": "Beach Sunset Cartoon · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:37.692Z",
+  "updatedAt": "2026-11-23T12:30:35.348Z",
+  "downloads": 0,
+  "series": "p096",
+  "layouts": [
+    {
+      "id": "p096-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/beach-sunset-cartoon-3-096-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 64,
+          "y": 256,
+          "w": 496,
+          "h": 416,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 632,
+          "y": 256,
+          "w": 496,
+          "h": 416,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 64,
+          "y": 696,
+          "w": 496,
+          "h": 416,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 640,
+          "y": 696,
+          "w": 496,
+          "h": 408,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 64,
+          "y": 1128,
+          "w": 496,
+          "h": 416,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 640,
+          "y": 1128,
+          "w": 496,
+          "h": 408,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 103,
+          "y": 142.4,
+          "w": 420,
+          "h": 66.2,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 44.1,
+          "minSize": 19.8,
+          "color": "#F2F4F7",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 191.2,
+          "y": 215,
+          "w": 237.6,
+          "h": 37,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 24.7,
+          "minSize": 11.1,
+          "color": "#F2F2F7",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/beach-sunset-cartoon-3-096-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/beach-sunset-cartoon-3-096-3/4x6/sample-zh.webp",
+          "ko": "/templates/beach-sunset-cartoon-3-096-3/4x6/sample-ko.webp",
+          "en": "/templates/beach-sunset-cartoon-3-096-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/beach-sunset-cartoon-3-096-3/4x6/preview-zh.webp",
+          "ko": "/templates/beach-sunset-cartoon-3-096-3/4x6/preview-ko.webp",
+          "en": "/templates/beach-sunset-cartoon-3-096-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

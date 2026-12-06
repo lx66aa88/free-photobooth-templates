@@ -1,0 +1,105 @@
+{
+  "id": "c9765e57-6298-5952-b580-c49cb8e41bdf",
+  "slug": "beach-sunset-cartoon-4-096-4",
+  "name": {
+    "zh": "海边日落卡通 · 4",
+    "ko": "해변 노을 카툰 · 4",
+    "en": "Beach Sunset Cartoon · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:36.692Z",
+  "updatedAt": "2026-11-23T12:30:35.348Z",
+  "series": "p096",
+  "layouts": [
+    {
+      "id": "p096-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/beach-sunset-cartoon-4-096-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1285.4,
+          "y": 921.4,
+          "w": 446.8,
+          "h": 62.6,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 50.1,
+          "minSize": 25,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1374.3,
+          "y": 936.9,
+          "w": 263.8,
+          "h": 47.1,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 37.7,
+          "minSize": 18.8,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/beach-sunset-cartoon-4-096-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/beach-sunset-cartoon-4-096-4/welcome/sample-zh.webp",
+          "ko": "/templates/beach-sunset-cartoon-4-096-4/welcome/sample-ko.webp",
+          "en": "/templates/beach-sunset-cartoon-4-096-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/beach-sunset-cartoon-4-096-4/welcome/preview-zh.webp",
+          "ko": "/templates/beach-sunset-cartoon-4-096-4/welcome/preview-ko.webp",
+          "en": "/templates/beach-sunset-cartoon-4-096-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": "b2f8620e-a788-5d76-81a2-aa9ad1bd49ea",
+  "slug": "little-monsters-party-3-146-3",
+  "name": {
+    "zh": "小怪兽派对 · 3",
+    "ko": "꼬마 몬스터 파티 · 3",
+    "en": "Little Monsters Party · 3"
+  },
+  "category": "birthday",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:23:58.692Z",
+  "updatedAt": "2026-11-23T12:30:35.516Z",
+  "downloads": 0,
+  "series": "p146",
+  "layouts": [
+    {
+      "id": "p146-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/little-monsters-party-3-146-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 72,
+          "y": 328,
+          "w": 480,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 640,
+          "y": 328,
+          "w": 488,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 72,
+          "y": 712,
+          "w": 480,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 648,
+          "y": 720,
+          "w": 480,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 72,
+          "y": 1104,
+          "w": 480,
+          "h": 360,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 648,
+          "y": 1112,
+          "w": 480,
+          "h": 352,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{name}}'s party",
+          "x": 665,
+          "y": 158,
+          "w": 475,
+          "h": 87,
+          "rotation": 0,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Nanum Pen Script"
+            ],
+            "weight": 400
+          },
+          "size": 69,
+          "minSize": 36.9,
+          "color": "#4F88C6",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 939.3,
+          "y": 135.9,
+          "w": 140.4,
+          "h": 19.1,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 12.8,
+          "minSize": 10,
+          "color": "#6D91C3",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x3",
+          "role": "names",
+          "text": "Happy {{name}}'s party",
+          "x": 60,
+          "y": 1552.3,
+          "w": 488,
+          "h": 51.6,
+          "rotation": 0,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Nanum Pen Script"
+            ],
+            "weight": 400
+          },
+          "size": 41,
+          "minSize": 34,
+          "color": "#6090B3",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-x4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 359.5,
+          "y": 1606.9,
+          "w": 138,
+          "h": 19.1,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 12.8,
+          "minSize": 10,
+          "color": "#6D91C3",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/little-monsters-party-3-146-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/little-monsters-party-3-146-3/4x6/sample-zh.webp",
+          "ko": "/templates/little-monsters-party-3-146-3/4x6/sample-ko.webp",
+          "en": "/templates/little-monsters-party-3-146-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/little-monsters-party-3-146-3/4x6/preview-zh.webp",
+          "ko": "/templates/little-monsters-party-3-146-3/4x6/preview-ko.webp",
+          "en": "/templates/little-monsters-party-3-146-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "54b90740-ee9a-527b-9767-5fe85594a21d",
+  "slug": "blue-watercolor-double-happiness-4-113-4",
+  "name": {
+    "zh": "蓝色水彩囍字 · 4",
+    "ko": "블루 수채화 쌍희 · 4",
+    "en": "Blue Watercolor Double Happiness · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:26:25.692Z",
+  "updatedAt": "2026-11-23T12:30:35.389Z",
+  "downloads": 0,
+  "series": "p113",
+  "layouts": [
+    {
+      "id": "p113-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/blue-watercolor-double-happiness-4-113-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1077.1,
+          "y": 694.9,
+          "w": 470.1,
+          "h": 40,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 32,
+          "minSize": 16,
+          "color": "#294E5D",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-x1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 825.6,
+          "y": 540.2,
+          "w": 964.8,
+          "h": 109.6,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 73.1,
+          "minSize": 32.9,
+          "color": "#5A7782",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/blue-watercolor-double-happiness-4-113-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/blue-watercolor-double-happiness-4-113-4/welcome/sample-zh.webp",
+          "ko": "/templates/blue-watercolor-double-happiness-4-113-4/welcome/sample-ko.webp",
+          "en": "/templates/blue-watercolor-double-happiness-4-113-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/blue-watercolor-double-happiness-4-113-4/welcome/preview-zh.webp",
+          "ko": "/templates/blue-watercolor-double-happiness-4-113-4/welcome/preview-ko.webp",
+          "en": "/templates/blue-watercolor-double-happiness-4-113-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

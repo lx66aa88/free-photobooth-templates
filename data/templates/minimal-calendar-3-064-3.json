@@ -1,0 +1,181 @@
+{
+  "id": "38bd8ddd-ddf1-5cd2-8301-cd8ec9b0f046",
+  "slug": "minimal-calendar-3-064-3",
+  "name": {
+    "zh": "简约日历 · 3",
+    "ko": "미니멀 캘린더 · 3",
+    "en": "Minimal Calendar · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:36.692Z",
+  "updatedAt": "2026-11-23T12:30:35.246Z",
+  "series": "p064",
+  "layouts": [
+    {
+      "id": "p064-3-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/minimal-calendar-3-064-3/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|long}}",
+          "x": 784,
+          "y": 617.2,
+          "w": 418.6,
+          "h": 41.7,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 33.3,
+          "minSize": 16.7,
+          "color": "#010101",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "{{groom}} . {{bride}}",
+          "x": 567,
+          "y": 437,
+          "w": 852,
+          "h": 138,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 36,
+          "minSize": 18,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-7",
+          "role": "custom",
+          "text": "Welcome to our wedding",
+          "x": 726,
+          "y": 693.9,
+          "w": 505.4,
+          "h": 48.3,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 33.3,
+          "minSize": 16.7,
+          "color": "#333333",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-8",
+          "role": "custom",
+          "text": "the wedding of",
+          "x": 765,
+          "y": 247.5,
+          "w": 421.2,
+          "h": 177.1,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 33.3,
+          "minSize": 16.7,
+          "color": "#333333",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-6",
+          "role": "custom",
+          "text": "＆",
+          "x": 960,
+          "y": 488.5,
+          "w": 25.9,
+          "h": 45,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 36,
+          "minSize": 18,
+          "color": "#030303",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/minimal-calendar-3-064-3/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/minimal-calendar-3-064-3/welcome/sample-zh.webp",
+          "ko": "/templates/minimal-calendar-3-064-3/welcome/sample-ko.webp",
+          "en": "/templates/minimal-calendar-3-064-3/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/minimal-calendar-3-064-3/welcome/preview-zh.webp",
+          "ko": "/templates/minimal-calendar-3-064-3/welcome/preview-ko.webp",
+          "en": "/templates/minimal-calendar-3-064-3/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}
