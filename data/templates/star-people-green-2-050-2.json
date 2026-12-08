@@ -1,0 +1,154 @@
+{
+  "id": "52a1a5a2-9937-558f-ac87-604d84929ef3",
+  "slug": "star-people-green-2-050-2",
+  "name": {
+    "zh": "星星人墨绿 · 2",
+    "ko": "스타 피플 그린 · 2",
+    "en": "Star People Green · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "green"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:10.692Z",
+  "updatedAt": "2026-11-23T12:30:35.225Z",
+  "downloads": 0,
+  "series": "p050",
+  "layouts": [
+    {
+      "id": "p050-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/star-people-green-2-050-2/4x6/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/star-people-green-2-050-2/4x6/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 136,
+          "y": 72,
+          "w": 928,
+          "h": 624,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 136,
+          "y": 728,
+          "w": 936,
+          "h": 632,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15,
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome to our wedding",
+          "x": 100,
+          "y": 1450,
+          "w": 590,
+          "h": 70,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 60,
+          "color": "#FFFFFF",
+          "minSize": 27
+        },
+        {
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15,
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 85,
+          "y": 1528,
+          "w": 610,
+          "h": 97,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 72,
+          "color": "#FFFFFF",
+          "minSize": 32.4
+        },
+        {
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15,
+          "id": "date-3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 245,
+          "y": 1665,
+          "w": 300,
+          "h": 55,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 42,
+          "color": "#FFFFFF",
+          "minSize": 18.9
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/star-people-green-2-050-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/star-people-green-2-050-2/4x6/sample-zh.webp",
+          "ko": "/templates/star-people-green-2-050-2/4x6/sample-ko.webp",
+          "en": "/templates/star-people-green-2-050-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/star-people-green-2-050-2/4x6/preview-zh.webp",
+          "ko": "/templates/star-people-green-2-050-2/4x6/preview-ko.webp",
+          "en": "/templates/star-people-green-2-050-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

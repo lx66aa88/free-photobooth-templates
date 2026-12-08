@@ -1,0 +1,133 @@
+{
+  "id": "8d1982ad-c554-50b3-99fd-712d399fd0c5",
+  "slug": "liu-duck-4-058-4",
+  "name": {
+    "zh": "小刘鸭 · 4",
+    "ko": "리우덕 · 4",
+    "en": "Liu Duck · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:50.692Z",
+  "updatedAt": "2026-11-23T12:30:35.238Z",
+  "downloads": 0,
+  "series": "p058",
+  "layouts": [
+    {
+      "id": "p058-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/liu-duck-4-058-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 640,
+          "y": 315.8,
+          "w": 640,
+          "h": 69.6,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 55.7,
+          "minSize": 27.9,
+          "color": "#111111",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 630,
+          "y": 402.4,
+          "w": 660,
+          "h": 45.1,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 36.1,
+          "minSize": 18,
+          "color": "#222222",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 760,
+          "y": 946,
+          "w": 400,
+          "h": 36,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 28,
+          "minSize": 12.6,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/liu-duck-4-058-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/liu-duck-4-058-4/welcome/sample-zh.webp",
+          "ko": "/templates/liu-duck-4-058-4/welcome/sample-ko.webp",
+          "en": "/templates/liu-duck-4-058-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/liu-duck-4-058-4/welcome/preview-zh.webp",
+          "ko": "/templates/liu-duck-4-058-4/welcome/preview-ko.webp",
+          "en": "/templates/liu-duck-4-058-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

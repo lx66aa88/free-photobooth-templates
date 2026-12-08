@@ -1,0 +1,117 @@
+{
+  "id": "24246cf0-cecd-5e55-bf78-ff948b49fee8",
+  "slug": "pink-gingham-bear-055-1",
+  "name": {
+    "zh": "粉格子小熊",
+    "ko": "핑크 체크 곰돌이",
+    "en": "Pink Gingham Bear"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:03.692Z",
+  "updatedAt": "2026-11-23T12:30:35.230Z",
+  "downloads": 0,
+  "series": "p055",
+  "layouts": [
+    {
+      "id": "p055-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-gingham-bear-055-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 796,
+          "y": 126,
+          "w": 952,
+          "h": 947,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 189,
+          "y": 304,
+          "w": 400,
+          "h": 54,
+          "rotation": 0,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Nanum Pen Script"
+            ],
+            "weight": 400
+          },
+          "size": 46,
+          "minSize": 20.7,
+          "color": "#E01B5B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 289,
+          "y": 362,
+          "w": 200,
+          "h": 38,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 32,
+          "minSize": 14.4,
+          "color": "#E01B5B",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-gingham-bear-055-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-gingham-bear-055-1/6x4/sample-zh.webp",
+          "ko": "/templates/pink-gingham-bear-055-1/6x4/sample-ko.webp",
+          "en": "/templates/pink-gingham-bear-055-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-gingham-bear-055-1/6x4/preview-zh.webp",
+          "ko": "/templates/pink-gingham-bear-055-1/6x4/preview-ko.webp",
+          "en": "/templates/pink-gingham-bear-055-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "fe547700-77dc-51e3-89be-cd72dcc0ec32",
+  "slug": "fox-bunny-057-1",
+  "name": {
+    "zh": "狐狸兔子",
+    "ko": "여우와 토끼",
+    "en": "Fox & Bunny"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:56.692Z",
+  "updatedAt": "2026-11-23T12:30:35.234Z",
+  "downloads": 0,
+  "series": "p057",
+  "layouts": [
+    {
+      "id": "p057-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/fox-bunny-057-1/6x4/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/fox-bunny-057-1/6x4/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 64,
+          "y": 128,
+          "w": 1320,
+          "h": 944,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}}\n{{bride}}",
+          "x": 1403,
+          "y": 349,
+          "w": 336,
+          "h": 160,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 66,
+          "minSize": 29.7,
+          "color": "#B9646F",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1431,
+          "y": 523,
+          "w": 270,
+          "h": 42,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 30,
+          "minSize": 13.5,
+          "color": "#B9646F",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/fox-bunny-057-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/fox-bunny-057-1/6x4/sample-zh.webp",
+          "ko": "/templates/fox-bunny-057-1/6x4/sample-ko.webp",
+          "en": "/templates/fox-bunny-057-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/fox-bunny-057-1/6x4/preview-zh.webp",
+          "ko": "/templates/fox-bunny-057-1/6x4/preview-ko.webp",
+          "en": "/templates/fox-bunny-057-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

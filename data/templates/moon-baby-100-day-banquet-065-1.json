@@ -1,0 +1,201 @@
+{
+  "id": "b8d77a81-b717-5c58-8a92-001be89940a0",
+  "slug": "moon-baby-100-day-banquet-065-1",
+  "name": {
+    "zh": "月亮宝宝百日宴",
+    "ko": "달 아기 백일잔치",
+    "en": "Moon Baby 100-Day Banquet"
+  },
+  "category": "first-birthday",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:34.692Z",
+  "updatedAt": "2026-11-23T12:30:35.247Z",
+  "downloads": 0,
+  "series": "p065",
+  "layouts": [
+    {
+      "id": "p065-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/moon-baby-100-day-banquet-065-1/4x6/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/moon-baby-100-day-banquet-065-1/4x6/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 96,
+          "y": 360,
+          "w": 1008,
+          "h": 880,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 606,
+          "y": 1252,
+          "w": 501,
+          "h": 369,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "name-1",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 350,
+          "y": 218,
+          "w": 500,
+          "h": 118,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 100,
+          "minSize": 45,
+          "color": "#111111",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "日期/Day",
+          "x": 232.6,
+          "y": 1262.4,
+          "w": 200.9,
+          "h": 59.2,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 47.3,
+          "minSize": 23.7,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 161.9,
+          "y": 1333.3,
+          "w": 330.2,
+          "h": 41.4,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 30.6,
+          "minSize": 15.3,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "地点/site",
+          "x": 232.6,
+          "y": 1450.4,
+          "w": 200.9,
+          "h": 59.2,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 47.3,
+          "minSize": 23.7,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "venue-4",
+          "role": "venue",
+          "text": "{{venue}}",
+          "x": 145,
+          "y": 1521,
+          "w": 400,
+          "h": 44,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 30.6,
+          "minSize": 13.8,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/moon-baby-100-day-banquet-065-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/moon-baby-100-day-banquet-065-1/4x6/sample-zh.webp",
+          "ko": "/templates/moon-baby-100-day-banquet-065-1/4x6/sample-ko.webp",
+          "en": "/templates/moon-baby-100-day-banquet-065-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/moon-baby-100-day-banquet-065-1/4x6/preview-zh.webp",
+          "ko": "/templates/moon-baby-100-day-banquet-065-1/4x6/preview-ko.webp",
+          "en": "/templates/moon-baby-100-day-banquet-065-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

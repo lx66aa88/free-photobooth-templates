@@ -108,6 +108,7 @@ const BY_CATEGORY: Record<string, string> = {
   graduation: 'grad',
   corporate: 'group',
   holiday: 'group',
+  general: 'group',
 };
 
 /** 生成全部示例照片，返回 { 文件名: SVG } 和 { 场景: URL 列表 } */

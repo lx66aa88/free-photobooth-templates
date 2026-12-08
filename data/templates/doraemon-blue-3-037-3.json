@@ -1,0 +1,70 @@
+{
+  "id": "c394faeb-36fb-586e-a188-daee79f3633e",
+  "slug": "doraemon-blue-3-037-3",
+  "name": {
+    "zh": "哆啦A梦童趣蓝 · 3",
+    "ko": "도라에몽 블루 · 3",
+    "en": "Doraemon Blue · 3"
+  },
+  "category": "general",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:43.692Z",
+  "updatedAt": "2026-11-23T12:30:35.204Z",
+  "downloads": 0,
+  "series": "p037",
+  "layouts": [
+    {
+      "id": "p037-3-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/doraemon-blue-3-037-3/6x4/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/doraemon-blue-3-037-3/6x4/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 88,
+          "y": 64,
+          "w": 1632,
+          "h": 1088,
+          "rotation": 0
+        }
+      ],
+      "texts": [],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/doraemon-blue-3-037-3/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/doraemon-blue-3-037-3/6x4/sample-zh.webp",
+          "ko": "/templates/doraemon-blue-3-037-3/6x4/sample-ko.webp",
+          "en": "/templates/doraemon-blue-3-037-3/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/doraemon-blue-3-037-3/6x4/preview-zh.webp",
+          "ko": "/templates/doraemon-blue-3-037-3/6x4/preview-ko.webp",
+          "en": "/templates/doraemon-blue-3-037-3/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

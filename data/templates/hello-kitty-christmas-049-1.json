@@ -1,0 +1,70 @@
+{
+  "id": "5da04ffb-1db4-590a-86f9-8614cc62f858",
+  "slug": "hello-kitty-christmas-049-1",
+  "name": {
+    "zh": "Hello Kitty 圣诞",
+    "ko": "헬로키티 크리스마스",
+    "en": "Hello Kitty Christmas"
+  },
+  "category": "holiday",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:14.692Z",
+  "updatedAt": "2026-11-23T12:30:35.222Z",
+  "downloads": 0,
+  "series": "p049",
+  "layouts": [
+    {
+      "id": "p049-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/hello-kitty-christmas-049-1/6x4/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/hello-kitty-christmas-049-1/6x4/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 248,
+          "y": 56,
+          "w": 1344,
+          "h": 1088,
+          "rotation": 0
+        }
+      ],
+      "texts": [],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/hello-kitty-christmas-049-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/hello-kitty-christmas-049-1/6x4/sample-zh.webp",
+          "ko": "/templates/hello-kitty-christmas-049-1/6x4/sample-ko.webp",
+          "en": "/templates/hello-kitty-christmas-049-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/hello-kitty-christmas-049-1/6x4/preview-zh.webp",
+          "ko": "/templates/hello-kitty-christmas-049-1/6x4/preview-ko.webp",
+          "en": "/templates/hello-kitty-christmas-049-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

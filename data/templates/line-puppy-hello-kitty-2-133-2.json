@@ -1,0 +1,122 @@
+{
+  "id": "99219e8a-9796-5cec-9a89-bcbabba727fa",
+  "slug": "line-puppy-hello-kitty-2-133-2",
+  "name": {
+    "zh": "线条小狗 Hello Kitty · 2",
+    "ko": "라인 강아지 헬로키티 · 2",
+    "en": "Line Puppy & Hello Kitty · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon",
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:52.692Z",
+  "updatedAt": "2026-11-23T12:30:35.485Z",
+  "downloads": 0,
+  "series": "p133",
+  "layouts": [
+    {
+      "id": "p133-2-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/line-puppy-hello-kitty-2-133-2/6x4/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/line-puppy-hello-kitty-2-133-2/6x4/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 113,
+          "y": 40,
+          "w": 1571,
+          "h": 1048,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 740,
+          "y": 1090,
+          "w": 530,
+          "h": 50,
+          "rotation": 0,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Noto Sans KR"
+            ],
+            "weight": 400
+          },
+          "size": 44,
+          "minSize": 20,
+          "color": "#D65776",
+          "align": "right",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15,
+          "letterSpacing": 100
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1300,
+          "y": 1091,
+          "w": 300,
+          "h": 48,
+          "rotation": 0,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Noto Sans KR"
+            ],
+            "weight": 400
+          },
+          "size": 38,
+          "minSize": 17,
+          "color": "#D65776",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15,
+          "letterSpacing": 80
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/line-puppy-hello-kitty-2-133-2/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/line-puppy-hello-kitty-2-133-2/6x4/sample-zh.webp",
+          "ko": "/templates/line-puppy-hello-kitty-2-133-2/6x4/sample-ko.webp",
+          "en": "/templates/line-puppy-hello-kitty-2-133-2/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/line-puppy-hello-kitty-2-133-2/6x4/preview-zh.webp",
+          "ko": "/templates/line-puppy-hello-kitty-2-133-2/6x4/preview-ko.webp",
+          "en": "/templates/line-puppy-hello-kitty-2-133-2/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

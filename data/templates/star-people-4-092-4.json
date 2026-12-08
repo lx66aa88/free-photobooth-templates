@@ -1,0 +1,286 @@
+{
+  "id": "7eedfa22-f442-5bf1-adc6-d191fcf74f7e",
+  "slug": "star-people-4-092-4",
+  "name": {
+    "zh": "星星人 · 4",
+    "ko": "스타 피플 · 4",
+    "en": "Star People · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:51.692Z",
+  "updatedAt": "2026-11-23T12:30:35.339Z",
+  "downloads": 0,
+  "series": "p092",
+  "layouts": [
+    {
+      "id": "p092-4-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/star-people-4-092-4/4x6/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/star-people-4-092-4/4x6/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 64,
+          "y": 56,
+          "w": 496,
+          "h": 384,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 640,
+          "y": 56,
+          "w": 496,
+          "h": 384,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 64,
+          "y": 456,
+          "w": 504,
+          "h": 384,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 640,
+          "y": 456,
+          "w": 496,
+          "h": 384,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 72,
+          "y": 856,
+          "w": 496,
+          "h": 384,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 640,
+          "y": 856,
+          "w": 496,
+          "h": 384,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15,
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome to our wedding",
+          "x": 70,
+          "y": 60,
+          "w": 500,
+          "h": 60,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 52,
+          "color": "#7EC6E9",
+          "minSize": 23.4
+        },
+        {
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15,
+          "id": "custom-2",
+          "role": "custom",
+          "text": "Welcome to our wedding",
+          "x": 640,
+          "y": 60,
+          "w": 500,
+          "h": 60,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 52,
+          "color": "#7EC6E9",
+          "minSize": 23.4
+        },
+        {
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15,
+          "id": "names-3",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 640,
+          "y": 1236,
+          "w": 500,
+          "h": 82,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 64,
+          "color": "#7EC6E9",
+          "minSize": 28.8
+        },
+        {
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15,
+          "id": "date-4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 790,
+          "y": 1320,
+          "w": 210,
+          "h": 50,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 38,
+          "color": "#7EC6E9",
+          "minSize": 17.1
+        },
+        {
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15,
+          "id": "names-5",
+          "role": "names",
+          "text": "{{groom}}",
+          "x": 60,
+          "y": 1262,
+          "w": 330,
+          "h": 110,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 86,
+          "color": "#7EC6E9",
+          "minSize": 38.7
+        },
+        {
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15,
+          "id": "date-6",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 250,
+          "y": 1422,
+          "w": 330,
+          "h": 72,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 54,
+          "color": "#7EC6E9",
+          "minSize": 24.3
+        },
+        {
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15,
+          "id": "names-7",
+          "role": "names",
+          "text": "& {{bride}}",
+          "x": 230,
+          "y": 1520,
+          "w": 350,
+          "h": 105,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 80,
+          "color": "#7EC6E9",
+          "minSize": 36
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/star-people-4-092-4/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/star-people-4-092-4/4x6/sample-zh.webp",
+          "ko": "/templates/star-people-4-092-4/4x6/sample-ko.webp",
+          "en": "/templates/star-people-4-092-4/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/star-people-4-092-4/4x6/preview-zh.webp",
+          "ko": "/templates/star-people-4-092-4/4x6/preview-ko.webp",
+          "en": "/templates/star-people-4-092-4/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

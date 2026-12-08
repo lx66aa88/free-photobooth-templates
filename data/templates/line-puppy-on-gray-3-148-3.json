@@ -1,0 +1,59 @@
+{
+  "id": "47c21681-5753-5b1d-8b4b-e213a91d24c3",
+  "slug": "line-puppy-on-gray-3-148-3",
+  "name": {
+    "zh": "灰底线条小狗 · 3",
+    "ko": "그레이 바탕 라인 강아지 · 3",
+    "en": "Line Puppy on Gray · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon",
+    "minimal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:23:50.692Z",
+  "updatedAt": "2026-11-23T12:30:35.520Z",
+  "downloads": 0,
+  "series": "p148",
+  "layouts": [
+    {
+      "id": "p148-3-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/line-puppy-on-gray-3-148-3/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/line-puppy-on-gray-3-148-3/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/line-puppy-on-gray-3-148-3/welcome/sample-zh.webp",
+          "ko": "/templates/line-puppy-on-gray-3-148-3/welcome/sample-ko.webp",
+          "en": "/templates/line-puppy-on-gray-3-148-3/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/line-puppy-on-gray-3-148-3/welcome/preview-zh.webp",
+          "ko": "/templates/line-puppy-on-gray-3-148-3/welcome/preview-ko.webp",
+          "en": "/templates/line-puppy-on-gray-3-148-3/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

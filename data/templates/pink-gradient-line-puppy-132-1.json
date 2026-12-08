@@ -1,0 +1,118 @@
+{
+  "id": "081abec0-67ee-5a99-a242-5d32213c1b04",
+  "slug": "pink-gradient-line-puppy-132-1",
+  "name": {
+    "zh": "粉色渐变线条小狗",
+    "ko": "핑크 그라데이션 라인 강아지",
+    "en": "Pink Gradient Line Puppy"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon",
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:57.692Z",
+  "updatedAt": "2026-11-23T12:30:35.483Z",
+  "downloads": 0,
+  "series": "p132",
+  "layouts": [
+    {
+      "id": "p132-1-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-gradient-line-puppy-132-1/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 796,
+          "y": 126,
+          "w": 952,
+          "h": 952,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 239,
+          "y": 265,
+          "w": 300,
+          "h": 50,
+          "rotation": 0,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Nanum Pen Script"
+            ],
+            "weight": 400
+          },
+          "size": 42,
+          "minSize": 18.9,
+          "color": "#D7275C",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 299,
+          "y": 319,
+          "w": 180,
+          "h": 36,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 30,
+          "minSize": 13.5,
+          "color": "#D7275C",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-gradient-line-puppy-132-1/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-gradient-line-puppy-132-1/6x4/sample-zh.webp",
+          "ko": "/templates/pink-gradient-line-puppy-132-1/6x4/sample-ko.webp",
+          "en": "/templates/pink-gradient-line-puppy-132-1/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-gradient-line-puppy-132-1/6x4/preview-zh.webp",
+          "ko": "/templates/pink-gradient-line-puppy-132-1/6x4/preview-ko.webp",
+          "en": "/templates/pink-gradient-line-puppy-132-1/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

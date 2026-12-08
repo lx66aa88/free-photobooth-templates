@@ -1,0 +1,140 @@
+{
+  "id": "1a3589e2-0ba6-5673-95bd-c0c0eb93b242",
+  "slug": "purple-bubu-dudu-engagement-035-1",
+  "name": {
+    "zh": "紫色一二布布订婚宴",
+    "ko": "퍼플 부부두두 약혼식",
+    "en": "Purple Bubu & Dudu Engagement"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "purple"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:51.692Z",
+  "updatedAt": "2026-11-23T12:30:35.198Z",
+  "downloads": 0,
+  "series": "p035",
+  "layouts": [
+    {
+      "id": "p035-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/purple-bubu-dudu-engagement-035-1/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 24,
+          "y": 816,
+          "w": 552,
+          "h": 408,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 624,
+          "y": 816,
+          "w": 552,
+          "h": 408,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 16,
+          "y": 1256,
+          "w": 560,
+          "h": 416,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 616,
+          "y": 1256,
+          "w": 560,
+          "h": 416,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.25,
+          "id": "custom-1",
+          "role": "custom",
+          "text": "欢迎参加我们的\n订婚宴",
+          "x": 60,
+          "y": 100,
+          "w": 480,
+          "h": 190,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Noto Sans KR"
+            ],
+            "weight": 400
+          },
+          "size": 68,
+          "color": "#7F66A3",
+          "minSize": 30.6
+        },
+        {
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.25,
+          "id": "custom-2",
+          "role": "custom",
+          "text": "欢迎参加我们的\n订婚宴",
+          "x": 660,
+          "y": 100,
+          "w": 480,
+          "h": 190,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Noto Sans KR"
+            ],
+            "weight": 400
+          },
+          "size": 68,
+          "color": "#7F66A3",
+          "minSize": 30.6
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/purple-bubu-dudu-engagement-035-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/purple-bubu-dudu-engagement-035-1/4x6/sample-zh.webp",
+          "ko": "/templates/purple-bubu-dudu-engagement-035-1/4x6/sample-ko.webp",
+          "en": "/templates/purple-bubu-dudu-engagement-035-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/purple-bubu-dudu-engagement-035-1/4x6/preview-zh.webp",
+          "ko": "/templates/purple-bubu-dudu-engagement-035-1/4x6/preview-ko.webp",
+          "en": "/templates/purple-bubu-dudu-engagement-035-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

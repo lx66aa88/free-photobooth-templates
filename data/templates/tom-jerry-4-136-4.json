@@ -1,0 +1,238 @@
+{
+  "id": "0fa4bbb0-7049-5444-a003-587aa2056fd5",
+  "slug": "tom-jerry-4-136-4",
+  "name": {
+    "zh": "猫和老鼠 · 4",
+    "ko": "톰과 제리 · 4",
+    "en": "Tom & Jerry · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:38.692Z",
+  "updatedAt": "2026-11-23T12:30:35.493Z",
+  "downloads": 0,
+  "series": "p136",
+  "layouts": [
+    {
+      "id": "p136-4-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/tom-jerry-4-136-4/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 1072,
+          "y": 96,
+          "w": 665,
+          "h": 443,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 81,
+          "y": 101,
+          "w": 670,
+          "h": 443,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 81,
+          "y": 670,
+          "w": 665,
+          "h": 443,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 1067,
+          "y": 670,
+          "w": 670,
+          "h": 443,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}}",
+          "x": 766,
+          "y": 224,
+          "w": 150,
+          "h": 60,
+          "rotation": 0,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Nanum Pen Script"
+            ],
+            "weight": 400
+          },
+          "size": 60,
+          "minSize": 27,
+          "color": "#E4202C",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{bride}}",
+          "x": 915,
+          "y": 422,
+          "w": 135,
+          "h": 62,
+          "rotation": 0,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Nanum Pen Script"
+            ],
+            "weight": 400
+          },
+          "size": 58,
+          "minSize": 26.1,
+          "color": "#E4202C",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 836,
+          "y": 505,
+          "w": 140,
+          "h": 32,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 26,
+          "minSize": 11.7,
+          "color": "#E4202C",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-4",
+          "role": "names",
+          "text": "{{groom}}",
+          "x": 772,
+          "y": 798,
+          "w": 150,
+          "h": 60,
+          "rotation": 0,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Nanum Pen Script"
+            ],
+            "weight": 400
+          },
+          "size": 60,
+          "minSize": 27,
+          "color": "#E4202C",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-5",
+          "role": "names",
+          "text": "{{bride}}",
+          "x": 921,
+          "y": 996,
+          "w": 135,
+          "h": 62,
+          "rotation": 0,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Nanum Pen Script"
+            ],
+            "weight": 400
+          },
+          "size": 58,
+          "minSize": 26.1,
+          "color": "#E4202C",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-6",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 842,
+          "y": 1079,
+          "w": 140,
+          "h": 32,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 26,
+          "minSize": 11.7,
+          "color": "#E4202C",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/tom-jerry-4-136-4/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/tom-jerry-4-136-4/6x4/sample-zh.webp",
+          "ko": "/templates/tom-jerry-4-136-4/6x4/sample-ko.webp",
+          "en": "/templates/tom-jerry-4-136-4/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/tom-jerry-4-136-4/6x4/preview-zh.webp",
+          "ko": "/templates/tom-jerry-4-136-4/6x4/preview-ko.webp",
+          "en": "/templates/tom-jerry-4-136-4/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

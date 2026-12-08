@@ -1,0 +1,211 @@
+{
+  "id": "193b0f59-334e-5de3-8dc9-718a763a0d24",
+  "slug": "pop-mart-toys-2-041-2",
+  "name": {
+    "zh": "泡泡玛特潮玩 · 2",
+    "ko": "팝마트 피규어 · 2",
+    "en": "Pop Mart Toys · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:31.692Z",
+  "updatedAt": "2026-11-23T12:30:35.211Z",
+  "downloads": 0,
+  "series": "p041",
+  "layouts": [
+    {
+      "id": "p041-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pop-mart-toys-2-041-2/4x6/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/pop-mart-toys-2-041-2/4x6/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 48,
+          "y": 112,
+          "w": 508,
+          "h": 440,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 648,
+          "y": 112,
+          "w": 504,
+          "h": 440,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 52,
+          "y": 588,
+          "w": 500,
+          "h": 444,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 648,
+          "y": 588,
+          "w": 496,
+          "h": 444,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 48,
+          "y": 1064,
+          "w": 508,
+          "h": 444,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 644,
+          "y": 1064,
+          "w": 508,
+          "h": 444,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 122,
+          "y": 1522,
+          "w": 355,
+          "h": 100,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 68,
+          "minSize": 30.6,
+          "color": "#FDEBBC",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 99.5,
+          "y": 1660,
+          "w": 400,
+          "h": 72,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 56,
+          "minSize": 25.2,
+          "color": "#FDEBBC",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-3",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 724,
+          "y": 1522,
+          "w": 355,
+          "h": 100,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 68,
+          "minSize": 30.6,
+          "color": "#FDEBBC",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 701.5,
+          "y": 1660,
+          "w": 400,
+          "h": 72,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 56,
+          "minSize": 25.2,
+          "color": "#89011F",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pop-mart-toys-2-041-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/pop-mart-toys-2-041-2/4x6/sample-zh.webp",
+          "ko": "/templates/pop-mart-toys-2-041-2/4x6/sample-ko.webp",
+          "en": "/templates/pop-mart-toys-2-041-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pop-mart-toys-2-041-2/4x6/preview-zh.webp",
+          "ko": "/templates/pop-mart-toys-2-041-2/4x6/preview-ko.webp",
+          "en": "/templates/pop-mart-toys-2-041-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

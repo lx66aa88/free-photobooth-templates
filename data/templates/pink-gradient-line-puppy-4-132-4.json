@@ -1,0 +1,109 @@
+{
+  "id": "47a921c1-eaf0-547c-b707-cea09bf72084",
+  "slug": "pink-gradient-line-puppy-4-132-4",
+  "name": {
+    "zh": "粉色渐变线条小狗 · 4",
+    "ko": "핑크 그라데이션 라인 강아지 · 4",
+    "en": "Pink Gradient Line Puppy · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon",
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:54.692Z",
+  "updatedAt": "2026-11-23T12:30:35.484Z",
+  "downloads": 0,
+  "series": "p132",
+  "layouts": [
+    {
+      "id": "p132-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-gradient-line-puppy-4-132-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 608,
+          "y": 290,
+          "w": 700,
+          "h": 44,
+          "rotation": 0,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Nanum Pen Script"
+            ],
+            "weight": 400
+          },
+          "size": 40,
+          "minSize": 18,
+          "color": "#D7275C",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 808,
+          "y": 944,
+          "w": 300,
+          "h": 38,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 32,
+          "minSize": 14.4,
+          "color": "#D7275C",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-gradient-line-puppy-4-132-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-gradient-line-puppy-4-132-4/welcome/sample-zh.webp",
+          "ko": "/templates/pink-gradient-line-puppy-4-132-4/welcome/sample-ko.webp",
+          "en": "/templates/pink-gradient-line-puppy-4-132-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-gradient-line-puppy-4-132-4/welcome/preview-zh.webp",
+          "ko": "/templates/pink-gradient-line-puppy-4-132-4/welcome/preview-ko.webp",
+          "en": "/templates/pink-gradient-line-puppy-4-132-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

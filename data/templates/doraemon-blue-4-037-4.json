@@ -1,0 +1,110 @@
+{
+  "id": "9e5e0eeb-ba34-5863-80e4-bf26a877984a",
+  "slug": "doraemon-blue-4-037-4",
+  "name": {
+    "zh": "哆啦A梦童趣蓝 · 4",
+    "ko": "도라에몽 블루 · 4",
+    "en": "Doraemon Blue · 4"
+  },
+  "category": "general",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:30:42.692Z",
+  "updatedAt": "2026-11-23T12:30:35.204Z",
+  "downloads": 0,
+  "series": "p037",
+  "layouts": [
+    {
+      "id": "p037-4-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/doraemon-blue-4-037-4/4x6/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/doraemon-blue-4-037-4/4x6/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 640,
+          "y": 56,
+          "w": 488,
+          "h": 376,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 80,
+          "y": 64,
+          "w": 480,
+          "h": 368,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 72,
+          "y": 464,
+          "w": 496,
+          "h": 376,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 640,
+          "y": 464,
+          "w": 496,
+          "h": 376,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 72,
+          "y": 864,
+          "w": 488,
+          "h": 376,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 640,
+          "y": 864,
+          "w": 488,
+          "h": 376,
+          "rotation": 0
+        }
+      ],
+      "texts": [],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/doraemon-blue-4-037-4/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/doraemon-blue-4-037-4/4x6/sample-zh.webp",
+          "ko": "/templates/doraemon-blue-4-037-4/4x6/sample-ko.webp",
+          "en": "/templates/doraemon-blue-4-037-4/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/doraemon-blue-4-037-4/4x6/preview-zh.webp",
+          "ko": "/templates/doraemon-blue-4-037-4/4x6/preview-ko.webp",
+          "en": "/templates/doraemon-blue-4-037-4/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

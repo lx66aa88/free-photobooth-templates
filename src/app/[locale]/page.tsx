@@ -78,7 +78,7 @@ export default async function HomePage() {
   // 推荐排序（按系列轮流出场，新老模板交替），每排取前 6 个
   const recommended = sortTemplates(all, 'recommended');
   const weddings = recommended.filter((x) => x.category === 'wedding');
-  const party = recommended.filter((x) => ['birthday', 'first-birthday', 'holiday', 'graduation'].includes(x.category));
+  const party = recommended.filter((x) => ['birthday', 'first-birthday', 'holiday', 'graduation', 'general'].includes(x.category));
   const newest = sortTemplates(all, 'newest');
   const examples = t.raw('examples') as string[];
   const count = (pred: (x: TemplateSummary) => boolean) => all.filter(pred).length;

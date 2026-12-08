@@ -2,14 +2,14 @@
 
 # Free Photo Booth Templates
 
-**387 free, print-ready photo booth templates. Swap the names in your browser, batch-generate a whole guest list, and print. No sign-up, no watermark, MIT licensed.**
+**480 free, print-ready photo booth templates. Swap the names in your browser, batch-generate a whole guest list, and print. No sign-up, no watermark, MIT licensed.**
 
 [**Open the website →**](https://lx66aa88.github.io/free-photobooth-templates/)
 
 English · [简体中文](README.zh-CN.md) · [한국어](README.ko.md)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-d97757)](LICENSE)
-[![Templates](https://img.shields.io/badge/templates-387-141413)](https://lx66aa88.github.io/free-photobooth-templates/en/templates/)
+[![Templates](https://img.shields.io/badge/templates-480-141413)](https://lx66aa88.github.io/free-photobooth-templates/en/templates/)
 [![Deploy](https://github.com/lx66aa88/free-photobooth-templates/actions/workflows/deploy.yml/badge.svg)](https://github.com/lx66aa88/free-photobooth-templates/actions/workflows/deploy.yml)
 
 <img src="public/og/en.png" alt="Free Photo Booth Templates" width="760">
@@ -18,7 +18,7 @@ English · [简体中文](README.zh-CN.md) · [한국어](README.ko.md)
 
 ## What you get
 
-- **387 templates, 411 layouts**: weddings, birthdays, first birthdays (돌잔치 / 周岁宴), graduations, holidays and corporate events
+- **480 templates, 504 layouts**: weddings, birthdays, first birthdays (돌잔치 / 周岁宴), graduations, holidays, corporate events and everyday occasions
 - **Every common format**: 2×6 photo strips, 4×6 portrait, 6×4 landscape and welcome screens
 - **Swap names in seconds**: groom, bride, name, date and venue are variables. Type once and every text on the template updates, with automatic font fitting
 - **Batch generation**: paste a guest list from Excel (or upload CSV / Excel) and download a ZIP with one print file per row

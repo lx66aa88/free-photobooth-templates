@@ -1,0 +1,161 @@
+{
+  "id": "c18ec505-782d-5680-857d-d6370f16a363",
+  "slug": "eggy-party-birthday-060-1",
+  "name": {
+    "zh": "蛋仔派对生日",
+    "ko": "에그 파티 생일",
+    "en": "Eggy Party Birthday"
+  },
+  "category": "birthday",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "green"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:49.692Z",
+  "updatedAt": "2026-11-23T12:30:35.238Z",
+  "downloads": 0,
+  "series": "p060",
+  "layouts": [
+    {
+      "id": "p060-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/eggy-party-birthday-060-1/4x6/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/eggy-party-birthday-060-1/4x6/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 56,
+          "y": 200,
+          "w": 512,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 632,
+          "y": 200,
+          "w": 520,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 56,
+          "y": 576,
+          "w": 512,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 632,
+          "y": 576,
+          "w": 520,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 56,
+          "y": 952,
+          "w": 512,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 632,
+          "y": 952,
+          "w": 520,
+          "h": 344,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15,
+          "id": "name-1",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 190,
+          "y": 1698,
+          "w": 310,
+          "h": 42,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "ZCOOL KuaiLe",
+              "Nanum Pen Script"
+            ],
+            "weight": 600
+          },
+          "size": 37,
+          "color": "#000000",
+          "minSize": 16.7
+        },
+        {
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15,
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 780,
+          "y": 1698,
+          "w": 240,
+          "h": 42,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 34,
+          "color": "#000000",
+          "minSize": 15.3
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/eggy-party-birthday-060-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/eggy-party-birthday-060-1/4x6/sample-zh.webp",
+          "ko": "/templates/eggy-party-birthday-060-1/4x6/sample-ko.webp",
+          "en": "/templates/eggy-party-birthday-060-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/eggy-party-birthday-060-1/4x6/preview-zh.webp",
+          "ko": "/templates/eggy-party-birthday-060-1/4x6/preview-ko.webp",
+          "en": "/templates/eggy-party-birthday-060-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

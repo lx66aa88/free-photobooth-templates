@@ -2,14 +2,14 @@
 
 # 免费照相亭模板库
 
-**387 套免费、可直接打印的照相亭模板。在浏览器里换名字、按名单批量生成、导出就能打印。无需注册、没有水印、MIT 开源。**
+**480 套免费、可直接打印的照相亭模板。在浏览器里换名字、按名单批量生成、导出就能打印。无需注册、没有水印、MIT 开源。**
 
 [**打开网站 →**](https://lx66aa88.github.io/free-photobooth-templates/zh/)
 
 [English](README.md) · 简体中文 · [한국어](README.ko.md)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-d97757)](LICENSE)
-[![Templates](https://img.shields.io/badge/模板-387-141413)](https://lx66aa88.github.io/free-photobooth-templates/zh/templates/)
+[![Templates](https://img.shields.io/badge/模板-480-141413)](https://lx66aa88.github.io/free-photobooth-templates/zh/templates/)
 
 <img src="public/og/zh.png" alt="免费照相亭模板库" width="760">
 
@@ -17,7 +17,7 @@
 
 ## 有什么
 
-- **387 套模板、411 个版式**：婚礼、生日、周岁宴、毕业、节日、企业活动
+- **480 套模板、504 个版式**：婚礼、生日、周岁宴、毕业、节日、企业活动、通用
 - **常用规格都有**：2×6 条状、4×6 竖版、6×4 横版、欢迎屏
 - **几秒换好名字**：新郎、新娘、主角名字、日期、场地都是变量，填一次整张模板自动更新，文字太长会自动缩小
 - **批量生成**：从 Excel 直接粘贴名单（或上传 CSV / Excel），一键下载 ZIP，每行一张打印文件

@@ -1,0 +1,212 @@
+{
+  "id": "2f214ff4-c7a6-542a-baa2-98c2d3680f19",
+  "slug": "purple-line-puppy-134-1",
+  "name": {
+    "zh": "紫色线条小狗",
+    "ko": "퍼플 라인 강아지",
+    "en": "Purple Line Puppy"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon",
+    "minimal"
+  ],
+  "colors": [
+    "purple"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:49.692Z",
+  "updatedAt": "2026-11-23T12:30:35.487Z",
+  "downloads": 0,
+  "series": "p134",
+  "layouts": [
+    {
+      "id": "p134-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/purple-line-puppy-134-1/4x6/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/purple-line-puppy-134-1/4x6/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 72,
+          "y": 256,
+          "w": 504,
+          "h": 312,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 632,
+          "y": 256,
+          "w": 504,
+          "h": 312,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 72,
+          "y": 600,
+          "w": 504,
+          "h": 312,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 632,
+          "y": 600,
+          "w": 504,
+          "h": 312,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 72,
+          "y": 944,
+          "w": 504,
+          "h": 320,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 632,
+          "y": 944,
+          "w": 504,
+          "h": 320,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 190.9,
+          "y": 1628,
+          "w": 252.2,
+          "h": 25.3,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 18.7,
+          "minSize": 9.4,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 761.2,
+          "y": 1628,
+          "w": 249.6,
+          "h": 25.3,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 18.7,
+          "minSize": 9.4,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "monogram-3",
+          "role": "custom",
+          "text": "{{groom|initial}}{{bride|initial}}",
+          "x": 252,
+          "y": 1658,
+          "w": 130,
+          "h": 82,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 84,
+          "minSize": 37.8,
+          "color": "#111111",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "monogram-4",
+          "role": "custom",
+          "text": "{{groom|initial}}{{bride|initial}}",
+          "x": 819,
+          "y": 1658,
+          "w": 130,
+          "h": 82,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 84,
+          "minSize": 37.8,
+          "color": "#111111",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/purple-line-puppy-134-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/purple-line-puppy-134-1/4x6/sample-zh.webp",
+          "ko": "/templates/purple-line-puppy-134-1/4x6/sample-ko.webp",
+          "en": "/templates/purple-line-puppy-134-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/purple-line-puppy-134-1/4x6/preview-zh.webp",
+          "ko": "/templates/purple-line-puppy-134-1/4x6/preview-ko.webp",
+          "en": "/templates/purple-line-puppy-134-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

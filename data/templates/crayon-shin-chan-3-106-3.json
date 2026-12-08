@@ -1,0 +1,117 @@
+{
+  "id": "2277e199-e3e8-5297-b715-c1a4301dcb40",
+  "slug": "crayon-shin-chan-3-106-3",
+  "name": {
+    "zh": "蜡笔小新 · 3",
+    "ko": "짱구 · 3",
+    "en": "Crayon Shin-chan · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:27:03.692Z",
+  "updatedAt": "2026-11-23T12:30:35.366Z",
+  "downloads": 0,
+  "series": "p106",
+  "layouts": [
+    {
+      "id": "p106-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/crayon-shin-chan-3-106-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 88,
+          "y": 112,
+          "w": 1024,
+          "h": 1136,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 64,
+          "y": 1303,
+          "w": 362,
+          "h": 56,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 42,
+          "minSize": 18.9,
+          "color": "#6291C8",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 105,
+          "y": 1364,
+          "w": 280,
+          "h": 40,
+          "rotation": 0,
+          "font": {
+            "family": "Courier Prime",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 700
+          },
+          "size": 32,
+          "minSize": 14.4,
+          "color": "#6291C8",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/crayon-shin-chan-3-106-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/crayon-shin-chan-3-106-3/4x6/sample-zh.webp",
+          "ko": "/templates/crayon-shin-chan-3-106-3/4x6/sample-ko.webp",
+          "en": "/templates/crayon-shin-chan-3-106-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/crayon-shin-chan-3-106-3/4x6/preview-zh.webp",
+          "ko": "/templates/crayon-shin-chan-3-106-3/4x6/preview-ko.webp",
+          "en": "/templates/crayon-shin-chan-3-106-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

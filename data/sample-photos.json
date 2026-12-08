@@ -23,5 +23,9 @@
   "holiday": [
     "/samples/photos/group-1.svg",
     "/samples/photos/group-2.svg"
+  ],
+  "general": [
+    "/samples/photos/group-1.svg",
+    "/samples/photos/group-2.svg"
   ]
 }

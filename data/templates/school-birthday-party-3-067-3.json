@@ -1,0 +1,223 @@
+{
+  "id": "f3ee5483-e2af-56b9-afa2-fccf48d51090",
+  "slug": "school-birthday-party-3-067-3",
+  "name": {
+    "zh": "校园生日会 · 3",
+    "ko": "학교 생일 파티 · 3",
+    "en": "School Birthday Party · 3"
+  },
+  "category": "birthday",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:25.692Z",
+  "updatedAt": "2026-11-23T12:30:35.254Z",
+  "downloads": 0,
+  "series": "p067",
+  "layouts": [
+    {
+      "id": "p067-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/school-birthday-party-3-067-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 80,
+          "y": 240,
+          "w": 424,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 688,
+          "y": 240,
+          "w": 424,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 80,
+          "y": 616,
+          "w": 424,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 688,
+          "y": 616,
+          "w": 424,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 80,
+          "y": 992,
+          "w": 424,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 688,
+          "y": 992,
+          "w": 424,
+          "h": 344,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "name-1",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 60,
+          "y": 101,
+          "w": 452,
+          "h": 50,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 40,
+          "minSize": 18,
+          "color": "#111111",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "name-2",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 684,
+          "y": 101,
+          "w": 452,
+          "h": 50,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 40,
+          "minSize": 18,
+          "color": "#111111",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "studio-3",
+          "role": "studio",
+          "text": "{{studio}}",
+          "x": 90,
+          "y": 1545,
+          "w": 392,
+          "h": 64,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 52,
+          "minSize": 23.4,
+          "color": "#981B2C",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "studio-4",
+          "role": "studio",
+          "text": "{{studio}}",
+          "x": 698,
+          "y": 1551,
+          "w": 392,
+          "h": 64,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 52,
+          "minSize": 23.4,
+          "color": "#981B2C",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [
+        {
+          "id": "logo-1",
+          "x": 206.5,
+          "y": 1355,
+          "w": 160,
+          "h": 160,
+          "rotation": 0,
+          "fit": "contain"
+        },
+        {
+          "id": "logo-2",
+          "x": 814.5,
+          "y": 1361,
+          "w": 160,
+          "h": 160,
+          "rotation": 0,
+          "fit": "contain"
+        }
+      ],
+      "assets": {
+        "thumbnail": "/templates/school-birthday-party-3-067-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/school-birthday-party-3-067-3/4x6/sample-zh.webp",
+          "ko": "/templates/school-birthday-party-3-067-3/4x6/sample-ko.webp",
+          "en": "/templates/school-birthday-party-3-067-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/school-birthday-party-3-067-3/4x6/preview-zh.webp",
+          "ko": "/templates/school-birthday-party-3-067-3/4x6/preview-ko.webp",
+          "en": "/templates/school-birthday-party-3-067-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

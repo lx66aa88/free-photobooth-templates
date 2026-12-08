@@ -34,9 +34,9 @@
         "en": { "name": "Olivia", "message": "Happy 1st Birthday" }
       },
       "graduation": {
-        "zh": { "name": "林一诺", "message": "毕业快乐 · 2026 届" },
-        "ko": { "name": "김지우", "message": "졸업을 축하합니다" },
-        "en": { "name": "Ethan Lee", "message": "Class of 2026" }
+        "zh": { "name": "林一诺", "message": "毕业快乐 · 2026 届", "title": "2026 届毕业典礼" },
+        "ko": { "name": "김지우", "message": "졸업을 축하합니다", "title": "2026 졸업식" },
+        "en": { "name": "Ethan Lee", "message": "Class of 2026", "title": "Commencement 2026" }
       },
       "corporate": {
         "zh": { "title": "2026 年度盛典", "message": "感谢莅临" },

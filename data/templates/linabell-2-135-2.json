@@ -1,0 +1,154 @@
+{
+  "id": "5510fc6b-d016-5808-84eb-5f69ef9bd40d",
+  "slug": "linabell-2-135-2",
+  "name": {
+    "zh": "玲娜贝儿 · 2",
+    "ko": "린나벨 · 2",
+    "en": "LinaBell · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:44.692Z",
+  "updatedAt": "2026-11-23T12:30:35.490Z",
+  "downloads": 0,
+  "series": "p135",
+  "layouts": [
+    {
+      "id": "p135-2-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/linabell-2-135-2/6x4/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/linabell-2-135-2/6x4/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 120,
+          "y": 72,
+          "w": 728,
+          "h": 840,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 944,
+          "y": 232,
+          "w": 768,
+          "h": 688,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-2",
+          "role": "custom",
+          "text": "Welcome \n to our wedding",
+          "x": 1024.2,
+          "y": 60,
+          "w": 427.7,
+          "h": 160.7,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 64.3,
+          "minSize": 32.1,
+          "color": "#DD6C87",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-3",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 485.4,
+          "y": 989,
+          "w": 941.2,
+          "h": 92,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 73.6,
+          "minSize": 36.8,
+          "color": "#DD6C87",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 790.9,
+          "y": 1082.5,
+          "w": 322.3,
+          "h": 57.5,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 46,
+          "minSize": 23,
+          "color": "#DD6C87",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/linabell-2-135-2/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/linabell-2-135-2/6x4/sample-zh.webp",
+          "ko": "/templates/linabell-2-135-2/6x4/sample-ko.webp",
+          "en": "/templates/linabell-2-135-2/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/linabell-2-135-2/6x4/preview-zh.webp",
+          "ko": "/templates/linabell-2-135-2/6x4/preview-ko.webp",
+          "en": "/templates/linabell-2-135-2/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

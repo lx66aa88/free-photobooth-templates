@@ -1,0 +1,122 @@
+{
+  "id": "28344791-8fef-5ede-9135-0b558befdd87",
+  "slug": "liu-duck-2-058-2",
+  "name": {
+    "zh": "小刘鸭 · 2",
+    "ko": "리우덕 · 2",
+    "en": "Liu Duck · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:52.692Z",
+  "updatedAt": "2026-11-23T12:30:35.236Z",
+  "downloads": 0,
+  "series": "p058",
+  "layouts": [
+    {
+      "id": "p058-2-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/liu-duck-2-058-2/6x4/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/liu-duck-2-058-2/6x4/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 184,
+          "y": 144,
+          "w": 1448,
+          "h": 904,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 130,
+          "y": 1064.7,
+          "w": 960,
+          "h": 75.3,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 60.3,
+          "minSize": 30.1,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1100,
+          "y": 1100,
+          "w": 270,
+          "h": 36,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 28,
+          "minSize": 12.6,
+          "color": "#222222",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15,
+          "letterSpacing": 300
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/liu-duck-2-058-2/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/liu-duck-2-058-2/6x4/sample-zh.webp",
+          "ko": "/templates/liu-duck-2-058-2/6x4/sample-ko.webp",
+          "en": "/templates/liu-duck-2-058-2/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/liu-duck-2-058-2/6x4/preview-zh.webp",
+          "ko": "/templates/liu-duck-2-058-2/6x4/preview-ko.webp",
+          "en": "/templates/liu-duck-2-058-2/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "d59edff4-a959-52b9-87ca-0ea5850a8aac",
+  "slug": "linabell-135-1",
+  "name": {
+    "zh": "玲娜贝儿",
+    "ko": "린나벨",
+    "en": "LinaBell"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:45.692Z",
+  "updatedAt": "2026-11-23T12:30:35.489Z",
+  "downloads": 0,
+  "series": "p135",
+  "layouts": [
+    {
+      "id": "p135-1-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/linabell-135-1/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome\n to our wedding",
+          "x": 715.1,
+          "y": 176,
+          "w": 353,
+          "h": 131,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 47.9,
+          "minSize": 24,
+          "color": "#DD6C88",
+          "align": "right",
+          "autoFit": false,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-3",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 340,
+          "y": 498,
+          "w": 520,
+          "h": 58,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 46,
+          "minSize": 20.7,
+          "color": "#DD6C88",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 480,
+          "y": 562,
+          "w": 240,
+          "h": 42,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 34,
+          "minSize": 15.3,
+          "color": "#DD6C88",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/linabell-135-1/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/linabell-135-1/welcome/sample-zh.webp",
+          "ko": "/templates/linabell-135-1/welcome/sample-ko.webp",
+          "en": "/templates/linabell-135-1/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/linabell-135-1/welcome/preview-zh.webp",
+          "ko": "/templates/linabell-135-1/welcome/preview-ko.webp",
+          "en": "/templates/linabell-135-1/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

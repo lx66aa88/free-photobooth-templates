@@ -1,0 +1,103 @@
+{
+  "id": "ccebe09e-b910-522c-bef7-d7c3e2542cdd",
+  "slug": "purple-doodle-all-occasion-2-069-2",
+  "name": {
+    "zh": "紫色手绘通用 · 2",
+    "ko": "퍼플 손그림 범용 · 2",
+    "en": "Purple Doodle All-Occasion · 2"
+  },
+  "category": "general",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:18.692Z",
+  "updatedAt": "2026-11-23T12:30:35.258Z",
+  "downloads": 0,
+  "series": "p069",
+  "layouts": [
+    {
+      "id": "p069-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/purple-doodle-all-occasion-2-069-2/4x6/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/purple-doodle-all-occasion-2-069-2/4x6/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 104,
+          "y": 120,
+          "w": 1032,
+          "h": 704,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 96,
+          "y": 848,
+          "w": 1040,
+          "h": 704,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "studio-1",
+          "role": "studio",
+          "text": "{{studio}}",
+          "x": 395,
+          "y": 1592,
+          "w": 388,
+          "h": 130,
+          "rotation": 0,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Noto Sans KR"
+            ],
+            "weight": 400
+          },
+          "size": 104,
+          "minSize": 46.8,
+          "color": "#A080D0",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/purple-doodle-all-occasion-2-069-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/purple-doodle-all-occasion-2-069-2/4x6/sample-zh.webp",
+          "ko": "/templates/purple-doodle-all-occasion-2-069-2/4x6/sample-ko.webp",
+          "en": "/templates/purple-doodle-all-occasion-2-069-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/purple-doodle-all-occasion-2-069-2/4x6/preview-zh.webp",
+          "ko": "/templates/purple-doodle-all-occasion-2-069-2/4x6/preview-ko.webp",
+          "en": "/templates/purple-doodle-all-occasion-2-069-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

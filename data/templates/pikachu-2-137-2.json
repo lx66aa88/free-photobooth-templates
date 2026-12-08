@@ -1,0 +1,161 @@
+{
+  "id": "7e0361ce-471e-538b-b2f3-4b915321a1a1",
+  "slug": "pikachu-2-137-2",
+  "name": {
+    "zh": "皮卡丘 · 2",
+    "ko": "피카츄 · 2",
+    "en": "Pikachu · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:36.692Z",
+  "updatedAt": "2026-11-23T12:30:35.494Z",
+  "downloads": 0,
+  "series": "p137",
+  "layouts": [
+    {
+      "id": "p137-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pikachu-2-137-2/4x6/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/pikachu-2-137-2/4x6/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 60,
+          "y": 110,
+          "w": 480,
+          "h": 365,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 660,
+          "y": 110,
+          "w": 475,
+          "h": 365,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 60,
+          "y": 515,
+          "w": 480,
+          "h": 365,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 660,
+          "y": 515,
+          "w": 475,
+          "h": 365,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 60,
+          "y": 920,
+          "w": 480,
+          "h": 365,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 660,
+          "y": 920,
+          "w": 475,
+          "h": 365,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 676,
+          "y": 1600,
+          "w": 450,
+          "h": 76,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 66,
+          "minSize": 29.7,
+          "color": "#503A36",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 751,
+          "y": 1690,
+          "w": 300,
+          "h": 48,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 42,
+          "minSize": 18.9,
+          "color": "#503A36",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pikachu-2-137-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/pikachu-2-137-2/4x6/sample-zh.webp",
+          "ko": "/templates/pikachu-2-137-2/4x6/sample-ko.webp",
+          "en": "/templates/pikachu-2-137-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pikachu-2-137-2/4x6/preview-zh.webp",
+          "ko": "/templates/pikachu-2-137-2/4x6/preview-ko.webp",
+          "en": "/templates/pikachu-2-137-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

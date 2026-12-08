@@ -1,0 +1,122 @@
+{
+  "id": "e3fb5ac4-dce0-5301-ab4d-105420931e3f",
+  "slug": "pink-line-puppy-3-145-3",
+  "name": {
+    "zh": "粉色线条小狗 · 3",
+    "ko": "핑크 라인 강아지 · 3",
+    "en": "Pink Line Puppy · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon",
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:01.692Z",
+  "updatedAt": "2026-11-23T12:30:35.514Z",
+  "downloads": 0,
+  "series": "p145",
+  "layouts": [
+    {
+      "id": "p145-3-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-line-puppy-3-145-3/6x4/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/pink-line-puppy-3-145-3/6x4/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 72,
+          "y": 56,
+          "w": 1656,
+          "h": 880,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15,
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 700,
+          "y": 1028,
+          "w": 410,
+          "h": 56,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 46,
+          "color": "#FFFFFF",
+          "minSize": 20.7
+        },
+        {
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15,
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 780,
+          "y": 1088,
+          "w": 250,
+          "h": 44,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 32,
+          "color": "#FFFFFF",
+          "minSize": 14.4
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-line-puppy-3-145-3/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-line-puppy-3-145-3/6x4/sample-zh.webp",
+          "ko": "/templates/pink-line-puppy-3-145-3/6x4/sample-ko.webp",
+          "en": "/templates/pink-line-puppy-3-145-3/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-line-puppy-3-145-3/6x4/preview-zh.webp",
+          "ko": "/templates/pink-line-puppy-3-145-3/6x4/preview-ko.webp",
+          "en": "/templates/pink-line-puppy-3-145-3/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

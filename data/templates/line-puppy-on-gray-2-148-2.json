@@ -1,0 +1,71 @@
+{
+  "id": "97dd3942-5a13-5417-95ff-368ab6709dfb",
+  "slug": "line-puppy-on-gray-2-148-2",
+  "name": {
+    "zh": "灰底线条小狗 · 2",
+    "ko": "그레이 바탕 라인 강아지 · 2",
+    "en": "Line Puppy on Gray · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon",
+    "minimal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:23:51.692Z",
+  "updatedAt": "2026-11-23T12:30:35.520Z",
+  "downloads": 0,
+  "series": "p148",
+  "layouts": [
+    {
+      "id": "p148-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/line-puppy-on-gray-2-148-2/4x6/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/line-puppy-on-gray-2-148-2/4x6/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 56,
+          "y": 184,
+          "w": 1096,
+          "h": 944,
+          "rotation": 0
+        }
+      ],
+      "texts": [],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/line-puppy-on-gray-2-148-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/line-puppy-on-gray-2-148-2/4x6/sample-zh.webp",
+          "ko": "/templates/line-puppy-on-gray-2-148-2/4x6/sample-ko.webp",
+          "en": "/templates/line-puppy-on-gray-2-148-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/line-puppy-on-gray-2-148-2/4x6/preview-zh.webp",
+          "ko": "/templates/line-puppy-on-gray-2-148-2/4x6/preview-ko.webp",
+          "en": "/templates/line-puppy-on-gray-2-148-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "036e153e-4ffa-5b1a-ae44-470545696e6f",
+  "slug": "bupt-graduation-2-070-2",
+  "name": {
+    "zh": "北京邮电毕业 · 2",
+    "ko": "베이징우전대 졸업 · 2",
+    "en": "BUPT Graduation · 2"
+  },
+  "category": "graduation",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "white"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:14.692Z",
+  "updatedAt": "2026-11-23T12:30:35.260Z",
+  "downloads": 0,
+  "series": "p070",
+  "layouts": [
+    {
+      "id": "p070-2-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/bupt-graduation-2-070-2/6x4/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 76,
+          "y": 136,
+          "w": 1158,
+          "h": 937,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "title-1",
+          "role": "title",
+          "text": "{{title}}",
+          "x": 405,
+          "y": 60,
+          "w": 525,
+          "h": 68,
+          "rotation": 0,
+          "font": {
+            "family": "Noto Serif SC",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 56,
+          "minSize": 25.2,
+          "color": "#1E1E1E",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "message-2",
+          "role": "message",
+          "text": "{{message}}",
+          "x": 1290,
+          "y": 470,
+          "w": 450,
+          "h": 240,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Nanum Pen Script"
+            ],
+            "weight": 400
+          },
+          "size": 96,
+          "minSize": 43.2,
+          "color": "#141414",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [
+        {
+          "id": "logo-1",
+          "x": 305,
+          "y": 60,
+          "w": 80,
+          "h": 68,
+          "rotation": 0,
+          "fit": "contain"
+        }
+      ],
+      "assets": {
+        "thumbnail": "/templates/bupt-graduation-2-070-2/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/bupt-graduation-2-070-2/6x4/sample-zh.webp",
+          "ko": "/templates/bupt-graduation-2-070-2/6x4/sample-ko.webp",
+          "en": "/templates/bupt-graduation-2-070-2/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/bupt-graduation-2-070-2/6x4/preview-zh.webp",
+          "ko": "/templates/bupt-graduation-2-070-2/6x4/preview-ko.webp",
+          "en": "/templates/bupt-graduation-2-070-2/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

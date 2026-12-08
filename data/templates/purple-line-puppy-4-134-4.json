@@ -1,0 +1,110 @@
+{
+  "id": "49bec9ba-9458-530d-83f0-6f7dc5f1b557",
+  "slug": "purple-line-puppy-4-134-4",
+  "name": {
+    "zh": "紫色线条小狗 · 4",
+    "ko": "퍼플 라인 강아지 · 4",
+    "en": "Purple Line Puppy · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon",
+    "minimal"
+  ],
+  "colors": [
+    "purple"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:46.692Z",
+  "updatedAt": "2026-11-23T12:30:35.489Z",
+  "downloads": 0,
+  "series": "p134",
+  "layouts": [
+    {
+      "id": "p134-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/purple-line-puppy-4-134-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1099,
+          "y": 318.6,
+          "w": 316.6,
+          "h": 29.1,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 21.5,
+          "minSize": 10.8,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "monogram-2",
+          "role": "custom",
+          "text": "{{groom|initial}}{{bride|initial}}",
+          "x": 878,
+          "y": 334,
+          "w": 154,
+          "h": 128,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 128,
+          "minSize": 57.6,
+          "color": "#111111",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/purple-line-puppy-4-134-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/purple-line-puppy-4-134-4/welcome/sample-zh.webp",
+          "ko": "/templates/purple-line-puppy-4-134-4/welcome/sample-ko.webp",
+          "en": "/templates/purple-line-puppy-4-134-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/purple-line-puppy-4-134-4/welcome/preview-zh.webp",
+          "ko": "/templates/purple-line-puppy-4-134-4/welcome/preview-ko.webp",
+          "en": "/templates/purple-line-puppy-4-134-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

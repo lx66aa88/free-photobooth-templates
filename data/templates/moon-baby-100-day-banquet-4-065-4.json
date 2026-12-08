@@ -1,0 +1,183 @@
+{
+  "id": "59b1c669-2d0d-5f50-97a1-6f8156cbef3f",
+  "slug": "moon-baby-100-day-banquet-4-065-4",
+  "name": {
+    "zh": "月亮宝宝百日宴 · 4",
+    "ko": "달 아기 백일잔치 · 4",
+    "en": "Moon Baby 100-Day Banquet · 4"
+  },
+  "category": "first-birthday",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:31.692Z",
+  "updatedAt": "2026-11-23T12:30:35.249Z",
+  "downloads": 0,
+  "series": "p065",
+  "layouts": [
+    {
+      "id": "p065-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/moon-baby-100-day-banquet-4-065-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "name-1",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 700,
+          "y": 417,
+          "w": 520,
+          "h": 200,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 180,
+          "minSize": 81,
+          "color": "#111111",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-4",
+          "role": "custom",
+          "text": "Hundred Days Banquet",
+          "x": 560.1,
+          "y": 225.8,
+          "w": 790.3,
+          "h": 99.9,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 79.9,
+          "minSize": 40,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "Welcome to the baby's 100-day celebration.",
+          "x": 645,
+          "y": 325.1,
+          "w": 634.3,
+          "h": 35.1,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 28.1,
+          "minSize": 14.1,
+          "color": "#FF9644",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-1",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 816.4,
+          "y": 667.4,
+          "w": 271.4,
+          "h": 32.7,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 24.2,
+          "minSize": 12.1,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-5",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1391,
+          "y": 935.5,
+          "w": 277.8,
+          "h": 48.5,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 35.8,
+          "minSize": 17.9,
+          "color": "#FC9D56",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/moon-baby-100-day-banquet-4-065-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/moon-baby-100-day-banquet-4-065-4/welcome/sample-zh.webp",
+          "ko": "/templates/moon-baby-100-day-banquet-4-065-4/welcome/sample-ko.webp",
+          "en": "/templates/moon-baby-100-day-banquet-4-065-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/moon-baby-100-day-banquet-4-065-4/welcome/preview-zh.webp",
+          "ko": "/templates/moon-baby-100-day-banquet-4-065-4/welcome/preview-ko.webp",
+          "en": "/templates/moon-baby-100-day-banquet-4-065-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

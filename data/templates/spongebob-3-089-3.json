@@ -1,0 +1,161 @@
+{
+  "id": "ad86c653-c9cf-5043-af1f-464d86a47bfe",
+  "slug": "spongebob-3-089-3",
+  "name": {
+    "zh": "海绵宝宝 · 3",
+    "ko": "스폰지밥 · 3",
+    "en": "SpongeBob · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:01.692Z",
+  "updatedAt": "2026-11-23T12:30:35.334Z",
+  "downloads": 0,
+  "series": "p089",
+  "layouts": [
+    {
+      "id": "p089-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/spongebob-3-089-3/4x6/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/spongebob-3-089-3/4x6/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 40,
+          "y": 136,
+          "w": 528,
+          "h": 328,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 632,
+          "y": 136,
+          "w": 528,
+          "h": 336,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 632,
+          "y": 496,
+          "w": 528,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 40,
+          "y": 504,
+          "w": 528,
+          "h": 328,
+          "rotation": 0
+        },
+        {
+          "id": "photo-5",
+          "x": 632,
+          "y": 864,
+          "w": 528,
+          "h": 344,
+          "rotation": 0
+        },
+        {
+          "id": "photo-6",
+          "x": 40,
+          "y": 872,
+          "w": 528,
+          "h": 336,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 650,
+          "y": 1234,
+          "w": 490,
+          "h": 52,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "ZCOOL KuaiLe",
+              "Nanum Pen Script"
+            ],
+            "weight": 600
+          },
+          "size": 42,
+          "minSize": 18.9,
+          "color": "#904F00",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 780,
+          "y": 1284,
+          "w": 250,
+          "h": 32,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "ZCOOL KuaiLe",
+              "Nanum Pen Script"
+            ],
+            "weight": 600
+          },
+          "size": 27,
+          "minSize": 12.2,
+          "color": "#904F00",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/spongebob-3-089-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/spongebob-3-089-3/4x6/sample-zh.webp",
+          "ko": "/templates/spongebob-3-089-3/4x6/sample-ko.webp",
+          "en": "/templates/spongebob-3-089-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/spongebob-3-089-3/4x6/preview-zh.webp",
+          "ko": "/templates/spongebob-3-089-3/4x6/preview-ko.webp",
+          "en": "/templates/spongebob-3-089-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

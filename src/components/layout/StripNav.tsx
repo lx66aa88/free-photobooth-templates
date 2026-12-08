@@ -64,6 +64,14 @@ const ICONS: Record<string, ReactNode> = {
     </>
   ),
   holiday: <path d="m12 3 2.3 5.4 5.7.6-4.3 3.8 1.3 5.7L12 15.6l-5 2.9 1.3-5.7L4 9l5.7-.6z" />,
+  // 通用：笑脸气球
+  general: (
+    <>
+      <ellipse cx="12" cy="9" rx="6" ry="6.5" />
+      <path d="M11 15.5h2l-1 1.5z" />
+      <path d="M12 17c-1.5 1.5 1.5 2.5 0 4.5" />
+    </>
+  ),
   'chinese-festive': (
     <>
       <path d="M12 2v2" />

@@ -1,0 +1,119 @@
+{
+  "id": "c9478a90-7dc3-5bca-b9a0-10bff2ebff29",
+  "slug": "gray-line-puppy-3-062-3",
+  "name": {
+    "zh": "灰色线条小狗 · 3",
+    "ko": "그레이 라인 강아지 · 3",
+    "en": "Gray Line Puppy · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon",
+    "minimal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:40.692Z",
+  "updatedAt": "2026-11-23T12:30:35.243Z",
+  "downloads": 0,
+  "series": "p062",
+  "layouts": [
+    {
+      "id": "p062-3-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/gray-line-puppy-3-062-3/4x6/background.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 48,
+          "y": 184,
+          "w": 1104,
+          "h": 944,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 209,
+          "y": 66,
+          "w": 760,
+          "h": 66,
+          "rotation": 0,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "Noto Sans KR"
+            ],
+            "weight": 400
+          },
+          "size": 52,
+          "minSize": 23.4,
+          "color": "#141414",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 744,
+          "y": 140,
+          "w": 220,
+          "h": 32,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 26,
+          "minSize": 11.7,
+          "color": "#141414",
+          "align": "right",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/gray-line-puppy-3-062-3/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/gray-line-puppy-3-062-3/4x6/sample-zh.webp",
+          "ko": "/templates/gray-line-puppy-3-062-3/4x6/sample-ko.webp",
+          "en": "/templates/gray-line-puppy-3-062-3/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/gray-line-puppy-3-062-3/4x6/preview-zh.webp",
+          "ko": "/templates/gray-line-puppy-3-062-3/4x6/preview-ko.webp",
+          "en": "/templates/gray-line-puppy-3-062-3/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "4fffcb4e-b4ef-54fe-a24b-afba8ab0fc4c",
+  "slug": "pikachu-4-137-4",
+  "name": {
+    "zh": "皮卡丘 · 4",
+    "ko": "피카츄 · 4",
+    "en": "Pikachu · 4"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:34.692Z",
+  "updatedAt": "2026-11-23T12:30:35.496Z",
+  "downloads": 0,
+  "series": "p137",
+  "layouts": [
+    {
+      "id": "p137-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pikachu-4-137-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 1043,
+          "y": 642,
+          "w": 600,
+          "h": 126,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 116,
+          "minSize": 52.2,
+          "color": "#503A36",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1135,
+          "y": 795,
+          "w": 380,
+          "h": 86,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 74,
+          "minSize": 33.3,
+          "color": "#503A36",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pikachu-4-137-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/pikachu-4-137-4/welcome/sample-zh.webp",
+          "ko": "/templates/pikachu-4-137-4/welcome/sample-ko.webp",
+          "en": "/templates/pikachu-4-137-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pikachu-4-137-4/welcome/preview-zh.webp",
+          "ko": "/templates/pikachu-4-137-4/welcome/preview-ko.webp",
+          "en": "/templates/pikachu-4-137-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

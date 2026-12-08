@@ -1,0 +1,262 @@
+{
+  "id": "712eceaa-9ab8-5295-aed1-2e252907c004",
+  "slug": "pink-purple-gradient-2-056-2",
+  "name": {
+    "zh": "粉紫渐变萌宠 · 2",
+    "ko": "핑크 퍼플 그라데이션 · 2",
+    "en": "Pink-Purple Gradient · 2"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:58.692Z",
+  "updatedAt": "2026-11-23T12:30:35.233Z",
+  "downloads": 0,
+  "series": "p056",
+  "layouts": [
+    {
+      "id": "p056-2-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pink-purple-gradient-2-056-2/4x6/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/pink-purple-gradient-2-056-2/4x6/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 232,
+          "y": 104,
+          "w": 728,
+          "h": 488,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 232,
+          "y": 656,
+          "w": 728,
+          "h": 496,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 232,
+          "y": 1224,
+          "w": 728,
+          "h": 480,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome to our wedding",
+          "x": 321,
+          "y": 60,
+          "w": 602.6,
+          "h": 72.8,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 58.2,
+          "minSize": 29.1,
+          "color": "#000000",
+          "align": "left",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 447,
+          "y": 1161.7,
+          "w": 392.6,
+          "h": 58.7,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 46.9,
+          "minSize": 23.5,
+          "color": "#BCA1F3",
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "monogram-4",
+          "role": "custom",
+          "text": "{{groom|initial}}{{bride|initial}}",
+          "x": 60,
+          "y": 1512,
+          "w": 175,
+          "h": 165,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 125,
+          "minSize": 56.3,
+          "color": "#281706",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-5",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 60,
+          "y": 1676,
+          "w": 175,
+          "h": 46,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 20,
+          "minSize": 10,
+          "color": "#281706",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1.1
+        },
+        {
+          "id": "date-6",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 60,
+          "y": 1722,
+          "w": 175,
+          "h": 18,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 15,
+          "minSize": 6.8,
+          "color": "#281706",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "initial-7",
+          "role": "custom",
+          "text": "{{groom|initial}}",
+          "x": 366,
+          "y": 578,
+          "w": 76,
+          "h": 100,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 72,
+          "minSize": 32.4,
+          "color": "#90A0F0",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "initial-8",
+          "role": "custom",
+          "text": "{{bride|initial}}",
+          "x": 771,
+          "y": 578,
+          "w": 76,
+          "h": 100,
+          "rotation": 0,
+          "font": {
+            "family": "Montserrat",
+            "fallbacks": [
+              "Noto Sans SC",
+              "Noto Sans KR"
+            ],
+            "weight": 500
+          },
+          "size": 72,
+          "minSize": 32.4,
+          "color": "#90A0F0",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pink-purple-gradient-2-056-2/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/pink-purple-gradient-2-056-2/4x6/sample-zh.webp",
+          "ko": "/templates/pink-purple-gradient-2-056-2/4x6/sample-ko.webp",
+          "en": "/templates/pink-purple-gradient-2-056-2/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pink-purple-gradient-2-056-2/4x6/preview-zh.webp",
+          "ko": "/templates/pink-purple-gradient-2-056-2/4x6/preview-ko.webp",
+          "en": "/templates/pink-purple-gradient-2-056-2/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

@@ -2,14 +2,14 @@
 
 # 무료 포토부스 템플릿
 
-**바로 인쇄할 수 있는 무료 포토부스 템플릿 387종. 브라우저에서 이름을 바꾸고, 명단으로 한 번에 만들고, 그대로 인쇄하세요. 회원가입 없음, 워터마크 없음, MIT 오픈소스.**
+**바로 인쇄할 수 있는 무료 포토부스 템플릿 480종. 브라우저에서 이름을 바꾸고, 명단으로 한 번에 만들고, 그대로 인쇄하세요. 회원가입 없음, 워터마크 없음, MIT 오픈소스.**
 
 [**웹사이트 열기 →**](https://lx66aa88.github.io/free-photobooth-templates/ko/)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · 한국어
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-d97757)](LICENSE)
-[![Templates](https://img.shields.io/badge/템플릿-387-141413)](https://lx66aa88.github.io/free-photobooth-templates/ko/templates/)
+[![Templates](https://img.shields.io/badge/템플릿-480-141413)](https://lx66aa88.github.io/free-photobooth-templates/ko/templates/)
 
 <img src="public/og/ko.png" alt="무료 포토부스 템플릿" width="760">
 
@@ -17,7 +17,7 @@
 
 ## 주요 기능
 
-- **템플릿 387종, 레이아웃 411개**: 웨딩, 생일, 돌잔치, 졸업, 명절·시즌, 기업 행사
+- **템플릿 480종, 레이아웃 504개**: 웨딩, 생일, 돌잔치, 졸업, 명절·시즌, 기업 행사, 일상
 - **자주 쓰는 규격 모두 지원**: 2×6 스트립, 4×6 세로, 6×4 가로, 웰컴 스크린
 - **이름은 몇 초면 끝**: 신랑, 신부, 주인공 이름, 날짜, 장소가 모두 변수라서 한 번 입력하면 템플릿 전체가 바뀌고, 글자가 길면 자동으로 줄어듭니다
 - **일괄 생성**: 엑셀에서 명단을 그대로 붙여 넣거나 CSV / 엑셀 파일을 올리면, 한 줄에 한 장씩 ZIP으로 내려받을 수 있어요

@@ -1,0 +1,136 @@
+{
+  "id": "580b7be0-da51-507e-af88-b79062bef6d9",
+  "slug": "liu-duck-058-1",
+  "name": {
+    "zh": "小刘鸭",
+    "ko": "리우덕",
+    "en": "Liu Duck"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:53.692Z",
+  "updatedAt": "2026-11-23T12:30:35.236Z",
+  "downloads": 0,
+  "series": "p058",
+  "layouts": [
+    {
+      "id": "p058-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/liu-duck-058-1/4x6/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/liu-duck-058-1/4x6/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 260,
+          "y": 110,
+          "w": 685,
+          "h": 460,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 255,
+          "y": 640,
+          "w": 690,
+          "h": 455,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 260,
+          "y": 1165,
+          "w": 680,
+          "h": 460,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 415,
+          "y": 1636,
+          "w": 390,
+          "h": 58,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 46,
+          "minSize": 20.7,
+          "color": "#111111",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 435,
+          "y": 1696,
+          "w": 350,
+          "h": 40,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 30,
+          "minSize": 13.5,
+          "color": "#222222",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/liu-duck-058-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/liu-duck-058-1/4x6/sample-zh.webp",
+          "ko": "/templates/liu-duck-058-1/4x6/sample-ko.webp",
+          "en": "/templates/liu-duck-058-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/liu-duck-058-1/4x6/preview-zh.webp",
+          "ko": "/templates/liu-duck-058-1/4x6/preview-ko.webp",
+          "en": "/templates/liu-duck-058-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

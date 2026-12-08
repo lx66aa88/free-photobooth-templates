@@ -1,0 +1,171 @@
+{
+  "id": "b043a1d9-af65-51fa-b493-badd820615dc",
+  "slug": "purple-line-minimal-3-077-3",
+  "name": {
+    "zh": "紫色线条简约 · 3",
+    "ko": "퍼플 라인 미니멀 · 3",
+    "en": "Purple Line Minimal · 3"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "purple"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:28:47.692Z",
+  "updatedAt": "2026-11-23T12:30:35.304Z",
+  "downloads": 0,
+  "series": "p077",
+  "layouts": [
+    {
+      "id": "p077-3-6x4",
+      "size": "6x4",
+      "canvas": {
+        "width": 1800,
+        "height": 1200,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/purple-line-minimal-3-077-3/6x4/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/purple-line-minimal-3-077-3/6x4/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 96,
+          "y": 104,
+          "w": 1248,
+          "h": 1000,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "custom-1",
+          "role": "custom",
+          "text": "Welcome\n to our wedding",
+          "x": 1385.8,
+          "y": 185.8,
+          "w": 354.2,
+          "h": 126.5,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 46.8,
+          "minSize": 23.4,
+          "color": "#A474D2",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 2,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}}",
+          "x": 770,
+          "y": 962,
+          "w": 340,
+          "h": 92,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 74,
+          "minSize": 33.3,
+          "color": "#9870C8",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "names-3",
+          "role": "names",
+          "text": "{{bride}}",
+          "x": 1000,
+          "y": 1034,
+          "w": 440,
+          "h": 98,
+          "rotation": 0,
+          "font": {
+            "family": "Great Vibes",
+            "fallbacks": [
+              "Ma Shan Zheng",
+              "Gowun Batang"
+            ],
+            "weight": 400
+          },
+          "size": 74,
+          "minSize": 33.3,
+          "color": "#9870C8",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-4",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 1455,
+          "y": 908,
+          "w": 240,
+          "h": 44,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 36,
+          "minSize": 16.2,
+          "color": "#9870C8",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/purple-line-minimal-3-077-3/6x4/thumb.webp",
+        "sample": {
+          "zh": "/templates/purple-line-minimal-3-077-3/6x4/sample-zh.webp",
+          "ko": "/templates/purple-line-minimal-3-077-3/6x4/sample-ko.webp",
+          "en": "/templates/purple-line-minimal-3-077-3/6x4/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/purple-line-minimal-3-077-3/6x4/preview-zh.webp",
+          "ko": "/templates/purple-line-minimal-3-077-3/6x4/preview-ko.webp",
+          "en": "/templates/purple-line-minimal-3-077-3/6x4/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

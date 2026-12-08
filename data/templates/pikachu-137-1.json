@@ -1,0 +1,145 @@
+{
+  "id": "10d093d8-c9b2-544c-9550-519f09460bb1",
+  "slug": "pikachu-137-1",
+  "name": {
+    "zh": "皮卡丘",
+    "ko": "피카츄",
+    "en": "Pikachu"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:37.692Z",
+  "updatedAt": "2026-11-23T12:30:35.494Z",
+  "downloads": 0,
+  "series": "p137",
+  "layouts": [
+    {
+      "id": "p137-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/pikachu-137-1/4x6/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/pikachu-137-1/4x6/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 72,
+          "y": 176,
+          "w": 512,
+          "h": 680,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 624,
+          "y": 176,
+          "w": 512,
+          "h": 680,
+          "rotation": 0
+        },
+        {
+          "id": "photo-3",
+          "x": 72,
+          "y": 896,
+          "w": 512,
+          "h": 680,
+          "rotation": 0
+        },
+        {
+          "id": "photo-4",
+          "x": 624,
+          "y": 896,
+          "w": 512,
+          "h": 680,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "names-1",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 646,
+          "y": 1626,
+          "w": 420,
+          "h": 76,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 66,
+          "minSize": 29.7,
+          "color": "#503A36",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-2",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 706,
+          "y": 1702,
+          "w": 300,
+          "h": 38,
+          "rotation": 0,
+          "font": {
+            "family": "Caveat",
+            "fallbacks": [
+              "Nanum Pen Script",
+              "ZCOOL KuaiLe"
+            ],
+            "weight": 600
+          },
+          "size": 34,
+          "minSize": 15.3,
+          "color": "#503A36",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/pikachu-137-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/pikachu-137-1/4x6/sample-zh.webp",
+          "ko": "/templates/pikachu-137-1/4x6/sample-ko.webp",
+          "en": "/templates/pikachu-137-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/pikachu-137-1/4x6/preview-zh.webp",
+          "ko": "/templates/pikachu-137-1/4x6/preview-ko.webp",
+          "en": "/templates/pikachu-137-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

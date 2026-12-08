@@ -113,6 +113,23 @@
         "christmas",
         "lunar"
       ]
+    },
+    {
+      "id": "general",
+      "label": {
+        "zh": "通用",
+        "ko": "일반",
+        "en": "General"
+      },
+      "aliases": [
+        "通用",
+        "日常",
+        "일반",
+        "일상",
+        "general",
+        "everyday",
+        "any occasion"
+      ]
     }
   ],
   "styles": [

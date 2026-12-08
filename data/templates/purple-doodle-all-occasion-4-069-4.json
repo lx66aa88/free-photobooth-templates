@@ -1,0 +1,83 @@
+{
+  "id": "847e2ee0-8fac-53ad-9886-43701b4643a4",
+  "slug": "purple-doodle-all-occasion-4-069-4",
+  "name": {
+    "zh": "紫色手绘通用 · 4",
+    "ko": "퍼플 손그림 범용 · 4",
+    "en": "Purple Doodle All-Occasion · 4"
+  },
+  "category": "general",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:16.692Z",
+  "updatedAt": "2026-11-23T12:30:35.259Z",
+  "downloads": 0,
+  "series": "p069",
+  "layouts": [
+    {
+      "id": "p069-4-welcome",
+      "size": "welcome",
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "dpi": 72,
+        "bleed": 0,
+        "safeArea": 96
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/purple-doodle-all-occasion-4-069-4/welcome/background.webp"
+      },
+      "photoSlots": [],
+      "texts": [
+        {
+          "id": "studio-1",
+          "role": "studio",
+          "text": "{{studio}}",
+          "x": 420,
+          "y": 290,
+          "w": 640,
+          "h": 250,
+          "rotation": 0,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Noto Sans KR"
+            ],
+            "weight": 400
+          },
+          "size": 200,
+          "minSize": 70,
+          "color": "#A080D0",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 1
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/purple-doodle-all-occasion-4-069-4/welcome/thumb.webp",
+        "sample": {
+          "zh": "/templates/purple-doodle-all-occasion-4-069-4/welcome/sample-zh.webp",
+          "ko": "/templates/purple-doodle-all-occasion-4-069-4/welcome/sample-ko.webp",
+          "en": "/templates/purple-doodle-all-occasion-4-069-4/welcome/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/purple-doodle-all-occasion-4-069-4/welcome/preview-zh.webp",
+          "ko": "/templates/purple-doodle-all-occasion-4-069-4/welcome/preview-ko.webp",
+          "en": "/templates/purple-doodle-all-occasion-4-069-4/welcome/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

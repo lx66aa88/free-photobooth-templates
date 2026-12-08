@@ -1,0 +1,154 @@
+{
+  "id": "711b292f-7b87-5799-93a3-c1afe06510bf",
+  "slug": "line-puppy-hello-kitty-133-1",
+  "name": {
+    "zh": "线条小狗 Hello Kitty",
+    "ko": "라인 강아지 헬로키티",
+    "en": "Line Puppy & Hello Kitty"
+  },
+  "category": "wedding",
+  "styleTags": [
+    "cartoon",
+    "minimal"
+  ],
+  "colors": [
+    "pink"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:24:53.692Z",
+  "updatedAt": "2026-11-23T12:30:35.485Z",
+  "downloads": 0,
+  "series": "p133",
+  "layouts": [
+    {
+      "id": "p133-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/line-puppy-hello-kitty-133-1/4x6/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/line-puppy-hello-kitty-133-1/4x6/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 64,
+          "y": 160,
+          "w": 976,
+          "h": 648,
+          "rotation": 0
+        },
+        {
+          "id": "photo-2",
+          "x": 168,
+          "y": 984,
+          "w": 976,
+          "h": 648,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "rotation": 0,
+          "align": "left",
+          "autoFit": true,
+          "maxLines": 2,
+          "lineHeight": 0.85,
+          "id": "custom-1",
+          "role": "custom",
+          "text": "WELCOME TO OUR\nWEDDING",
+          "x": 100,
+          "y": 60,
+          "w": 760,
+          "h": 252,
+          "font": {
+            "family": "Nanum Pen Script",
+            "fallbacks": [
+              "Noto Sans SC"
+            ],
+            "weight": 400
+          },
+          "size": 120,
+          "color": "#E74B75",
+          "minSize": 54
+        },
+        {
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15,
+          "id": "names-2",
+          "role": "names",
+          "text": "{{groom}} & {{bride}}",
+          "x": 440,
+          "y": 1646,
+          "w": 420,
+          "h": 54,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Noto Sans KR"
+            ],
+            "weight": 400
+          },
+          "size": 42,
+          "color": "#FFFFFF",
+          "letterSpacing": 150,
+          "minSize": 18.9
+        },
+        {
+          "rotation": 0,
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15,
+          "id": "date-3",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 500,
+          "y": 1702,
+          "w": 300,
+          "h": 38,
+          "font": {
+            "family": "ZCOOL KuaiLe",
+            "fallbacks": [
+              "Noto Sans KR"
+            ],
+            "weight": 400
+          },
+          "size": 30,
+          "color": "#FFFFFF",
+          "letterSpacing": 150,
+          "minSize": 13.5
+        }
+      ],
+      "logos": [],
+      "assets": {
+        "thumbnail": "/templates/line-puppy-hello-kitty-133-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/line-puppy-hello-kitty-133-1/4x6/sample-zh.webp",
+          "ko": "/templates/line-puppy-hello-kitty-133-1/4x6/sample-ko.webp",
+          "en": "/templates/line-puppy-hello-kitty-133-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/line-puppy-hello-kitty-133-1/4x6/preview-zh.webp",
+          "ko": "/templates/line-puppy-hello-kitty-133-1/4x6/preview-ko.webp",
+          "en": "/templates/line-puppy-hello-kitty-133-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}

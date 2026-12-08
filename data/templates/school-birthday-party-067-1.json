@@ -1,0 +1,204 @@
+{
+  "id": "539989b7-d6af-5436-bfad-ee8f1a1eff5e",
+  "slug": "school-birthday-party-067-1",
+  "name": {
+    "zh": "校园生日会",
+    "ko": "학교 생일 파티",
+    "en": "School Birthday Party"
+  },
+  "category": "birthday",
+  "styleTags": [
+    "minimal"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "isPremium": false,
+  "licenseId": "mit",
+  "version": 1,
+  "author": "photobooth-free",
+  "status": "published",
+  "createdAt": "2026-11-23T05:29:27.692Z",
+  "updatedAt": "2026-11-23T12:30:35.252Z",
+  "downloads": 0,
+  "series": "p067",
+  "layouts": [
+    {
+      "id": "p067-1-4x6",
+      "size": "4x6",
+      "canvas": {
+        "width": 1200,
+        "height": 1800,
+        "dpi": 300,
+        "bleed": 36,
+        "safeArea": 60
+      },
+      "background": {
+        "type": "image",
+        "src": "/templates/school-birthday-party-067-1/4x6/background.webp"
+      },
+      "overlay": {
+        "src": "/templates/school-birthday-party-067-1/4x6/overlay.webp"
+      },
+      "photoSlots": [
+        {
+          "id": "photo-1",
+          "x": 96,
+          "y": 360,
+          "w": 1008,
+          "h": 880,
+          "rotation": 0
+        }
+      ],
+      "texts": [
+        {
+          "id": "name-1",
+          "role": "names",
+          "text": "{{name}}",
+          "x": 100,
+          "y": 138,
+          "w": 1000,
+          "h": 84,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 72,
+          "minSize": 32.4,
+          "color": "#111111",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "date-6",
+          "role": "date",
+          "text": "{{date|dot}}",
+          "x": 209.5,
+          "y": 1353.2,
+          "w": 229,
+          "h": 43.7,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 32.3,
+          "minSize": 16.2,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "venue-7",
+          "role": "venue",
+          "text": "{{venue}}",
+          "x": 145,
+          "y": 1520,
+          "w": 400,
+          "h": 44,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 31,
+          "minSize": 14,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "studio-8",
+          "role": "studio",
+          "text": "{{studio}}",
+          "x": 630,
+          "y": 1508,
+          "w": 450,
+          "h": 70,
+          "rotation": 0,
+          "font": {
+            "family": "Ma Shan Zheng",
+            "fallbacks": [
+              "Noto Serif KR"
+            ],
+            "weight": 400
+          },
+          "size": 56,
+          "minSize": 25.2,
+          "color": "#981B2C",
+          "align": "center",
+          "autoFit": true,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        },
+        {
+          "id": "custom-3",
+          "role": "custom",
+          "text": "Welcome to the 14th birthday celebration",
+          "x": 172.6,
+          "y": 1652.3,
+          "w": 630.7,
+          "h": 39.3,
+          "rotation": 0,
+          "font": {
+            "family": "Cormorant Garamond",
+            "fallbacks": [
+              "Noto Serif SC",
+              "Noto Serif KR"
+            ],
+            "weight": 600
+          },
+          "size": 31.4,
+          "minSize": 15.7,
+          "color": "#000000",
+          "align": "center",
+          "autoFit": false,
+          "maxLines": 1,
+          "lineHeight": 1.15
+        }
+      ],
+      "logos": [
+        {
+          "id": "logo-1",
+          "x": 760,
+          "y": 1287,
+          "w": 192,
+          "h": 192,
+          "rotation": 0,
+          "fit": "contain"
+        }
+      ],
+      "assets": {
+        "thumbnail": "/templates/school-birthday-party-067-1/4x6/thumb.webp",
+        "sample": {
+          "zh": "/templates/school-birthday-party-067-1/4x6/sample-zh.webp",
+          "ko": "/templates/school-birthday-party-067-1/4x6/sample-ko.webp",
+          "en": "/templates/school-birthday-party-067-1/4x6/sample-en.webp"
+        },
+        "preview": {
+          "zh": "/templates/school-birthday-party-067-1/4x6/preview-zh.webp",
+          "ko": "/templates/school-birthday-party-067-1/4x6/preview-ko.webp",
+          "en": "/templates/school-birthday-party-067-1/4x6/preview-en.webp"
+        }
+      }
+    }
+  ]
+}
